@@ -1,0 +1,517 @@
+TPrayer Tasks
+v7
+r0
+t338116468.882735
+cCheck dependencies
+cProcessInfoPlistFile "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Info.plist" "Prayer Tasks/Prayer Tasks-Info.plist"
+cProcessPCH "/var/folders/cw/cdykb53x0cj2fc0c5crnbjpm0000gq/C/com.apple.Xcode.503/SharedPrecompiledHeaders/Prayer Tasks-Prefix-glpfhxqwzjtxrldzcunpfpoduzvc/Prayer Tasks-Prefix.pch.gch" "Prayer Tasks/Prayer Tasks-Prefix.pch" normal i386 objective-c com.apple.compilers.llvmgcc42
+cDataModelVersionCompile "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Prayer_Tasks.momd" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/Prayer_Tasks.xcdatamodeld"
+cCompileC "build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/main.o" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/main.m" normal i386 objective-c com.apple.compilers.llvmgcc42
+cCompileC "build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/Prayer_TasksAppDelegate.o" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/Prayer_TasksAppDelegate.m" normal i386 objective-c com.apple.compilers.llvmgcc42
+cCompileC "build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/RootViewController.o" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/RootViewController.m" normal i386 objective-c com.apple.compilers.llvmgcc42
+cCompileC "build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/PrayTime.o" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/PrayTime.m" normal i386 objective-c com.apple.compilers.llvmgcc42
+cCompileC "build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/PrayTime1.o" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/PrayTime1.m" normal i386 objective-c com.apple.compilers.llvmgcc42
+cCompileC "build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/Location.o" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Location.m" normal i386 objective-c com.apple.compilers.llvmgcc42
+cLd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Prayer Tasks" normal i386
+cGenerateDSYMFile "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app.dSYM" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Prayer Tasks"
+cCopyStringsFile "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/en.lproj/InfoPlist.strings" "Prayer Tasks/en.lproj/InfoPlist.strings"
+cCompileXIB "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/en.lproj/MainWindow.xib"
+cCompileXIB "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/en.lproj/RootViewController.xib"
+cCpResource "build/Debug-iphonesimulator/Prayer Tasks.app/CommonCalculation.cs" CommonCalculation.cs
+cCpResource "build/Debug-iphonesimulator/Prayer Tasks.app/Calculation.cs" Calculation.cs
+cCpResource "build/Debug-iphonesimulator/Prayer Tasks.app/CalculationMethod.cs" CalculationMethod.cs
+cCpResource "build/Debug-iphonesimulator/Prayer Tasks.app/Location.cs" Location.cs
+cCpResource "build/Debug-iphonesimulator/Prayer Tasks.app/MyTime.cs" MyTime.cs
+cCpResource "build/Debug-iphonesimulator/Prayer Tasks.app/MyDate.cs" MyDate.cs
+cTouch "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app"
+
+N/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.3.sdk
+c000000004D8ED2620000000000000110
+t1301205602
+s272
+
+N/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.3.sdk/System/Library/Frameworks/CoreData.framework/CoreData
+c000000004D54D02800000000001D6EC0
+t1297403944
+s1928896
+
+N/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.3.sdk/System/Library/Frameworks/CoreData.framework/Headers/CoreData.h
+c000000004D54D01A000000000000046B
+t1297403930
+s1131
+
+N/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.3.sdk/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics
+c000000004D54CFFA00000000002999B0
+t1297403898
+s2726320
+
+N/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.3.sdk/System/Library/Frameworks/Foundation.framework/Foundation
+c000000004D54CFE5000000000029DA70
+t1297403877
+s2742896
+
+N/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.3.sdk/System/Library/Frameworks/Foundation.framework/Headers/Foundation.h
+c000000004D54CFB80000000000001466
+t1297403832
+s5222
+
+N/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.3.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.h
+c000000004D5615B40000000000000AA1
+t1297487284
+s2721
+
+N/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.3.sdk/System/Library/Frameworks/UIKit.framework/UIKit
+c000000004D5616030000000000766870
+t1297487363
+s7759984
+
+N/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.3.sdk/usr/include/Availability.h
+c000000004D4F7A2B0000000000001B19
+t1297054251
+s6937
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Calculation.cs
+c0000000047DCD7BA0000000000000D6D
+t1205655482
+s3437
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/CalculationMethod.cs
+c0000000047DCD6DE0000000000000BE2
+t1205655262
+s3042
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/CommonCalculation.cs
+c0000000047DCCA360000000000000EBA
+t1205652022
+s3770
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Location.cs
+c0000000047DC859E0000000000000A7C
+t1205634462
+s2684
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Location.h
+c000000004E7701DF00000000000002AD
+t1316422111
+s685
+i<Foundation/Foundation.h>
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Location.m
+c000000004E7707ED00000000000005BD
+t1316423661
+s1469
+i"Location.h"
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/MyDate.cs
+c00000000477219DA00000000000006DE
+t1198660058
+s1758
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/MyTime.cs
+c0000000047DCD65A00000000000008B4
+t1205655130
+s2228
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/PrayTime.h
+c000000004E76DD200000000000001838
+t1316412704
+s6200
+i<Foundation/Foundation.h>
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/PrayTime.m
+c000000004E76D1130000000000006F3A
+t1316409619
+s28474
+i"PrayTime.h"
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/PrayTime1.h
+c000000004E76E2C600000000000000D8
+t1316414150
+s216
+i<Foundation/Foundation.h>
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/PrayTime1.m
+c000000004E76EA8C0000000000000145
+t1316416140
+s325
+i"PrayTime1.h"
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/Prayer Tasks-Prefix.pch
+c000000004E76C86B000000000000016C
+t1316407403
+s364
+i<Availability.h>
+i<UIKit/UIKit.h>
+i<Foundation/Foundation.h>
+i<CoreData/CoreData.h>
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/Prayer_Tasks.xcdatamodeld
+c000000004E76C86B0000000000000088
+t1316407403
+s136
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/Prayer_TasksAppDelegate.h
+c000000004E76C86B00000000000002DD
+t1316407403
+s733
+i<UIKit/UIKit.h>
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/Prayer_TasksAppDelegate.m
+c000000004E76C86B0000000000001F12
+t1316407403
+s7954
+i"Prayer_TasksAppDelegate.h"
+i"RootViewController.h"
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/RootViewController.h
+c000000004E76C86B00000000000001D2
+t1316407403
+s466
+i<UIKit/UIKit.h>
+i<CoreData/CoreData.h>
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/RootViewController.m
+c000000004E76EBEA0000000000002FC7
+t1316416490
+s12231
+i"PrayTime.h"
+i"RootViewController.h"
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/en.lproj/InfoPlist.strings
+c000000004E76C86B000000000000002D
+t1316407403
+s45
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/en.lproj/MainWindow.xib
+c000000004E76C86B0000000000005FF8
+t1316407403
+s24568
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/en.lproj/RootViewController.xib
+c000000004E76C86B000000000000444F
+t1316407403
+s17487
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/main.m
+c000000004E76C86B0000000000000169
+t1316407403
+s361
+i<UIKit/UIKit.h>
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app
+t1316423668
+s442
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app.dSYM
+t1316423667
+s102
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Calculation.cs
+t1316423667
+s3437
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/CalculationMethod.cs
+t1316423667
+s3042
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/CommonCalculation.cs
+t1316423667
+s3770
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Info.plist
+t1316423662
+s798
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Location.cs
+t1316423667
+s2684
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/MyDate.cs
+t1316423667
+s1758
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/MyTime.cs
+t1316423667
+s2228
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/PkgInfo
+t1316423662
+s8
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Prayer Tasks
+t1316423666
+s100016
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Prayer_Tasks.momd
+t1316423665
+s136
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/en.lproj/InfoPlist.strings
+t1316423668
+s42
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/en.lproj/MainWindow.nib
+t1316423668
+s2461
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/en.lproj/RootViewController.nib
+t1316423668
+s1518
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/Location.o
+t1316423665
+s13324
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/PrayTime.o
+t1316423665
+s113760
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/PrayTime1.o
+t1316423665
+s3756
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/Prayer Tasks.LinkFileList
+c000000004E7707EE000000000000037C
+t1316423662
+s892
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/Prayer_TasksAppDelegate.o
+t1316423665
+s61848
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/RootViewController.o
+t1316423665
+s68412
+
+N/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/main.o
+t1316423665
+s3116
+
+N/var/folders/cw/cdykb53x0cj2fc0c5crnbjpm0000gq/C/com.apple.Xcode.503/SharedPrecompiledHeaders/Prayer Tasks-Prefix-glpfhxqwzjtxrldzcunpfpoduzvc/Prayer Tasks-Prefix.pch.gch
+t1316423664
+s12923088
+
+NPrayer Tasks/Prayer Tasks-Info.plist
+c000000004E76C86B00000000000004A4
+t1316407403
+s1188
+
+CCheck dependencies
+r0
+lSLF07#2@18"Check dependencies338116461#338116462#0(0"0(0#1#0"17246489856#0"0#
+
+CCompileC "build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/Location.o" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Location.m" normal i386 objective-c com.apple.compilers.llvmgcc42
+s338116465.550972
+e338116465.639075
+r1
+xCompileC
+xbuild/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/Location.o
+x/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Location.m
+xnormal
+xi386
+xobjective-c
+xcom.apple.compilers.llvmgcc42
+lSLF07#2@66"Compile /Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Location.m338116465#338116465#0(0"0(0#0#58"/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Location.m4524371600#2183"    cd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks"    setenv LANG en_US.US-ASCII    setenv PATH "/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer-3.2.6/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin/llvm-gcc-4.2 -x objective-c -arch i386 -fmessage-length=0 -pipe -std=gnu99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wmissing-prototypes -Wreturn-type -Wunused-variable -DDEBUG=1 -isysroot /Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.3.sdk -fexceptions -mmacosx-version-min=10.6 -gdwarf-2 -fobjc-abi-version=2 -fobjc-legacy-dispatch -D__IPHONE_OS_VERSION_MIN_REQUIRED=40300 -iquote "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-generated-files.hmap" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-own-target-headers.hmap" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-all-target-headers.hmap" -iquote "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-project-headers.hmap" "-F/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/include" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/DerivedSources/i386" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/DerivedSources" -include "/var/folders/cw/cdykb53x0cj2fc0c5crnbjpm0000gq/C/com.apple.Xcode.503/SharedPrecompiledHeaders/Prayer Tasks-Prefix-glpfhxqwzjtxrldzcunpfpoduzvc/Prayer Tasks-Prefix.pch" -c "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Location.m" -o "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/Location.o"0#
+
+CCompileC "build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/PrayTime.o" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/PrayTime.m" normal i386 objective-c com.apple.compilers.llvmgcc42
+s338116465.232492
+e338116465.680641
+r1
+xCompileC
+xbuild/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/PrayTime.o
+x/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/PrayTime.m
+xnormal
+xi386
+xobjective-c
+xcom.apple.compilers.llvmgcc42
+lSLF07#2@66"Compile /Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/PrayTime.m338116465#338116465#0(0"0(0#0#58"/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/PrayTime.m4524371600#2183"    cd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks"    setenv LANG en_US.US-ASCII    setenv PATH "/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer-3.2.6/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin/llvm-gcc-4.2 -x objective-c -arch i386 -fmessage-length=0 -pipe -std=gnu99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wmissing-prototypes -Wreturn-type -Wunused-variable -DDEBUG=1 -isysroot /Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.3.sdk -fexceptions -mmacosx-version-min=10.6 -gdwarf-2 -fobjc-abi-version=2 -fobjc-legacy-dispatch -D__IPHONE_OS_VERSION_MIN_REQUIRED=40300 -iquote "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-generated-files.hmap" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-own-target-headers.hmap" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-all-target-headers.hmap" -iquote "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-project-headers.hmap" "-F/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/include" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/DerivedSources/i386" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/DerivedSources" -include "/var/folders/cw/cdykb53x0cj2fc0c5crnbjpm0000gq/C/com.apple.Xcode.503/SharedPrecompiledHeaders/Prayer Tasks-Prefix-glpfhxqwzjtxrldzcunpfpoduzvc/Prayer Tasks-Prefix.pch" -c "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/PrayTime.m" -o "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/PrayTime.o"0#
+
+CCompileC "build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/PrayTime1.o" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/PrayTime1.m" normal i386 objective-c com.apple.compilers.llvmgcc42
+s338116465.397697
+e338116465.584821
+r1
+xCompileC
+xbuild/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/PrayTime1.o
+x/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/PrayTime1.m
+xnormal
+xi386
+xobjective-c
+xcom.apple.compilers.llvmgcc42
+lSLF07#2@67"Compile /Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/PrayTime1.m338116465#338116465#0(0"0(0#0#59"/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/PrayTime1.m4524371600#2185"    cd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks"    setenv LANG en_US.US-ASCII    setenv PATH "/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer-3.2.6/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin/llvm-gcc-4.2 -x objective-c -arch i386 -fmessage-length=0 -pipe -std=gnu99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wmissing-prototypes -Wreturn-type -Wunused-variable -DDEBUG=1 -isysroot /Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.3.sdk -fexceptions -mmacosx-version-min=10.6 -gdwarf-2 -fobjc-abi-version=2 -fobjc-legacy-dispatch -D__IPHONE_OS_VERSION_MIN_REQUIRED=40300 -iquote "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-generated-files.hmap" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-own-target-headers.hmap" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-all-target-headers.hmap" -iquote "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-project-headers.hmap" "-F/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/include" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/DerivedSources/i386" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/DerivedSources" -include "/var/folders/cw/cdykb53x0cj2fc0c5crnbjpm0000gq/C/com.apple.Xcode.503/SharedPrecompiledHeaders/Prayer Tasks-Prefix-glpfhxqwzjtxrldzcunpfpoduzvc/Prayer Tasks-Prefix.pch" -c "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/PrayTime1.m" -o "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/PrayTime1.o"0#
+
+CCompileC "build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/Prayer_TasksAppDelegate.o" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/Prayer_TasksAppDelegate.m" normal i386 objective-c com.apple.compilers.llvmgcc42
+s338116464.386150
+e338116465.550681
+r1
+xCompileC
+xbuild/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/Prayer_TasksAppDelegate.o
+x/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/Prayer_TasksAppDelegate.m
+xnormal
+xi386
+xobjective-c
+xcom.apple.compilers.llvmgcc42
+lSLF07#2@94"Compile /Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/Prayer_TasksAppDelegate.m338116464#338116465#0(0"0(0#0#86"/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/Prayer_TasksAppDelegate.m4524371600#2226"    cd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks"    setenv LANG en_US.US-ASCII    setenv PATH "/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer-3.2.6/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin/llvm-gcc-4.2 -x objective-c -arch i386 -fmessage-length=0 -pipe -std=gnu99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wmissing-prototypes -Wreturn-type -Wunused-variable -DDEBUG=1 -isysroot /Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.3.sdk -fexceptions -mmacosx-version-min=10.6 -gdwarf-2 -fobjc-abi-version=2 -fobjc-legacy-dispatch -D__IPHONE_OS_VERSION_MIN_REQUIRED=40300 -iquote "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-generated-files.hmap" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-own-target-headers.hmap" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-all-target-headers.hmap" -iquote "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-project-headers.hmap" "-F/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/include" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/DerivedSources/i386" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/DerivedSources" -include "/var/folders/cw/cdykb53x0cj2fc0c5crnbjpm0000gq/C/com.apple.Xcode.503/SharedPrecompiledHeaders/Prayer Tasks-Prefix-glpfhxqwzjtxrldzcunpfpoduzvc/Prayer Tasks-Prefix.pch" -c "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/Prayer_TasksAppDelegate.m" -o "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/Prayer_TasksAppDelegate.o"0#
+
+CCompileC "build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/RootViewController.o" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/RootViewController.m" normal i386 objective-c com.apple.compilers.llvmgcc42
+s338116464.388257
+e338116465.583331
+r1
+xCompileC
+xbuild/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/RootViewController.o
+x/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/RootViewController.m
+xnormal
+xi386
+xobjective-c
+xcom.apple.compilers.llvmgcc42
+lSLF07#2@89"Compile /Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/RootViewController.m338116464#338116465#0(0"0(0#0#81"/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/RootViewController.m4524371600#2216"    cd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks"    setenv LANG en_US.US-ASCII    setenv PATH "/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer-3.2.6/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin/llvm-gcc-4.2 -x objective-c -arch i386 -fmessage-length=0 -pipe -std=gnu99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wmissing-prototypes -Wreturn-type -Wunused-variable -DDEBUG=1 -isysroot /Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.3.sdk -fexceptions -mmacosx-version-min=10.6 -gdwarf-2 -fobjc-abi-version=2 -fobjc-legacy-dispatch -D__IPHONE_OS_VERSION_MIN_REQUIRED=40300 -iquote "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-generated-files.hmap" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-own-target-headers.hmap" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-all-target-headers.hmap" -iquote "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-project-headers.hmap" "-F/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/include" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/DerivedSources/i386" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/DerivedSources" -include "/var/folders/cw/cdykb53x0cj2fc0c5crnbjpm0000gq/C/com.apple.Xcode.503/SharedPrecompiledHeaders/Prayer Tasks-Prefix-glpfhxqwzjtxrldzcunpfpoduzvc/Prayer Tasks-Prefix.pch" -c "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/RootViewController.m" -o "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/RootViewController.o"0#
+
+CCompileC "build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/main.o" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/main.m" normal i386 objective-c com.apple.compilers.llvmgcc42
+s338116464.383624
+e338116465.397496
+r1
+xCompileC
+xbuild/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/main.o
+x/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/main.m
+xnormal
+xi386
+xobjective-c
+xcom.apple.compilers.llvmgcc42
+lSLF07#2@75"Compile /Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/main.m338116464#338116465#0(0"0(0#0#67"/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/main.m4524371600#2188"    cd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks"    setenv LANG en_US.US-ASCII    setenv PATH "/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer-3.2.6/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin/llvm-gcc-4.2 -x objective-c -arch i386 -fmessage-length=0 -pipe -std=gnu99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wmissing-prototypes -Wreturn-type -Wunused-variable -DDEBUG=1 -isysroot /Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.3.sdk -fexceptions -mmacosx-version-min=10.6 -gdwarf-2 -fobjc-abi-version=2 -fobjc-legacy-dispatch -D__IPHONE_OS_VERSION_MIN_REQUIRED=40300 -iquote "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-generated-files.hmap" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-own-target-headers.hmap" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-all-target-headers.hmap" -iquote "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-project-headers.hmap" "-F/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/include" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/DerivedSources/i386" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/DerivedSources" -include "/var/folders/cw/cdykb53x0cj2fc0c5crnbjpm0000gq/C/com.apple.Xcode.503/SharedPrecompiledHeaders/Prayer Tasks-Prefix-glpfhxqwzjtxrldzcunpfpoduzvc/Prayer Tasks-Prefix.pch" -c "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/main.m" -o "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/main.o"0#
+
+CCompileXIB "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/en.lproj/MainWindow.xib"
+s338116467.275102
+e338116468.824228
+r1
+xCompileXIB
+x/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/en.lproj/MainWindow.xib
+lSLF07#2@49"CompileXIB "Prayer Tasks/en.lproj/MainWindow.xib"338116467#338116468#0(0"0(0#0#84"/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/en.lproj/MainWindow.xib4524371600#663"    cd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks"    setenv IBC_MINIMUM_COMPATIBILITY_VERSION 4.3    setenv PATH "/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer-3.2.6/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer-3.2.6/usr/bin/ibtool --errors --warnings --notices --output-format human-readable-text --compile "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/en.lproj/MainWindow.nib" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/en.lproj/MainWindow.xib" --sdk /Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.3.sdk0#
+
+CCompileXIB "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/en.lproj/RootViewController.xib"
+s338116467.277698
+e338116468.875345
+r1
+xCompileXIB
+x/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/en.lproj/RootViewController.xib
+lSLF07#2@57"CompileXIB "Prayer Tasks/en.lproj/RootViewController.xib"338116467#338116468#0(0"0(0#0#92"/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/en.lproj/RootViewController.xib4524371600#679"    cd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks"    setenv IBC_MINIMUM_COMPATIBILITY_VERSION 4.3    setenv PATH "/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer-3.2.6/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer-3.2.6/usr/bin/ibtool --errors --warnings --notices --output-format human-readable-text --compile "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/en.lproj/RootViewController.nib" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/en.lproj/RootViewController.xib" --sdk /Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.3.sdk0#
+
+CCopyStringsFile "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/en.lproj/InfoPlist.strings" "Prayer Tasks/en.lproj/InfoPlist.strings"
+s338116467.273186
+e338116468.249446
+r1
+xCopyStringsFile
+x/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/en.lproj/InfoPlist.strings
+xPrayer Tasks/en.lproj/InfoPlist.strings
+lSLF07#2@44"Copy Prayer Tasks/en.lproj/InfoPlist.strings338116467#338116468#0(0"0(0#0#87"/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/en.lproj/InfoPlist.strings4524371600#543"    cd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks"    setenv ICONV /usr/bin/iconv    setenv PATH "/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer-3.2.6/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer-3.2.6/Library/Xcode/Plug-ins/CoreBuildTasks.xcplugin/Contents/Resources/copystrings --validate --inputencoding utf-8 --outputencoding binary "Prayer Tasks/en.lproj/InfoPlist.strings" --outdir "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/en.lproj"0#
+
+CCpResource "build/Debug-iphonesimulator/Prayer Tasks.app/Calculation.cs" Calculation.cs
+s338116467.280369
+e338116467.364329
+r1
+xCpResource
+xbuild/Debug-iphonesimulator/Prayer Tasks.app/Calculation.cs
+xCalculation.cs
+lSLF07#2@19"Copy Calculation.cs338116467#338116467#0(0"0(0#0#62"/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Calculation.cs4524371600#528"    cd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks"    setenv PATH "/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer-3.2.6/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer-3.2.6/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -resolve-src-symlinks "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Calculation.cs" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app"0#
+
+CCpResource "build/Debug-iphonesimulator/Prayer Tasks.app/CalculationMethod.cs" CalculationMethod.cs
+s338116467.282667
+e338116467.366987
+r1
+xCpResource
+xbuild/Debug-iphonesimulator/Prayer Tasks.app/CalculationMethod.cs
+xCalculationMethod.cs
+lSLF07#2@25"Copy CalculationMethod.cs338116467#338116467#0(0"0(0#0#68"/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/CalculationMethod.cs4524371600#534"    cd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks"    setenv PATH "/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer-3.2.6/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer-3.2.6/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -resolve-src-symlinks "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/CalculationMethod.cs" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app"0#
+
+CCpResource "build/Debug-iphonesimulator/Prayer Tasks.app/CommonCalculation.cs" CommonCalculation.cs
+s338116467.278998
+e338116467.365623
+r1
+xCpResource
+xbuild/Debug-iphonesimulator/Prayer Tasks.app/CommonCalculation.cs
+xCommonCalculation.cs
+lSLF07#2@25"Copy CommonCalculation.cs338116467#338116467#0(0"0(0#0#68"/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/CommonCalculation.cs4524371600#534"    cd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks"    setenv PATH "/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer-3.2.6/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer-3.2.6/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -resolve-src-symlinks "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/CommonCalculation.cs" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app"0#
+
+CCpResource "build/Debug-iphonesimulator/Prayer Tasks.app/Location.cs" Location.cs
+s338116467.283710
+e338116467.397722
+r1
+xCpResource
+xbuild/Debug-iphonesimulator/Prayer Tasks.app/Location.cs
+xLocation.cs
+lSLF07#2@16"Copy Location.cs338116467#338116467#0(0"0(0#0#59"/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Location.cs4524371600#525"    cd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks"    setenv PATH "/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer-3.2.6/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer-3.2.6/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -resolve-src-symlinks "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Location.cs" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app"0#
+
+CCpResource "build/Debug-iphonesimulator/Prayer Tasks.app/MyDate.cs" MyDate.cs
+s338116467.285340
+e338116467.365189
+r1
+xCpResource
+xbuild/Debug-iphonesimulator/Prayer Tasks.app/MyDate.cs
+xMyDate.cs
+lSLF07#2@14"Copy MyDate.cs338116467#338116467#0(0"0(0#0#57"/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/MyDate.cs4524371600#523"    cd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks"    setenv PATH "/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer-3.2.6/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer-3.2.6/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -resolve-src-symlinks "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/MyDate.cs" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app"0#
+
+CCpResource "build/Debug-iphonesimulator/Prayer Tasks.app/MyTime.cs" MyTime.cs
+s338116467.284562
+e338116467.364688
+r1
+xCpResource
+xbuild/Debug-iphonesimulator/Prayer Tasks.app/MyTime.cs
+xMyTime.cs
+lSLF07#2@14"Copy MyTime.cs338116467#338116467#0(0"0(0#0#57"/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/MyTime.cs4524371600#523"    cd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks"    setenv PATH "/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer-3.2.6/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer-3.2.6/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -resolve-src-symlinks "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/MyTime.cs" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app"0#
+
+CDataModelVersionCompile "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Prayer_Tasks.momd" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/Prayer_Tasks.xcdatamodeld"
+s338116464.381648
+e338116465.231345
+r1
+xDataModelVersionCompile
+x/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Prayer_Tasks.momd
+x/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/Prayer_Tasks.xcdatamodeld
+lSLF07#2@129"DataModelVersionCompile "build/Debug-iphonesimulator/Prayer Tasks.app/Prayer_Tasks.momd" "Prayer Tasks/Prayer_Tasks.xcdatamodeld"338116464#338116465#0(0"0(0#0#86"/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/Prayer_Tasks.xcdatamodeld4524371600#465"    cd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks"    setenv PATH "/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer-3.2.6/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer-3.2.6/usr/bin/momc -XD_MOMC_TARGET_VERSION=10.6 "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/Prayer_Tasks.xcdatamodeld" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Prayer_Tasks.momd"0#
+
+CGenerateDSYMFile "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app.dSYM" "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Prayer Tasks"
+s338116467.021724
+e338116467.273036
+r1
+xGenerateDSYMFile
+x/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app.dSYM
+x/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Prayer Tasks
+lSLF07#2@128"GenerateDSYMFile "build/Debug-iphonesimulator/Prayer Tasks.app.dSYM" "build/Debug-iphonesimulator/Prayer Tasks.app/Prayer Tasks"338116467#338116467#0(0"0(0#0#105"/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Prayer Tasks4524371600#449"    cd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks"    setenv PATH "/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer-3.2.6/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer-3.2.6/usr/bin/dsymutil "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Prayer Tasks" -o "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app.dSYM"0#
+
+CLd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Prayer Tasks" normal i386
+s338116465.680770
+e338116467.021512
+r1
+xLd
+x/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Prayer Tasks
+xnormal
+xi386
+lSLF07#2@110"Link /Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Prayer Tasks338116465#338116467#0(0"0(0#0#0"4524371600#1038"    cd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks"    setenv MACOSX_DEPLOYMENT_TARGET 10.6    setenv PATH "/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer-3.2.6/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin/llvm-gcc-4.2 -arch i386 -isysroot /Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.3.sdk "-L/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator" "-F/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator" -filelist "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Objects-normal/i386/Prayer Tasks.LinkFileList" -mmacosx-version-min=10.6 -Xlinker -objc_abi_version -Xlinker 2 -framework UIKit -framework Foundation -framework CoreGraphics -framework CoreData -prebind -o "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Prayer Tasks"0#
+
+CProcessInfoPlistFile "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Info.plist" "Prayer Tasks/Prayer Tasks-Info.plist"
+s338116462.315258
+e338116462.408724
+r1
+xProcessInfoPlistFile
+x/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Info.plist
+xPrayer Tasks/Prayer Tasks-Info.plist
+lSLF07#2@44"Process Prayer Tasks/Prayer Tasks-Info.plist338116462#338116462#0(0"0(0#0#84"/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/Prayer Tasks-Info.plist17246468608#554"    cd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks"    setenv PATH "/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer-3.2.6/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    builtin-infoPlistUtility "Prayer Tasks/Prayer Tasks-Info.plist" -genpkginfo "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/PkgInfo" -expandbuildsettings -format binary -platform iphonesimulator -o "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app/Info.plist"0#
+
+CProcessPCH "/var/folders/cw/cdykb53x0cj2fc0c5crnbjpm0000gq/C/com.apple.Xcode.503/SharedPrecompiledHeaders/Prayer Tasks-Prefix-glpfhxqwzjtxrldzcunpfpoduzvc/Prayer Tasks-Prefix.pch.gch" "Prayer Tasks/Prayer Tasks-Prefix.pch" normal i386 objective-c com.apple.compilers.llvmgcc42
+s338116462.409006
+e338116464.381272
+r1
+xProcessPCH
+x/var/folders/cw/cdykb53x0cj2fc0c5crnbjpm0000gq/C/com.apple.Xcode.503/SharedPrecompiledHeaders/Prayer Tasks-Prefix-glpfhxqwzjtxrldzcunpfpoduzvc/Prayer Tasks-Prefix.pch.gch
+xPrayer Tasks/Prayer Tasks-Prefix.pch
+xnormal
+xi386
+xobjective-c
+xcom.apple.compilers.llvmgcc42
+lSLF07#2@47"Precompile Prayer Tasks/Prayer Tasks-Prefix.pch338116462#338116464#0(0"0(0#0#84"/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/Prayer Tasks-Prefix.pch4524371600#2064"    cd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks"    setenv LANG en_US.US-ASCII    setenv PATH "/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer-3.2.6/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin/llvm-gcc-4.2 -x objective-c-header -arch i386 -fmessage-length=0 -pipe -std=gnu99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wmissing-prototypes -Wreturn-type -Wunused-variable -DDEBUG=1 -isysroot /Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.3.sdk -fexceptions -mmacosx-version-min=10.6 -gdwarf-2 -fobjc-abi-version=2 -fobjc-legacy-dispatch -D__IPHONE_OS_VERSION_MIN_REQUIRED=40300 -iquote "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-generated-files.hmap" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-own-target-headers.hmap" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-all-target-headers.hmap" -iquote "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/Prayer Tasks-project-headers.hmap" "-F/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/include" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/DerivedSources/i386" "-I/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Prayer Tasks.build/Debug-iphonesimulator/Prayer Tasks.build/DerivedSources" -c "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/Prayer Tasks/Prayer Tasks-Prefix.pch" -o "/var/folders/cw/cdykb53x0cj2fc0c5crnbjpm0000gq/C/com.apple.Xcode.503/SharedPrecompiledHeaders/Prayer Tasks-Prefix-glpfhxqwzjtxrldzcunpfpoduzvc/Prayer Tasks-Prefix.pch.gch"0#
+
+CTouch "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app"
+s338116468.875881
+e338116468.882635
+r1
+xTouch
+x/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app
+lSLF07#2@98"Touch /Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app338116468#338116468#0(0"0(0#0#0"4524371600#317"    cd "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks"    setenv PATH "/Developer-3.2.6/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer-3.2.6/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /usr/bin/touch -c "/Users/issamq/Desktop/ProjectsRoot/Prayer Tasks/build/Debug-iphonesimulator/Prayer Tasks.app"0#
+

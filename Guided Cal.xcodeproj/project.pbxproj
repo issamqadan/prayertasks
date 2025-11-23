@@ -1,0 +1,1936 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		910420F216100D9E006DE3B6 /* Default-568h@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 910420F116100D9E006DE3B6 /* Default-568h@2x.png */; };
+		910420F4161039E3006DE3B6 /* Default-568h.png in Resources */ = {isa = PBXBuildFile; fileRef = 910420F3161039E3006DE3B6 /* Default-568h.png */; };
+		910420F816114481006DE3B6 /* icon12.png in Resources */ = {isa = PBXBuildFile; fileRef = 910420F516114480006DE3B6 /* icon12.png */; };
+		910420F916114481006DE3B6 /* icon12@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 910420F616114480006DE3B6 /* icon12@2x.png */; };
+		910420FA16114481006DE3B6 /* icon12@itunes.png in Resources */ = {isa = PBXBuildFile; fileRef = 910420F716114480006DE3B6 /* icon12@itunes.png */; };
+		910420FC1611483C006DE3B6 /* icon12_helpAbout.png in Resources */ = {isa = PBXBuildFile; fileRef = 910420FB1611483C006DE3B6 /* icon12_helpAbout.png */; };
+		910420FE161151B0006DE3B6 /* icon12_helpAbout@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 910420FD161151B0006DE3B6 /* icon12_helpAbout@2x.png */; };
+		910BFF0E1576FD5B00D2369B /* HelpAboutIconImg.png in Resources */ = {isa = PBXBuildFile; fileRef = 910BFF0C1576FD5B00D2369B /* HelpAboutIconImg.png */; };
+		910BFF0F1576FD5B00D2369B /* HelpAboutIconImg@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 910BFF0D1576FD5B00D2369B /* HelpAboutIconImg@2x.png */; };
+		91103E5C157C2995008B7894 /* WebViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 91103E5A157C2995008B7894 /* WebViewController.m */; };
+		91103E5D157C2995008B7894 /* WebViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 91103E5B157C2995008B7894 /* WebViewController.xib */; };
+		91117EB8147E1362005361F0 /* MonthViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 91117EB6147E1362005361F0 /* MonthViewController.m */; };
+		91117EB9147E1362005361F0 /* MonthViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 91117EB7147E1362005361F0 /* MonthViewController.xib */; };
+		91117EBF147E16B4005361F0 /* grey.png in Resources */ = {isa = PBXBuildFile; fileRef = 91117EBB147E16B4005361F0 /* grey.png */; };
+		91117EC0147E16B4005361F0 /* grey@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91117EBC147E16B4005361F0 /* grey@2x.png */; };
+		91117EC1147E16B4005361F0 /* blue.png in Resources */ = {isa = PBXBuildFile; fileRef = 91117EBD147E16B4005361F0 /* blue.png */; };
+		91117EC2147E16B4005361F0 /* blue@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91117EBE147E16B4005361F0 /* blue@2x.png */; };
+		91117EC5147F3F20005361F0 /* btnPressed.png in Resources */ = {isa = PBXBuildFile; fileRef = 91117EC3147F3F20005361F0 /* btnPressed.png */; };
+		91117EC6147F3F20005361F0 /* btnPressed@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91117EC4147F3F20005361F0 /* btnPressed@2x.png */; };
+		9119141E15A1638D0049C04A /* topbar@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9119141D15A1638D0049C04A /* topbar@2x.png */; };
+		9119142115A163BD0049C04A /* topbar.png in Resources */ = {isa = PBXBuildFile; fileRef = 9119142015A163BD0049C04A /* topbar.png */; };
+		911C4B3414CFD51B00ACC661 /* gcalicon1.png in Resources */ = {isa = PBXBuildFile; fileRef = 911C4B3114CFD51B00ACC661 /* gcalicon1.png */; };
+		911C4B3514CFD51B00ACC661 /* gcalicon1@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 911C4B3214CFD51B00ACC661 /* gcalicon1@2x.png */; };
+		911C4B3614CFD51B00ACC661 /* gcalicon1@itunes.png in Resources */ = {isa = PBXBuildFile; fileRef = 911C4B3314CFD51B00ACC661 /* gcalicon1@itunes.png */; };
+		911C4B3F14D115CF00ACC661 /* Shared.m in Sources */ = {isa = PBXBuildFile; fileRef = 911C4B3E14D115CF00ACC661 /* Shared.m */; };
+		911D95C0157C4E6B006ECD71 /* CurrLoc.png in Resources */ = {isa = PBXBuildFile; fileRef = 911D95BE157C4E6B006ECD71 /* CurrLoc.png */; };
+		911D95C1157C4E6B006ECD71 /* CurrLoc@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 911D95BF157C4E6B006ECD71 /* CurrLoc@2x.png */; };
+		911D95C5157C5276006ECD71 /* showLoc.png in Resources */ = {isa = PBXBuildFile; fileRef = 911D95C3157C5276006ECD71 /* showLoc.png */; };
+		911D95C6157C5276006ECD71 /* showLoc@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 911D95C4157C5276006ECD71 /* showLoc@2x.png */; };
+		911D95C9157C56DE006ECD71 /* calMethod.png in Resources */ = {isa = PBXBuildFile; fileRef = 911D95C7157C56DE006ECD71 /* calMethod.png */; };
+		911D95CA157C56DE006ECD71 /* calMethod@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 911D95C8157C56DE006ECD71 /* calMethod@2x.png */; };
+		911D95CD157C5C8F006ECD71 /* asrCalc.png in Resources */ = {isa = PBXBuildFile; fileRef = 911D95CB157C5C8F006ECD71 /* asrCalc.png */; };
+		911D95CE157C5C8F006ECD71 /* asrCalc@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 911D95CC157C5C8F006ECD71 /* asrCalc@2x.png */; };
+		911D95D1157C61A8006ECD71 /* deleteIcon.png in Resources */ = {isa = PBXBuildFile; fileRef = 911D95CF157C61A8006ECD71 /* deleteIcon.png */; };
+		911D95D2157C61A8006ECD71 /* deleteIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 911D95D0157C61A8006ECD71 /* deleteIcon@2x.png */; };
+		911D95D5157C66EB006ECD71 /* helpAboutIcon.png in Resources */ = {isa = PBXBuildFile; fileRef = 911D95D3157C66EB006ECD71 /* helpAboutIcon.png */; };
+		911D95D6157C66EB006ECD71 /* helpAboutIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 911D95D4157C66EB006ECD71 /* helpAboutIcon@2x.png */; };
+		911D95D9157C68AC006ECD71 /* helpIcon.png in Resources */ = {isa = PBXBuildFile; fileRef = 911D95D7157C68AC006ECD71 /* helpIcon.png */; };
+		911D95DA157C68AC006ECD71 /* helpIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 911D95D8157C68AC006ECD71 /* helpIcon@2x.png */; };
+		911D95DD157C6CBB006ECD71 /* knownIssuesIcon.png in Resources */ = {isa = PBXBuildFile; fileRef = 911D95DB157C6CBB006ECD71 /* knownIssuesIcon.png */; };
+		911D95DE157C6CBB006ECD71 /* knownIssuesIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 911D95DC157C6CBB006ECD71 /* knownIssuesIcon@2x.png */; };
+		911D95E1157C6F5B006ECD71 /* annoucement.png in Resources */ = {isa = PBXBuildFile; fileRef = 911D95DF157C6F5B006ECD71 /* annoucement.png */; };
+		911D95E2157C6F5B006ECD71 /* annoucement@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 911D95E0157C6F5B006ECD71 /* annoucement@2x.png */; };
+		91210C3A15758BBB002E8F81 /* IconSalatEvents.png in Resources */ = {isa = PBXBuildFile; fileRef = 91210C3815758BBB002E8F81 /* IconSalatEvents.png */; };
+		91210C3B15758BBB002E8F81 /* IconSalatEvents@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91210C3915758BBB002E8F81 /* IconSalatEvents@2x.png */; };
+		9126376B14776CF10034C296 /* AddPrayerEventViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 9126376914776CF10034C296 /* AddPrayerEventViewController.m */; };
+		9126376C14776CF10034C296 /* AddPrayerEventViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 9126376A14776CF10034C296 /* AddPrayerEventViewController.xib */; };
+		91302CB8163C989500D506BC /* icon_12@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91302CB6163C989500D506BC /* icon_12@2x.png */; };
+		913691CA145F983300096975 /* DateNavBG1.png in Resources */ = {isa = PBXBuildFile; fileRef = 913691C8145F983300096975 /* DateNavBG1.png */; };
+		913691CB145F983300096975 /* DateNavBG1@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 913691C9145F983300096975 /* DateNavBG1@2x.png */; };
+		913691CF145FBD6500096975 /* Seperator.png in Resources */ = {isa = PBXBuildFile; fileRef = 913691CD145FBD6500096975 /* Seperator.png */; };
+		913691D0145FBD6500096975 /* Seperator@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 913691CE145FBD6500096975 /* Seperator@2x.png */; };
+		913691DE1460C1DF00096975 /* CalViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 913691DD1460C1DF00096975 /* CalViewController.m */; };
+		913691E11460C2A300096975 /* EventKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 913691DF1460C2A300096975 /* EventKit.framework */; };
+		913691E21460C2A300096975 /* EventKitUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 913691E01460C2A300096975 /* EventKitUI.framework */; };
+		913691E41460C47D00096975 /* CalViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 913691E31460C47D00096975 /* CalViewController.xib */; };
+		91378FA3147B68350003F229 /* Calendars.plist in Resources */ = {isa = PBXBuildFile; fileRef = 91378FA2147B68350003F229 /* Calendars.plist */; };
+		91378FA7147B68D80003F229 /* DFetch.m in Sources */ = {isa = PBXBuildFile; fileRef = 91378FA6147B68D80003F229 /* DFetch.m */; };
+		914225ED1474E90B00032ED1 /* AddEvents.png in Resources */ = {isa = PBXBuildFile; fileRef = 914225E91474E90B00032ED1 /* AddEvents.png */; };
+		914225EE1474E90B00032ED1 /* AddEvents@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 914225EA1474E90B00032ED1 /* AddEvents@2x.png */; };
+		914225EF1474E90B00032ED1 /* addPrayerEvents.png in Resources */ = {isa = PBXBuildFile; fileRef = 914225EB1474E90B00032ED1 /* addPrayerEvents.png */; };
+		914225F01474E90B00032ED1 /* addPrayerEvents@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 914225EC1474E90B00032ED1 /* addPrayerEvents@2x.png */; };
+		91463E0A15AFEEEB00D1C9C2 /* DayViewHourNew1.png in Resources */ = {isa = PBXBuildFile; fileRef = 91463E0815AFEEEB00D1C9C2 /* DayViewHourNew1.png */; };
+		91463E0B15AFEEEB00D1C9C2 /* DayViewHourNew1@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91463E0915AFEEEB00D1C9C2 /* DayViewHourNew1@2x.png */; };
+		914BFFF114CD0C8F0037D662 /* DateNavDGL.png in Resources */ = {isa = PBXBuildFile; fileRef = 914BFFEF14CD0C8F0037D662 /* DateNavDGL.png */; };
+		914BFFF214CD0C8F0037D662 /* DateNavDGL@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 914BFFF014CD0C8F0037D662 /* DateNavDGL@2x.png */; };
+		915401851562372C00109F19 /* oneDayBG.png in Resources */ = {isa = PBXBuildFile; fileRef = 915401811562372C00109F19 /* oneDayBG.png */; };
+		915401861562372C00109F19 /* OneDayWithEvents.png in Resources */ = {isa = PBXBuildFile; fileRef = 915401821562372C00109F19 /* OneDayWithEvents.png */; };
+		915401871562372C00109F19 /* OneDayWithEvents@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 915401831562372C00109F19 /* OneDayWithEvents@2x.png */; };
+		915401881562372C00109F19 /* oneDayBG@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 915401841562372C00109F19 /* oneDayBG@2x.png */; };
+		916155A214DE53B9005F5015 /* secheaderbg.png in Resources */ = {isa = PBXBuildFile; fileRef = 916155A014DE53B9005F5015 /* secheaderbg.png */; };
+		916155A314DE53B9005F5015 /* secheaderbg@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 916155A114DE53B9005F5015 /* secheaderbg@2x.png */; };
+		916155A714DE7C2E005F5015 /* eventBtn.png in Resources */ = {isa = PBXBuildFile; fileRef = 916155A514DE7C2E005F5015 /* eventBtn.png */; };
+		916155A814DE7C2E005F5015 /* eventBtn@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 916155A614DE7C2E005F5015 /* eventBtn@2x.png */; };
+		9163A5EA14970D6A00228755 /* prayerMenu.png in Resources */ = {isa = PBXBuildFile; fileRef = 9163A5E814970D6A00228755 /* prayerMenu.png */; };
+		9163A5EB14970D6A00228755 /* prayerMenu@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9163A5E914970D6A00228755 /* prayerMenu@2x.png */; };
+		9163A5EF149722EE00228755 /* prayerMenuB.png in Resources */ = {isa = PBXBuildFile; fileRef = 9163A5ED149722EE00228755 /* prayerMenuB.png */; };
+		9163A5F0149722EE00228755 /* prayerMenuB@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9163A5EE149722EE00228755 /* prayerMenuB@2x.png */; };
+		9163A5F3149866FA00228755 /* prayerMenuB1.png in Resources */ = {isa = PBXBuildFile; fileRef = 9163A5F1149866FA00228755 /* prayerMenuB1.png */; };
+		9163A5F4149866FA00228755 /* prayerMenuB1@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9163A5F2149866FA00228755 /* prayerMenuB1@2x.png */; };
+		9163A5F7149985BA00228755 /* prayerMenuL.png in Resources */ = {isa = PBXBuildFile; fileRef = 9163A5F5149985BA00228755 /* prayerMenuL.png */; };
+		9163A5F8149985BA00228755 /* prayerMenuL@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9163A5F6149985BA00228755 /* prayerMenuL@2x.png */; };
+		9163A5FB1499BC0700228755 /* greyEvents.png in Resources */ = {isa = PBXBuildFile; fileRef = 9163A5F91499BC0600228755 /* greyEvents.png */; };
+		9163A5FC1499BC0700228755 /* greyEvents@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9163A5FA1499BC0600228755 /* greyEvents@2x.png */; };
+		9163A603149B1F6000228755 /* red.png in Resources */ = {isa = PBXBuildFile; fileRef = 9163A601149B1F6000228755 /* red.png */; };
+		9163A604149B1F6000228755 /* red@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9163A602149B1F6000228755 /* red@2x.png */; };
+		9163A60F149C305000228755 /* WaitUntilDone.m in Sources */ = {isa = PBXBuildFile; fileRef = 9163A60E149C305000228755 /* WaitUntilDone.m */; };
+		9167A8D51487358F00A07954 /* ItemSelectViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 9167A8D31487358F00A07954 /* ItemSelectViewController.m */; };
+		9167A8D61487358F00A07954 /* ItemSelectViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 9167A8D41487358F00A07954 /* ItemSelectViewController.xib */; };
+		9167A8DA1487373400A07954 /* tbleViewTemplate.m in Sources */ = {isa = PBXBuildFile; fileRef = 9167A8D91487373400A07954 /* tbleViewTemplate.m */; };
+		9167A8E11487511500A07954 /* coolMenu.png in Resources */ = {isa = PBXBuildFile; fileRef = 9167A8DF1487511500A07954 /* coolMenu.png */; };
+		9167A8E21487511500A07954 /* coolMenu@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9167A8E01487511500A07954 /* coolMenu@2x.png */; };
+		9167A8F1148B24DD00A07954 /* mnuViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 9167A8EF148B24DC00A07954 /* mnuViewController.m */; };
+		9167A8F2148B24DD00A07954 /* mnuViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 9167A8F0148B24DC00A07954 /* mnuViewController.xib */; };
+		9167A8FB148B59CE00A07954 /* about.png in Resources */ = {isa = PBXBuildFile; fileRef = 9167A8F3148B59CE00A07954 /* about.png */; };
+		9167A8FC148B59CE00A07954 /* about@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9167A8F4148B59CE00A07954 /* about@2x.png */; };
+		9167A8FD148B59CE00A07954 /* iconGoto.png in Resources */ = {isa = PBXBuildFile; fileRef = 9167A8F5148B59CE00A07954 /* iconGoto.png */; };
+		9167A8FE148B59CE00A07954 /* iconGoto@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9167A8F6148B59CE00A07954 /* iconGoto@2x.png */; };
+		9167A8FF148B59CE00A07954 /* iconToday.png in Resources */ = {isa = PBXBuildFile; fileRef = 9167A8F7148B59CE00A07954 /* iconToday.png */; };
+		9167A900148B59CE00A07954 /* iconToday@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9167A8F8148B59CE00A07954 /* iconToday@2x.png */; };
+		9167A901148B59CE00A07954 /* iconSetting.png in Resources */ = {isa = PBXBuildFile; fileRef = 9167A8F9148B59CE00A07954 /* iconSetting.png */; };
+		9167A902148B59CE00A07954 /* iconSetting@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9167A8FA148B59CE00A07954 /* iconSetting@2x.png */; };
+		9167A905148C641B00A07954 /* Overlay.m in Sources */ = {isa = PBXBuildFile; fileRef = 9167A904148C641A00A07954 /* Overlay.m */; };
+		9167A90C148DCAB300A07954 /* coolMenu1@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9167A90A148DCAB300A07954 /* coolMenu1@2x.png */; };
+		9167A90D148DCAB300A07954 /* coolMenu1.png in Resources */ = {isa = PBXBuildFile; fileRef = 9167A90B148DCAB300A07954 /* coolMenu1.png */; };
+		9167A925149359D200A07954 /* coolMenu2.png in Resources */ = {isa = PBXBuildFile; fileRef = 9167A923149359D100A07954 /* coolMenu2.png */; };
+		9167A926149359D200A07954 /* coolMenu2@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9167A924149359D100A07954 /* coolMenu2@2x.png */; };
+		9169DA8916648DF300990E87 /* dlsIcon.png in Resources */ = {isa = PBXBuildFile; fileRef = 9169DA8716648DF300990E87 /* dlsIcon.png */; };
+		9169DA8A16648DF300990E87 /* dlsIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9169DA8816648DF300990E87 /* dlsIcon@2x.png */; };
+		916A25D9144BF8320015AF70 /* PrayerFactory.m in Sources */ = {isa = PBXBuildFile; fileRef = 916A25D8144BF8320015AF70 /* PrayerFactory.m */; };
+		91701138145545F400EA0836 /* PrayerTimePointer.m in Sources */ = {isa = PBXBuildFile; fileRef = 91701136145545F400EA0836 /* PrayerTimePointer.m */; };
+		91701139145545F400EA0836 /* PrayerTimePointer.xib in Resources */ = {isa = PBXBuildFile; fileRef = 91701137145545F400EA0836 /* PrayerTimePointer.xib */; };
+		9170113D14554B9E00EA0836 /* pointer.png in Resources */ = {isa = PBXBuildFile; fileRef = 9170113B14554B9E00EA0836 /* pointer.png */; };
+		9170113E14554B9E00EA0836 /* pointer@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9170113C14554B9E00EA0836 /* pointer@2x.png */; };
+		9171AC3F14F1D2ED00AE1258 /* EventBG.png in Resources */ = {isa = PBXBuildFile; fileRef = 9171AC3D14F1D2ED00AE1258 /* EventBG.png */; };
+		9171AC4014F1D2ED00AE1258 /* EventBG@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9171AC3E14F1D2ED00AE1258 /* EventBG@2x.png */; };
+		9171AC4414F20EC800AE1258 /* DayViewHourNew.png in Resources */ = {isa = PBXBuildFile; fileRef = 9171AC4214F20EC800AE1258 /* DayViewHourNew.png */; };
+		9171AC4514F20EC800AE1258 /* DayViewHourNew@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9171AC4314F20EC800AE1258 /* DayViewHourNew@2x.png */; };
+		9171AC4914F3409B00AE1258 /* NewEventViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 9171AC4714F3409A00AE1258 /* NewEventViewController.m */; };
+		9171AC4A14F3409B00AE1258 /* NewEventViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 9171AC4814F3409A00AE1258 /* NewEventViewController.xib */; };
+		9171AC4D14F3652B00AE1258 /* NewEventMenu.png in Resources */ = {isa = PBXBuildFile; fileRef = 9171AC4B14F3652900AE1258 /* NewEventMenu.png */; };
+		9171AC4E14F3652B00AE1258 /* NewEventMenu@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9171AC4C14F3652A00AE1258 /* NewEventMenu@2x.png */; };
+		9171AC5114F3760800AE1258 /* coolMenu3.png in Resources */ = {isa = PBXBuildFile; fileRef = 9171AC4F14F3760600AE1258 /* coolMenu3.png */; };
+		9171AC5214F3760800AE1258 /* coolMenu3@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9171AC5014F3760700AE1258 /* coolMenu3@2x.png */; };
+		917424A6155B6762007DED15 /* PrayerListDataSource.m in Sources */ = {isa = PBXBuildFile; fileRef = 917424A5155B6762007DED15 /* PrayerListDataSource.m */; };
+		91754E2F1576EF2300BFDCDE /* HelpAboutViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 91754E2D1576EF2200BFDCDE /* HelpAboutViewController.m */; };
+		91754E301576EF2300BFDCDE /* HelpAboutViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 91754E2E1576EF2200BFDCDE /* HelpAboutViewController.xib */; };
+		91754E341576F01D00BFDCDE /* gcalicon1itunes.png in Resources */ = {isa = PBXBuildFile; fileRef = 91754E321576F01D00BFDCDE /* gcalicon1itunes.png */; };
+		91754E351576F01D00BFDCDE /* gcalicon1itunes@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91754E331576F01D00BFDCDE /* gcalicon1itunes@2x.png */; };
+		917939FF155A33DC00B85791 /* pickedDayAndToday.png in Resources */ = {isa = PBXBuildFile; fileRef = 917939FD155A33DC00B85791 /* pickedDayAndToday.png */; };
+		91793A00155A33DC00B85791 /* pickedDayAndToday@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 917939FE155A33DC00B85791 /* pickedDayAndToday@2x.png */; };
+		9183735814C3E20100CD1B0A /* TextFieldCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 9183735714C3E20100CD1B0A /* TextFieldCell.xib */; };
+		9183735B14C3E6F500CD1B0A /* TextFieldCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 9183735A14C3E6F500CD1B0A /* TextFieldCell.m */; };
+		9188955D15981F9000EF4D32 /* AppIcon120.png in Resources */ = {isa = PBXBuildFile; fileRef = 9188955B15981F9000EF4D32 /* AppIcon120.png */; };
+		9188955E15981F9000EF4D32 /* AppIcon120@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9188955C15981F9000EF4D32 /* AppIcon120@2x.png */; };
+		918895611598314D00EF4D32 /* prayerIcon.png in Resources */ = {isa = PBXBuildFile; fileRef = 9188955F1598314D00EF4D32 /* prayerIcon.png */; };
+		918895621598314D00EF4D32 /* prayerIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 918895601598314D00EF4D32 /* prayerIcon@2x.png */; };
+		9188956515996EFB00EF4D32 /* addMenu.png in Resources */ = {isa = PBXBuildFile; fileRef = 9188956315996EFB00EF4D32 /* addMenu.png */; };
+		9188956615996EFB00EF4D32 /* addMenu@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9188956415996EFB00EF4D32 /* addMenu@2x.png */; };
+		9188956B159977C000EF4D32 /* addNewPrayerTimeEventIcon.png in Resources */ = {isa = PBXBuildFile; fileRef = 91889567159977BF00EF4D32 /* addNewPrayerTimeEventIcon.png */; };
+		9188956C159977C000EF4D32 /* addNewPrayerTimeEventIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91889568159977C000EF4D32 /* addNewPrayerTimeEventIcon@2x.png */; };
+		9188956D159977C000EF4D32 /* addNewTimeEventIcon.png in Resources */ = {isa = PBXBuildFile; fileRef = 91889569159977C000EF4D32 /* addNewTimeEventIcon.png */; };
+		9188956E159977C000EF4D32 /* addNewTimeEventIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9188956A159977C000EF4D32 /* addNewTimeEventIcon@2x.png */; };
+		9190161F14FDD02500C6A2C8 /* addEvents1.png in Resources */ = {isa = PBXBuildFile; fileRef = 9190161D14FDD02500C6A2C8 /* addEvents1.png */; };
+		9190162014FDD02500C6A2C8 /* addEvents1@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9190161E14FDD02500C6A2C8 /* addEvents1@2x.png */; };
+		9190162414FDE07F00C6A2C8 /* addSalatEvents1.png in Resources */ = {isa = PBXBuildFile; fileRef = 9190162214FDE07F00C6A2C8 /* addSalatEvents1.png */; };
+		9190162514FDE07F00C6A2C8 /* addSalatEvents1@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9190162314FDE07F00C6A2C8 /* addSalatEvents1@2x.png */; };
+		919418BF1553906400D6FF77 /* CalculationOptionsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 919418BD1553906400D6FF77 /* CalculationOptionsViewController.m */; };
+		919418C01553906400D6FF77 /* CalculationOptionsViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 919418BE1553906400D6FF77 /* CalculationOptionsViewController.xib */; };
+		91955E5215C504F500F3640B /* ToggleButtonViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 91955E5015C504F500F3640B /* ToggleButtonViewController.m */; };
+		91955E5315C504F500F3640B /* ToggleButtonViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 91955E5115C504F500F3640B /* ToggleButtonViewController.xib */; };
+		9197FDA71457CDBC00808C63 /* PrayerPeriodBlock.m in Sources */ = {isa = PBXBuildFile; fileRef = 9197FDA61457CDBC00808C63 /* PrayerPeriodBlock.m */; };
+		9197FDAC1459177900808C63 /* DateNavigationController.m in Sources */ = {isa = PBXBuildFile; fileRef = 9197FDAA1459177800808C63 /* DateNavigationController.m */; };
+		9197FDAD1459177900808C63 /* DateNavigationController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 9197FDAB1459177800808C63 /* DateNavigationController.xib */; };
+		9197FDB0145919A800808C63 /* DateNavBG.png in Resources */ = {isa = PBXBuildFile; fileRef = 9197FDAE145919A800808C63 /* DateNavBG.png */; };
+		9197FDB1145919A800808C63 /* DateNavBG@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9197FDAF145919A800808C63 /* DateNavBG@2x.png */; };
+		9197FDB4145A6ACE00808C63 /* DayViewHour1.png in Resources */ = {isa = PBXBuildFile; fileRef = 9197FDB2145A6ACE00808C63 /* DayViewHour1.png */; };
+		9197FDB5145A6ACE00808C63 /* DayViewHour1@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9197FDB3145A6ACE00808C63 /* DayViewHour1@2x.png */; };
+		9197FDB8145BA6BE00808C63 /* shadowLine.png in Resources */ = {isa = PBXBuildFile; fileRef = 9197FDB6145BA6BE00808C63 /* shadowLine.png */; };
+		9197FDB9145BA6BE00808C63 /* shadowLine@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9197FDB7145BA6BE00808C63 /* shadowLine@2x.png */; };
+		919D0846144D2A53009E1647 /* PrayerPeriodsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 919D0844144D2A53009E1647 /* PrayerPeriodsViewController.m */; };
+		919D0847144D2A53009E1647 /* PrayerPeriodsViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 919D0845144D2A53009E1647 /* PrayerPeriodsViewController.xib */; };
+		919D084B144D462D009E1647 /* PrayerPeriodsView.m in Sources */ = {isa = PBXBuildFile; fileRef = 919D084A144D462D009E1647 /* PrayerPeriodsView.m */; };
+		919D084E144FE339009E1647 /* UIView+FixedAPI.m in Sources */ = {isa = PBXBuildFile; fileRef = 919D084D144FE339009E1647 /* UIView+FixedAPI.m */; };
+		919FF1E71442B6A600BCDA10 /* prayerTasks.png in Resources */ = {isa = PBXBuildFile; fileRef = 919FF1E51442B6A600BCDA10 /* prayerTasks.png */; };
+		919FF1E81442B6A600BCDA10 /* prayerTasks@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 919FF1E61442B6A600BCDA10 /* prayerTasks@2x.png */; };
+		91A1B972145E50BF003286B3 /* WaitingViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 91A1B971145E50BF003286B3 /* WaitingViewController.m */; };
+		91A4957A14807EB4003EBC15 /* MonthStripSelector.m in Sources */ = {isa = PBXBuildFile; fileRef = 91A4957814807EB4003EBC15 /* MonthStripSelector.m */; };
+		91A4957B14807EB4003EBC15 /* MonthStripSelector.xib in Resources */ = {isa = PBXBuildFile; fileRef = 91A4957914807EB4003EBC15 /* MonthStripSelector.xib */; };
+		91A495831480F1B5003EBC15 /* monthBtn.png in Resources */ = {isa = PBXBuildFile; fileRef = 91A495811480F1B5003EBC15 /* monthBtn.png */; };
+		91A495841480F1B5003EBC15 /* monthBtn@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91A495821480F1B5003EBC15 /* monthBtn@2x.png */; };
+		91A495881481B74B003EBC15 /* DayViewPreviewViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 91A495861481B74B003EBC15 /* DayViewPreviewViewController.m */; };
+		91A495891481B74B003EBC15 /* DayViewPreviewViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 91A495871481B74B003EBC15 /* DayViewPreviewViewController.xib */; };
+		91A495921481F46B003EBC15 /* btnPrev.png in Resources */ = {isa = PBXBuildFile; fileRef = 91A4958E1481F46B003EBC15 /* btnPrev.png */; };
+		91A495931481F46B003EBC15 /* btnPrev@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91A4958F1481F46B003EBC15 /* btnPrev@2x.png */; };
+		91A495941481F46B003EBC15 /* btnNext.png in Resources */ = {isa = PBXBuildFile; fileRef = 91A495901481F46B003EBC15 /* btnNext.png */; };
+		91A495951481F46B003EBC15 /* btnNext@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91A495911481F46B003EBC15 /* btnNext@2x.png */; };
+		91A49598148242EA003EBC15 /* lightline.png in Resources */ = {isa = PBXBuildFile; fileRef = 91A49596148242EA003EBC15 /* lightline.png */; };
+		91A49599148242EA003EBC15 /* lightline@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91A49597148242EA003EBC15 /* lightline@2x.png */; };
+		91A4959C14832DD5003EBC15 /* PrayerTimesCalendarItems.m in Sources */ = {isa = PBXBuildFile; fileRef = 91A4959B14832DD4003EBC15 /* PrayerTimesCalendarItems.m */; };
+		91A4959F14832F41003EBC15 /* clothBG.png in Resources */ = {isa = PBXBuildFile; fileRef = 91A4959D14832F41003EBC15 /* clothBG.png */; };
+		91A495A014832F41003EBC15 /* clothBG@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91A4959E14832F41003EBC15 /* clothBG@2x.png */; };
+		91A495A3148346BA003EBC15 /* SavedSettings.m in Sources */ = {isa = PBXBuildFile; fileRef = 91A495A2148346B9003EBC15 /* SavedSettings.m */; };
+		91ACF1B1158944980094FD08 /* calviewIconDay.png in Resources */ = {isa = PBXBuildFile; fileRef = 91ACF1AF158944980094FD08 /* calviewIconDay.png */; };
+		91ACF1B2158944980094FD08 /* calviewIconDay@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91ACF1B0158944980094FD08 /* calviewIconDay@2x.png */; };
+		91ACF1B6158949280094FD08 /* calviewIconMonth.png in Resources */ = {isa = PBXBuildFile; fileRef = 91ACF1B4158949280094FD08 /* calviewIconMonth.png */; };
+		91ACF1B7158949280094FD08 /* calviewIconMonth@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91ACF1B5158949280094FD08 /* calviewIconMonth@2x.png */; };
+		91ACF1BA158971020094FD08 /* appearanceArabicEnglish.png in Resources */ = {isa = PBXBuildFile; fileRef = 91ACF1B8158971020094FD08 /* appearanceArabicEnglish.png */; };
+		91ACF1BB158971020094FD08 /* appearanceArabicEnglish@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91ACF1B9158971020094FD08 /* appearanceArabicEnglish@2x.png */; };
+		91ACF1BF158AF43B0094FD08 /* coolIcon.png in Resources */ = {isa = PBXBuildFile; fileRef = 91ACF1BC158AF43B0094FD08 /* coolIcon.png */; };
+		91ACF1C0158AF43B0094FD08 /* coolIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91ACF1BD158AF43B0094FD08 /* coolIcon@2x.png */; };
+		91ACF1C1158AF43B0094FD08 /* coolIcon@itunes.png in Resources */ = {isa = PBXBuildFile; fileRef = 91ACF1BE158AF43B0094FD08 /* coolIcon@itunes.png */; };
+		91ACF1C5158C57600094FD08 /* AppIcon101.png in Resources */ = {isa = PBXBuildFile; fileRef = 91ACF1C2158C57600094FD08 /* AppIcon101.png */; };
+		91ACF1C6158C57600094FD08 /* AppIcon101@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91ACF1C3158C57600094FD08 /* AppIcon101@2x.png */; };
+		91ACF1C7158C57600094FD08 /* AppIcon101@itunes.png in Resources */ = {isa = PBXBuildFile; fileRef = 91ACF1C4158C57600094FD08 /* AppIcon101@itunes.png */; };
+		91AD8A831557A59700969A33 /* pickedDayBtn.png in Resources */ = {isa = PBXBuildFile; fileRef = 91AD8A811557A59700969A33 /* pickedDayBtn.png */; };
+		91AD8A841557A59700969A33 /* pickedDayBtn@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91AD8A821557A59700969A33 /* pickedDayBtn@2x.png */; };
+		91ADA152158ECA1A00D072E3 /* AppIcon110.png in Resources */ = {isa = PBXBuildFile; fileRef = 91ADA14F158ECA1A00D072E3 /* AppIcon110.png */; };
+		91ADA153158ECA1A00D072E3 /* AppIcon110@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91ADA150158ECA1A00D072E3 /* AppIcon110@2x.png */; };
+		91ADA154158ECA1A00D072E3 /* AppIcon110@itunes.png in Resources */ = {isa = PBXBuildFile; fileRef = 91ADA151158ECA1A00D072E3 /* AppIcon110@itunes.png */; };
+		91ADA157158ECC9600D072E3 /* Default.png in Resources */ = {isa = PBXBuildFile; fileRef = 91ADA155158ECC9500D072E3 /* Default.png */; };
+		91ADA158158ECC9600D072E3 /* Default@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91ADA156158ECC9500D072E3 /* Default@2x.png */; };
+		91B8DBB814761BE600E60D76 /* BottomBarBG.png in Resources */ = {isa = PBXBuildFile; fileRef = 91B8DBB414761BE600E60D76 /* BottomBarBG.png */; };
+		91B8DBB914761BE600E60D76 /* BottomBarBG@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91B8DBB514761BE600E60D76 /* BottomBarBG@2x.png */; };
+		91B8DBBA14761BE600E60D76 /* TopBarBG.png in Resources */ = {isa = PBXBuildFile; fileRef = 91B8DBB614761BE600E60D76 /* TopBarBG.png */; };
+		91B8DBBB14761BE600E60D76 /* TopBarBG@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91B8DBB714761BE600E60D76 /* TopBarBG@2x.png */; };
+		91C228A514AD681C00B3095C /* PrayerPickerViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 91C228A314AD681C00B3095C /* PrayerPickerViewController.m */; };
+		91C228A614AD681C00B3095C /* PrayerPickerViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 91C228A414AD681C00B3095C /* PrayerPickerViewController.xib */; };
+		91C50FC91558E1E3003E5BC6 /* pickedDayEvent.png in Resources */ = {isa = PBXBuildFile; fileRef = 91C50FC31558E1E3003E5BC6 /* pickedDayEvent.png */; };
+		91C50FCA1558E1E3003E5BC6 /* pickedDayEvent@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91C50FC41558E1E3003E5BC6 /* pickedDayEvent@2x.png */; };
+		91C50FCB1558E1E3003E5BC6 /* todayEvent.png in Resources */ = {isa = PBXBuildFile; fileRef = 91C50FC51558E1E3003E5BC6 /* todayEvent.png */; };
+		91C50FCC1558E1E3003E5BC6 /* todayEvent@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91C50FC61558E1E3003E5BC6 /* todayEvent@2x.png */; };
+		91C50FCD1558E1E3003E5BC6 /* daysWithEvents.png in Resources */ = {isa = PBXBuildFile; fileRef = 91C50FC71558E1E3003E5BC6 /* daysWithEvents.png */; };
+		91C50FCE1558E1E3003E5BC6 /* daysWithEvents@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91C50FC81558E1E3003E5BC6 /* daysWithEvents@2x.png */; };
+		91C58D2E15E7582B00A6DF52 /* appIcon.png in Resources */ = {isa = PBXBuildFile; fileRef = 91C58D2B15E7582B00A6DF52 /* appIcon.png */; };
+		91C58D2F15E7582B00A6DF52 /* appIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91C58D2C15E7582B00A6DF52 /* appIcon@2x.png */; };
+		91C58D3015E7582B00A6DF52 /* appIcon@itunes.png in Resources */ = {isa = PBXBuildFile; fileRef = 91C58D2D15E7582B00A6DF52 /* appIcon@itunes.png */; };
+		91C8A2B7157888D50021A076 /* InviteContactViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 91C8A2B5157888D50021A076 /* InviteContactViewController.m */; };
+		91C8A2B8157888D50021A076 /* InviteContactViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 91C8A2B6157888D50021A076 /* InviteContactViewController.xib */; };
+		91CA023A14B27BB300101A0C /* UINavigationBar+BG.m in Sources */ = {isa = PBXBuildFile; fileRef = 91CA023914B27BB200101A0C /* UINavigationBar+BG.m */; };
+		91CA023E14B288A000101A0C /* addPrayerTasks.png in Resources */ = {isa = PBXBuildFile; fileRef = 91CA023C14B288A000101A0C /* addPrayerTasks.png */; };
+		91CA023F14B288A000101A0C /* addPrayerTasks@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91CA023D14B288A000101A0C /* addPrayerTasks@2x.png */; };
+		91CA024214B2E98800101A0C /* addPrayerTasks1.png in Resources */ = {isa = PBXBuildFile; fileRef = 91CA024014B2E98800101A0C /* addPrayerTasks1.png */; };
+		91CA024314B2E98800101A0C /* addPrayerTasks1@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91CA024114B2E98800101A0C /* addPrayerTasks1@2x.png */; };
+		91CA832D1589346F0065FF10 /* calviewIconList.png in Resources */ = {isa = PBXBuildFile; fileRef = 91CA832B1589346F0065FF10 /* calviewIconList.png */; };
+		91CA832E1589346F0065FF10 /* calviewIconList@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91CA832C1589346F0065FF10 /* calviewIconList@2x.png */; };
+		91CAF1FE14D6552B00D45840 /* DatePickerViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 91CAF1FC14D6552B00D45840 /* DatePickerViewController.m */; };
+		91CAF1FF14D6552B00D45840 /* DatePickerViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 91CAF1FD14D6552B00D45840 /* DatePickerViewController.xib */; };
+		91CBF20414639A2E00E9F78A /* NSDate-Utilities.m in Sources */ = {isa = PBXBuildFile; fileRef = 91CBF20114639A2E00E9F78A /* NSDate-Utilities.m */; };
+		91CBF20514639A2E00E9F78A /* TimeFormatters.m in Sources */ = {isa = PBXBuildFile; fileRef = 91CBF20314639A2E00E9F78A /* TimeFormatters.m */; };
+		91CBF20E1463A48D00E9F78A /* CalendarPeriodsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 91CBF20C1463A48C00E9F78A /* CalendarPeriodsViewController.m */; };
+		91CBF20F1463A48D00E9F78A /* CalendarPeriodsViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 91CBF20D1463A48C00E9F78A /* CalendarPeriodsViewController.xib */; };
+		91CBF212146614E800E9F78A /* prayerPointer.png in Resources */ = {isa = PBXBuildFile; fileRef = 91CBF210146614E800E9F78A /* prayerPointer.png */; };
+		91CBF213146614E800E9F78A /* prayerPointer@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91CBF211146614E800E9F78A /* prayerPointer@2x.png */; };
+		91D24B261569E6EA00448042 /* todayWithEvents.png in Resources */ = {isa = PBXBuildFile; fileRef = 91D24B201569E6EA00448042 /* todayWithEvents.png */; };
+		91D24B271569E6EA00448042 /* todayWithEvents@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91D24B211569E6EA00448042 /* todayWithEvents@2x.png */; };
+		91D24B281569E6EA00448042 /* pickedDayWithEvents.png in Resources */ = {isa = PBXBuildFile; fileRef = 91D24B221569E6EA00448042 /* pickedDayWithEvents.png */; };
+		91D24B291569E6EA00448042 /* pickedDayWithEvents@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91D24B231569E6EA00448042 /* pickedDayWithEvents@2x.png */; };
+		91D24B2A1569E6EA00448042 /* pickedTodayWithEvents.png in Resources */ = {isa = PBXBuildFile; fileRef = 91D24B241569E6EA00448042 /* pickedTodayWithEvents.png */; };
+		91D24B2B1569E6EA00448042 /* pickedTodayWithEvents@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91D24B251569E6EA00448042 /* pickedTodayWithEvents@2x.png */; };
+		91D24B2F1569ED8800448042 /* DateNavigatorBG.png in Resources */ = {isa = PBXBuildFile; fileRef = 91D24B2D1569ED8800448042 /* DateNavigatorBG.png */; };
+		91D24B301569ED8800448042 /* DateNavigatorBG@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91D24B2E1569ED8800448042 /* DateNavigatorBG@2x.png */; };
+		91D24B34156B4E9500448042 /* CustomeAnglesViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 91D24B32156B4E9400448042 /* CustomeAnglesViewController.m */; };
+		91D24B35156B4E9500448042 /* CustomeAnglesViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 91D24B33156B4E9500448042 /* CustomeAnglesViewController.xib */; };
+		91D24B38156C906400448042 /* stepperBG.png in Resources */ = {isa = PBXBuildFile; fileRef = 91D24B36156C906400448042 /* stepperBG.png */; };
+		91D24B39156C906400448042 /* stepperBG@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91D24B37156C906400448042 /* stepperBG@2x.png */; };
+		91D29D99157195B700941AD8 /* discolosure.png in Resources */ = {isa = PBXBuildFile; fileRef = 91D29D97157195B700941AD8 /* discolosure.png */; };
+		91D29D9A157195B700941AD8 /* discolosure@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91D29D98157195B700941AD8 /* discolosure@2x.png */; };
+		91E029851640B134000A03D1 /* icon_12@itunes.png in Resources */ = {isa = PBXBuildFile; fileRef = 91E029831640B134000A03D1 /* icon_12@itunes.png */; };
+		91E029861640B134000A03D1 /* icon_12@itunes2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91E029841640B134000A03D1 /* icon_12@itunes2x.png */; };
+		91E0FFCE14DA1F32005107C7 /* prayerMenuTexture.png in Resources */ = {isa = PBXBuildFile; fileRef = 91E0FFCC14DA1F32005107C7 /* prayerMenuTexture.png */; };
+		91E0FFCF14DA1F32005107C7 /* prayerMenuTexture@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91E0FFCD14DA1F32005107C7 /* prayerMenuTexture@2x.png */; };
+		91E0FFD414DA3AE8005107C7 /* CalendarListViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 91E0FFD214DA3AE8005107C7 /* CalendarListViewController.m */; };
+		91E0FFD514DA3AE8005107C7 /* CalendarListViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 91E0FFD314DA3AE8005107C7 /* CalendarListViewController.xib */; };
+		91E249171575D1F100E21266 /* PrayerEventListViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 91E249151575D1F100E21266 /* PrayerEventListViewController.m */; };
+		91E249181575D1F100E21266 /* PrayerEventListViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 91E249161575D1F100E21266 /* PrayerEventListViewController.xib */; };
+		91E30C74157354F0003107F1 /* pickedTodayWithEventsGreen.png in Resources */ = {isa = PBXBuildFile; fileRef = 91E30C6C157354F0003107F1 /* pickedTodayWithEventsGreen.png */; };
+		91E30C75157354F0003107F1 /* pickedTodayWithEventsGreen@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91E30C6D157354F0003107F1 /* pickedTodayWithEventsGreen@2x.png */; };
+		91E30C76157354F0003107F1 /* pickedDayAndTodayGreen.png in Resources */ = {isa = PBXBuildFile; fileRef = 91E30C6E157354F0003107F1 /* pickedDayAndTodayGreen.png */; };
+		91E30C77157354F0003107F1 /* pickedDayAndTodayGreen@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91E30C6F157354F0003107F1 /* pickedDayAndTodayGreen@2x.png */; };
+		91E30C78157354F0003107F1 /* pickedDayWithEventsGreen.png in Resources */ = {isa = PBXBuildFile; fileRef = 91E30C70157354F0003107F1 /* pickedDayWithEventsGreen.png */; };
+		91E30C79157354F0003107F1 /* pickedDayWithEventsGreen@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91E30C71157354F0003107F1 /* pickedDayWithEventsGreen@2x.png */; };
+		91E30C7A157354F0003107F1 /* pickedDayEventGreen.png in Resources */ = {isa = PBXBuildFile; fileRef = 91E30C72157354F0003107F1 /* pickedDayEventGreen.png */; };
+		91E30C7B157354F0003107F1 /* pickedDayEventGreen@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91E30C73157354F0003107F1 /* pickedDayEventGreen@2x.png */; };
+		91E4556A163D002700B78832 /* icon_12.png in Resources */ = {isa = PBXBuildFile; fileRef = 91E45569163D002700B78832 /* icon_12.png */; };
+		91E7E98015A40B440010FB6A /* btnSettings.png in Resources */ = {isa = PBXBuildFile; fileRef = 91E7E97E15A40B440010FB6A /* btnSettings.png */; };
+		91E7E98115A40B440010FB6A /* btnSettings@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91E7E97F15A40B440010FB6A /* btnSettings@2x.png */; };
+		91E7E98B15AA7AE50010FB6A /* todayGotoMenu_2.png in Resources */ = {isa = PBXBuildFile; fileRef = 91E7E98715AA7AE50010FB6A /* todayGotoMenu_2.png */; };
+		91E7E98C15AA7AE50010FB6A /* todayGotoMenu_2@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91E7E98815AA7AE50010FB6A /* todayGotoMenu_2@2x.png */; };
+		91E7E98D15AA7AE50010FB6A /* todayGotoMenu_1.png in Resources */ = {isa = PBXBuildFile; fileRef = 91E7E98915AA7AE50010FB6A /* todayGotoMenu_1.png */; };
+		91E7E98E15AA7AE50010FB6A /* todayGotoMenu_1@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91E7E98A15AA7AE50010FB6A /* todayGotoMenu_1@2x.png */; };
+		91E7E99315AA7C430010FB6A /* TodayGotoViewMenuController.m in Sources */ = {isa = PBXBuildFile; fileRef = 91E7E99115AA7C430010FB6A /* TodayGotoViewMenuController.m */; };
+		91E7E99415AA7C430010FB6A /* TodayGotoViewMenuController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 91E7E99215AA7C430010FB6A /* TodayGotoViewMenuController.xib */; };
+		91E89FD4163E63680040A5BF /* eventUnlockedEvent.png in Resources */ = {isa = PBXBuildFile; fileRef = 91E89FD2163E63680040A5BF /* eventUnlockedEvent.png */; };
+		91E89FD5163E63680040A5BF /* eventUnlockedEvent@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91E89FD3163E63680040A5BF /* eventUnlockedEvent@2x.png */; };
+		91ED9DEB146CC6C800025E94 /* addPrayerEvent.png in Resources */ = {isa = PBXBuildFile; fileRef = 91ED9DE9146CC6C800025E94 /* addPrayerEvent.png */; };
+		91ED9DEC146CC6C800025E94 /* addPrayerEvent@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91ED9DEA146CC6C800025E94 /* addPrayerEvent@2x.png */; };
+		91ED9DF11470CE8200025E94 /* ListOfCalendarsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 91ED9DEF1470CE8200025E94 /* ListOfCalendarsViewController.m */; };
+		91ED9DF21470CE8200025E94 /* ListOfCalendarsViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 91ED9DF01470CE8200025E94 /* ListOfCalendarsViewController.xib */; };
+		91ED9DFF1470EE4900025E94 /* CalColor.png in Resources */ = {isa = PBXBuildFile; fileRef = 91ED9DFD1470EE4900025E94 /* CalColor.png */; };
+		91ED9E001470EE4900025E94 /* CalColor@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91ED9DFE1470EE4900025E94 /* CalColor@2x.png */; };
+		91EF039215198F0D00C0307E /* PrayerEvent.m in Sources */ = {isa = PBXBuildFile; fileRef = 91EF039115198F0D00C0307E /* PrayerEvent.m */; };
+		91F5F20D1533F10A00D72605 /* icon_02.png in Resources */ = {isa = PBXBuildFile; fileRef = 91F5F2011533F10A00D72605 /* icon_02.png */; };
+		91F5F20E1533F10A00D72605 /* icon_02@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91F5F2021533F10A00D72605 /* icon_02@2x.png */; };
+		91F5F20F1533F10A00D72605 /* icon_00.png in Resources */ = {isa = PBXBuildFile; fileRef = 91F5F2031533F10A00D72605 /* icon_00.png */; };
+		91F5F2101533F10A00D72605 /* icon_00@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91F5F2041533F10A00D72605 /* icon_00@2x.png */; };
+		91F5F2111533F10A00D72605 /* icon_01.png in Resources */ = {isa = PBXBuildFile; fileRef = 91F5F2051533F10A00D72605 /* icon_01.png */; };
+		91F5F2121533F10A00D72605 /* icon_01@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91F5F2061533F10A00D72605 /* icon_01@2x.png */; };
+		91F5F2131533F10A00D72605 /* icon_03.png in Resources */ = {isa = PBXBuildFile; fileRef = 91F5F2071533F10A00D72605 /* icon_03.png */; };
+		91F5F2141533F10A00D72605 /* icon_03@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91F5F2081533F10A00D72605 /* icon_03@2x.png */; };
+		91F5F2151533F10A00D72605 /* icon_04.png in Resources */ = {isa = PBXBuildFile; fileRef = 91F5F2091533F10A00D72605 /* icon_04.png */; };
+		91F5F2161533F10A00D72605 /* icon_04@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91F5F20A1533F10A00D72605 /* icon_04@2x.png */; };
+		91F5F2171533F10A00D72605 /* icon_05.png in Resources */ = {isa = PBXBuildFile; fileRef = 91F5F20B1533F10A00D72605 /* icon_05.png */; };
+		91F5F2181533F10A00D72605 /* icon_05@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91F5F20C1533F10A00D72605 /* icon_05@2x.png */; };
+		91F63BF014EB78DD00EC3730 /* UIButton+EventButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 91F63BEF14EB78DD00EC3730 /* UIButton+EventButton.m */; };
+		91F8A85D15AABF8800216461 /* btnGoto.png in Resources */ = {isa = PBXBuildFile; fileRef = 91F8A85915AABF8800216461 /* btnGoto.png */; };
+		91F8A85E15AABF8800216461 /* btnGoto@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91F8A85A15AABF8800216461 /* btnGoto@2x.png */; };
+		91F8A85F15AABF8800216461 /* btnToday.png in Resources */ = {isa = PBXBuildFile; fileRef = 91F8A85B15AABF8800216461 /* btnToday.png */; };
+		91F8A86015AABF8800216461 /* btnToday@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 91F8A85C15AABF8800216461 /* btnToday@2x.png */; };
+		E2287E6E1436894900202944 /* Prayer.m in Sources */ = {isa = PBXBuildFile; fileRef = E2287E6D1436894900202944 /* Prayer.m */; };
+		E23268A214294A7700577B1A /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E23268A114294A7700577B1A /* CoreLocation.framework */; };
+		E23268A71429755E00577B1A /* MapKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E23268A61429755E00577B1A /* MapKit.framework */; };
+		E23268AA142977F700577B1A /* AddressBook.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E23268A8142977F600577B1A /* AddressBook.framework */; };
+		E23268AB142977F700577B1A /* AddressBookUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E23268A9142977F600577B1A /* AddressBookUI.framework */; };
+		E23EB00F143D6B920095461E /* SettingUpViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = E23EB00D143D6B920095461E /* SettingUpViewController.m */; };
+		E23EB010143D6B920095461E /* SettingUpViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = E23EB00E143D6B920095461E /* SettingUpViewController.xib */; };
+		E247C61B1426FFEB008C2F74 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E247C61A1426FFEB008C2F74 /* UIKit.framework */; };
+		E247C61D1426FFEB008C2F74 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E247C61C1426FFEB008C2F74 /* Foundation.framework */; };
+		E247C61F1426FFEB008C2F74 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E247C61E1426FFEB008C2F74 /* CoreGraphics.framework */; };
+		E247C6211426FFEB008C2F74 /* CoreData.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E247C6201426FFEB008C2F74 /* CoreData.framework */; };
+		E247C6271426FFEB008C2F74 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = E247C6251426FFEB008C2F74 /* InfoPlist.strings */; };
+		E247C6291426FFEB008C2F74 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = E247C6281426FFEB008C2F74 /* main.m */; };
+		E247C62D1426FFEB008C2F74 /* Prayer_TasksAppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = E247C62C1426FFEB008C2F74 /* Prayer_TasksAppDelegate.m */; };
+		E247C6301426FFEB008C2F74 /* Prayer_Tasks.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = E247C62E1426FFEB008C2F74 /* Prayer_Tasks.xcdatamodeld */; };
+		E247C6331426FFEB008C2F74 /* MainWindow.xib in Resources */ = {isa = PBXBuildFile; fileRef = E247C6311426FFEB008C2F74 /* MainWindow.xib */; };
+		E247C6361426FFEB008C2F74 /* RootViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = E247C6351426FFEB008C2F74 /* RootViewController.m */; };
+		E247C6391426FFEB008C2F74 /* RootViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = E247C6371426FFEB008C2F74 /* RootViewController.xib */; };
+		E247C6411426FFEB008C2F74 /* SenTestingKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E247C6401426FFEB008C2F74 /* SenTestingKit.framework */; };
+		E247C6421426FFEB008C2F74 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E247C61A1426FFEB008C2F74 /* UIKit.framework */; };
+		E247C6431426FFEB008C2F74 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E247C61C1426FFEB008C2F74 /* Foundation.framework */; };
+		E247C6441426FFEB008C2F74 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E247C61E1426FFEB008C2F74 /* CoreGraphics.framework */; };
+		E247C6451426FFEB008C2F74 /* CoreData.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E247C6201426FFEB008C2F74 /* CoreData.framework */; };
+		E247C64D1426FFEB008C2F74 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = E247C64B1426FFEB008C2F74 /* InfoPlist.strings */; };
+		E247C64F1426FFEB008C2F74 /* Prayer_TasksTests.h in Resources */ = {isa = PBXBuildFile; fileRef = E247C64E1426FFEB008C2F74 /* Prayer_TasksTests.h */; };
+		E247C6511426FFEB008C2F74 /* Prayer_TasksTests.m in Sources */ = {isa = PBXBuildFile; fileRef = E247C6501426FFEB008C2F74 /* Prayer_TasksTests.m */; };
+		E247C675142720E0008C2F74 /* Location.m in Sources */ = {isa = PBXBuildFile; fileRef = E247C674142720E0008C2F74 /* Location.m */; };
+		E24836D614397EA700A69735 /* CountryCodes.csv in Resources */ = {isa = PBXBuildFile; fileRef = E24836D514397EA700A69735 /* CountryCodes.csv */; };
+		E24836D91439939100A69735 /* CountryCodes.m in Sources */ = {isa = PBXBuildFile; fileRef = E24836D81439939100A69735 /* CountryCodes.m */; };
+		E25504FA14282C5500F246BB /* CommonCalculation.m in Sources */ = {isa = PBXBuildFile; fileRef = E25504F914282C5400F246BB /* CommonCalculation.m */; };
+		E25504FD14282D2F00F246BB /* Calculation.m in Sources */ = {isa = PBXBuildFile; fileRef = E25504FC14282D2F00F246BB /* Calculation.m */; };
+		E25CC04714358132004745FF /* DayViewHourCell.m in Sources */ = {isa = PBXBuildFile; fileRef = E25CC04514358132004745FF /* DayViewHourCell.m */; };
+		E25CC04814358132004745FF /* DayViewHourCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = E25CC04614358132004745FF /* DayViewHourCell.xib */; };
+		E25CC04B14358610004745FF /* DayViewHour.png in Resources */ = {isa = PBXBuildFile; fileRef = E25CC04914358610004745FF /* DayViewHour.png */; };
+		E25CC04C14358610004745FF /* DayViewHour@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = E25CC04A14358610004745FF /* DayViewHour@2x.png */; };
+		E28C1B361429ACFF00786853 /* PrayerTimeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = E28C1B341429ACFF00786853 /* PrayerTimeViewController.m */; };
+		E28C1B371429ACFF00786853 /* PrayerTimeViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = E28C1B351429ACFF00786853 /* PrayerTimeViewController.xib */; };
+		E28C1B3E142B255600786853 /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E28C1B3D142B255600786853 /* QuartzCore.framework */; };
+		E28C1B41142C395A00786853 /* mainbg.png in Resources */ = {isa = PBXBuildFile; fileRef = E28C1B3F142C395A00786853 /* mainbg.png */; };
+		E28C1B42142C395A00786853 /* mainbg@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = E28C1B40142C395A00786853 /* mainbg@2x.png */; };
+		E2DB67C5142743B90096B572 /* MyDate.m in Sources */ = {isa = PBXBuildFile; fileRef = E2DB67C4142743B90096B572 /* MyDate.m */; };
+		E2DB67C814274C2B0096B572 /* MyTime.m in Sources */ = {isa = PBXBuildFile; fileRef = E2DB67C714274C2B0096B572 /* MyTime.m */; };
+		E2DB67CB14274DD30096B572 /* CalculationMethod.m in Sources */ = {isa = PBXBuildFile; fileRef = E2DB67CA14274DD30096B572 /* CalculationMethod.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E247C6461426FFEB008C2F74 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E247C60D1426FFEA008C2F74 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E247C6151426FFEB008C2F74;
+			remoteInfo = "Prayer Tasks";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		910420F116100D9E006DE3B6 /* Default-568h@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default-568h@2x.png"; sourceTree = "<group>"; };
+		910420F3161039E3006DE3B6 /* Default-568h.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default-568h.png"; sourceTree = "<group>"; };
+		910420F516114480006DE3B6 /* icon12.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon12.png; sourceTree = "<group>"; };
+		910420F616114480006DE3B6 /* icon12@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon12@2x.png"; sourceTree = "<group>"; };
+		910420F716114480006DE3B6 /* icon12@itunes.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon12@itunes.png"; sourceTree = "<group>"; };
+		910420FB1611483C006DE3B6 /* icon12_helpAbout.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon12_helpAbout.png; sourceTree = "<group>"; };
+		910420FD161151B0006DE3B6 /* icon12_helpAbout@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon12_helpAbout@2x.png"; sourceTree = "<group>"; };
+		910BFF0C1576FD5B00D2369B /* HelpAboutIconImg.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = HelpAboutIconImg.png; sourceTree = "<group>"; };
+		910BFF0D1576FD5B00D2369B /* HelpAboutIconImg@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "HelpAboutIconImg@2x.png"; sourceTree = "<group>"; };
+		91103E59157C2995008B7894 /* WebViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WebViewController.h; sourceTree = "<group>"; };
+		91103E5A157C2995008B7894 /* WebViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WebViewController.m; sourceTree = "<group>"; };
+		91103E5B157C2995008B7894 /* WebViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = WebViewController.xib; sourceTree = "<group>"; };
+		91117EB5147E1362005361F0 /* MonthViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MonthViewController.h; sourceTree = "<group>"; };
+		91117EB6147E1362005361F0 /* MonthViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MonthViewController.m; sourceTree = "<group>"; };
+		91117EB7147E1362005361F0 /* MonthViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = MonthViewController.xib; sourceTree = "<group>"; };
+		91117EBB147E16B4005361F0 /* grey.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = grey.png; sourceTree = "<group>"; };
+		91117EBC147E16B4005361F0 /* grey@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "grey@2x.png"; sourceTree = "<group>"; };
+		91117EBD147E16B4005361F0 /* blue.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = blue.png; sourceTree = "<group>"; };
+		91117EBE147E16B4005361F0 /* blue@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "blue@2x.png"; sourceTree = "<group>"; };
+		91117EC3147F3F20005361F0 /* btnPressed.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = btnPressed.png; sourceTree = "<group>"; };
+		91117EC4147F3F20005361F0 /* btnPressed@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "btnPressed@2x.png"; sourceTree = "<group>"; };
+		9119141D15A1638D0049C04A /* topbar@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "topbar@2x.png"; sourceTree = "<group>"; };
+		9119142015A163BD0049C04A /* topbar.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = topbar.png; sourceTree = "<group>"; };
+		911C4B3114CFD51B00ACC661 /* gcalicon1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = gcalicon1.png; sourceTree = "<group>"; };
+		911C4B3214CFD51B00ACC661 /* gcalicon1@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "gcalicon1@2x.png"; sourceTree = "<group>"; };
+		911C4B3314CFD51B00ACC661 /* gcalicon1@itunes.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "gcalicon1@itunes.png"; sourceTree = "<group>"; };
+		911C4B3D14D115CE00ACC661 /* Shared.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Shared.h; sourceTree = "<group>"; };
+		911C4B3E14D115CF00ACC661 /* Shared.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Shared.m; sourceTree = "<group>"; };
+		911D95BE157C4E6B006ECD71 /* CurrLoc.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = CurrLoc.png; sourceTree = "<group>"; };
+		911D95BF157C4E6B006ECD71 /* CurrLoc@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "CurrLoc@2x.png"; sourceTree = "<group>"; };
+		911D95C3157C5276006ECD71 /* showLoc.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = showLoc.png; sourceTree = "<group>"; };
+		911D95C4157C5276006ECD71 /* showLoc@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "showLoc@2x.png"; sourceTree = "<group>"; };
+		911D95C7157C56DE006ECD71 /* calMethod.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = calMethod.png; sourceTree = "<group>"; };
+		911D95C8157C56DE006ECD71 /* calMethod@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "calMethod@2x.png"; sourceTree = "<group>"; };
+		911D95CB157C5C8F006ECD71 /* asrCalc.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = asrCalc.png; sourceTree = "<group>"; };
+		911D95CC157C5C8F006ECD71 /* asrCalc@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "asrCalc@2x.png"; sourceTree = "<group>"; };
+		911D95CF157C61A8006ECD71 /* deleteIcon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = deleteIcon.png; sourceTree = "<group>"; };
+		911D95D0157C61A8006ECD71 /* deleteIcon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "deleteIcon@2x.png"; sourceTree = "<group>"; };
+		911D95D3157C66EB006ECD71 /* helpAboutIcon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = helpAboutIcon.png; sourceTree = "<group>"; };
+		911D95D4157C66EB006ECD71 /* helpAboutIcon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "helpAboutIcon@2x.png"; sourceTree = "<group>"; };
+		911D95D7157C68AC006ECD71 /* helpIcon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = helpIcon.png; sourceTree = "<group>"; };
+		911D95D8157C68AC006ECD71 /* helpIcon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "helpIcon@2x.png"; sourceTree = "<group>"; };
+		911D95DB157C6CBB006ECD71 /* knownIssuesIcon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = knownIssuesIcon.png; sourceTree = "<group>"; };
+		911D95DC157C6CBB006ECD71 /* knownIssuesIcon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "knownIssuesIcon@2x.png"; sourceTree = "<group>"; };
+		911D95DF157C6F5B006ECD71 /* annoucement.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = annoucement.png; sourceTree = "<group>"; };
+		911D95E0157C6F5B006ECD71 /* annoucement@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "annoucement@2x.png"; sourceTree = "<group>"; };
+		91210C3815758BBB002E8F81 /* IconSalatEvents.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = IconSalatEvents.png; sourceTree = "<group>"; };
+		91210C3915758BBB002E8F81 /* IconSalatEvents@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "IconSalatEvents@2x.png"; sourceTree = "<group>"; };
+		9126376814776CF10034C296 /* AddPrayerEventViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AddPrayerEventViewController.h; sourceTree = "<group>"; };
+		9126376914776CF10034C296 /* AddPrayerEventViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AddPrayerEventViewController.m; sourceTree = "<group>"; };
+		9126376A14776CF10034C296 /* AddPrayerEventViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = AddPrayerEventViewController.xib; sourceTree = "<group>"; };
+		91302CB6163C989500D506BC /* icon_12@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon_12@2x.png"; sourceTree = "<group>"; };
+		913691C8145F983300096975 /* DateNavBG1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = DateNavBG1.png; sourceTree = "<group>"; };
+		913691C9145F983300096975 /* DateNavBG1@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "DateNavBG1@2x.png"; sourceTree = "<group>"; };
+		913691CD145FBD6500096975 /* Seperator.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Seperator.png; sourceTree = "<group>"; };
+		913691CE145FBD6500096975 /* Seperator@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Seperator@2x.png"; sourceTree = "<group>"; };
+		913691DC1460C1DF00096975 /* CalViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CalViewController.h; sourceTree = "<group>"; };
+		913691DD1460C1DF00096975 /* CalViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CalViewController.m; sourceTree = "<group>"; };
+		913691DF1460C2A300096975 /* EventKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = EventKit.framework; path = System/Library/Frameworks/EventKit.framework; sourceTree = SDKROOT; };
+		913691E01460C2A300096975 /* EventKitUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = EventKitUI.framework; path = System/Library/Frameworks/EventKitUI.framework; sourceTree = SDKROOT; };
+		913691E31460C47D00096975 /* CalViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = CalViewController.xib; sourceTree = "<group>"; };
+		91378FA2147B68350003F229 /* Calendars.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Calendars.plist; sourceTree = "<group>"; };
+		91378FA5147B68D80003F229 /* DFetch.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DFetch.h; sourceTree = "<group>"; };
+		91378FA6147B68D80003F229 /* DFetch.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DFetch.m; sourceTree = "<group>"; };
+		914225E91474E90B00032ED1 /* AddEvents.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = AddEvents.png; sourceTree = "<group>"; };
+		914225EA1474E90B00032ED1 /* AddEvents@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "AddEvents@2x.png"; sourceTree = "<group>"; };
+		914225EB1474E90B00032ED1 /* addPrayerEvents.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = addPrayerEvents.png; sourceTree = "<group>"; };
+		914225EC1474E90B00032ED1 /* addPrayerEvents@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "addPrayerEvents@2x.png"; sourceTree = "<group>"; };
+		91463E0815AFEEEB00D1C9C2 /* DayViewHourNew1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = DayViewHourNew1.png; sourceTree = "<group>"; };
+		91463E0915AFEEEB00D1C9C2 /* DayViewHourNew1@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "DayViewHourNew1@2x.png"; sourceTree = "<group>"; };
+		914BFFEF14CD0C8F0037D662 /* DateNavDGL.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = DateNavDGL.png; sourceTree = "<group>"; };
+		914BFFF014CD0C8F0037D662 /* DateNavDGL@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "DateNavDGL@2x.png"; sourceTree = "<group>"; };
+		915401811562372C00109F19 /* oneDayBG.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = oneDayBG.png; sourceTree = "<group>"; };
+		915401821562372C00109F19 /* OneDayWithEvents.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = OneDayWithEvents.png; sourceTree = "<group>"; };
+		915401831562372C00109F19 /* OneDayWithEvents@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "OneDayWithEvents@2x.png"; sourceTree = "<group>"; };
+		915401841562372C00109F19 /* oneDayBG@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "oneDayBG@2x.png"; sourceTree = "<group>"; };
+		916155A014DE53B9005F5015 /* secheaderbg.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = secheaderbg.png; sourceTree = "<group>"; };
+		916155A114DE53B9005F5015 /* secheaderbg@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "secheaderbg@2x.png"; sourceTree = "<group>"; };
+		916155A514DE7C2E005F5015 /* eventBtn.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eventBtn.png; sourceTree = "<group>"; };
+		916155A614DE7C2E005F5015 /* eventBtn@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "eventBtn@2x.png"; sourceTree = "<group>"; };
+		9163A5E814970D6A00228755 /* prayerMenu.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = prayerMenu.png; sourceTree = "<group>"; };
+		9163A5E914970D6A00228755 /* prayerMenu@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "prayerMenu@2x.png"; sourceTree = "<group>"; };
+		9163A5ED149722EE00228755 /* prayerMenuB.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = prayerMenuB.png; sourceTree = "<group>"; };
+		9163A5EE149722EE00228755 /* prayerMenuB@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "prayerMenuB@2x.png"; sourceTree = "<group>"; };
+		9163A5F1149866FA00228755 /* prayerMenuB1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = prayerMenuB1.png; sourceTree = "<group>"; };
+		9163A5F2149866FA00228755 /* prayerMenuB1@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "prayerMenuB1@2x.png"; sourceTree = "<group>"; };
+		9163A5F5149985BA00228755 /* prayerMenuL.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = prayerMenuL.png; sourceTree = "<group>"; };
+		9163A5F6149985BA00228755 /* prayerMenuL@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "prayerMenuL@2x.png"; sourceTree = "<group>"; };
+		9163A5F91499BC0600228755 /* greyEvents.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = greyEvents.png; sourceTree = "<group>"; };
+		9163A5FA1499BC0600228755 /* greyEvents@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "greyEvents@2x.png"; sourceTree = "<group>"; };
+		9163A601149B1F6000228755 /* red.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = red.png; sourceTree = "<group>"; };
+		9163A602149B1F6000228755 /* red@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "red@2x.png"; sourceTree = "<group>"; };
+		9163A60D149C305000228755 /* WaitUntilDone.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WaitUntilDone.h; sourceTree = "<group>"; };
+		9163A60E149C305000228755 /* WaitUntilDone.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WaitUntilDone.m; sourceTree = "<group>"; };
+		9167A8D21487358F00A07954 /* ItemSelectViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ItemSelectViewController.h; sourceTree = "<group>"; };
+		9167A8D31487358F00A07954 /* ItemSelectViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ItemSelectViewController.m; sourceTree = "<group>"; };
+		9167A8D41487358F00A07954 /* ItemSelectViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = ItemSelectViewController.xib; sourceTree = "<group>"; };
+		9167A8D81487373300A07954 /* tbleViewTemplate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = tbleViewTemplate.h; sourceTree = "<group>"; };
+		9167A8D91487373400A07954 /* tbleViewTemplate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = tbleViewTemplate.m; sourceTree = "<group>"; };
+		9167A8DF1487511500A07954 /* coolMenu.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = coolMenu.png; sourceTree = "<group>"; };
+		9167A8E01487511500A07954 /* coolMenu@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "coolMenu@2x.png"; sourceTree = "<group>"; };
+		9167A8EE148B24DC00A07954 /* mnuViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = mnuViewController.h; sourceTree = "<group>"; };
+		9167A8EF148B24DC00A07954 /* mnuViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = mnuViewController.m; sourceTree = "<group>"; };
+		9167A8F0148B24DC00A07954 /* mnuViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = mnuViewController.xib; sourceTree = "<group>"; };
+		9167A8F3148B59CE00A07954 /* about.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = about.png; sourceTree = "<group>"; };
+		9167A8F4148B59CE00A07954 /* about@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "about@2x.png"; sourceTree = "<group>"; };
+		9167A8F5148B59CE00A07954 /* iconGoto.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = iconGoto.png; sourceTree = "<group>"; };
+		9167A8F6148B59CE00A07954 /* iconGoto@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "iconGoto@2x.png"; sourceTree = "<group>"; };
+		9167A8F7148B59CE00A07954 /* iconToday.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = iconToday.png; sourceTree = "<group>"; };
+		9167A8F8148B59CE00A07954 /* iconToday@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "iconToday@2x.png"; sourceTree = "<group>"; };
+		9167A8F9148B59CE00A07954 /* iconSetting.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = iconSetting.png; sourceTree = "<group>"; };
+		9167A8FA148B59CE00A07954 /* iconSetting@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "iconSetting@2x.png"; sourceTree = "<group>"; };
+		9167A903148C641A00A07954 /* Overlay.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Overlay.h; sourceTree = "<group>"; };
+		9167A904148C641A00A07954 /* Overlay.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Overlay.m; sourceTree = "<group>"; };
+		9167A90A148DCAB300A07954 /* coolMenu1@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "coolMenu1@2x.png"; sourceTree = "<group>"; };
+		9167A90B148DCAB300A07954 /* coolMenu1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = coolMenu1.png; sourceTree = "<group>"; };
+		9167A923149359D100A07954 /* coolMenu2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = coolMenu2.png; sourceTree = "<group>"; };
+		9167A924149359D100A07954 /* coolMenu2@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "coolMenu2@2x.png"; sourceTree = "<group>"; };
+		9169DA8716648DF300990E87 /* dlsIcon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = dlsIcon.png; sourceTree = "<group>"; };
+		9169DA8816648DF300990E87 /* dlsIcon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "dlsIcon@2x.png"; sourceTree = "<group>"; };
+		916A25D7144BF8320015AF70 /* PrayerFactory.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PrayerFactory.h; sourceTree = "<group>"; };
+		916A25D8144BF8320015AF70 /* PrayerFactory.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PrayerFactory.m; sourceTree = "<group>"; };
+		91701135145545F400EA0836 /* PrayerTimePointer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PrayerTimePointer.h; sourceTree = "<group>"; };
+		91701136145545F400EA0836 /* PrayerTimePointer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PrayerTimePointer.m; sourceTree = "<group>"; };
+		91701137145545F400EA0836 /* PrayerTimePointer.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = PrayerTimePointer.xib; sourceTree = "<group>"; };
+		9170113B14554B9E00EA0836 /* pointer.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pointer.png; sourceTree = "<group>"; };
+		9170113C14554B9E00EA0836 /* pointer@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "pointer@2x.png"; sourceTree = "<group>"; };
+		9171AC3D14F1D2ED00AE1258 /* EventBG.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = EventBG.png; sourceTree = "<group>"; };
+		9171AC3E14F1D2ED00AE1258 /* EventBG@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "EventBG@2x.png"; sourceTree = "<group>"; };
+		9171AC4214F20EC800AE1258 /* DayViewHourNew.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = DayViewHourNew.png; sourceTree = "<group>"; };
+		9171AC4314F20EC800AE1258 /* DayViewHourNew@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "DayViewHourNew@2x.png"; sourceTree = "<group>"; };
+		9171AC4614F3409A00AE1258 /* NewEventViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NewEventViewController.h; sourceTree = "<group>"; };
+		9171AC4714F3409A00AE1258 /* NewEventViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NewEventViewController.m; sourceTree = "<group>"; };
+		9171AC4814F3409A00AE1258 /* NewEventViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = NewEventViewController.xib; sourceTree = "<group>"; };
+		9171AC4B14F3652900AE1258 /* NewEventMenu.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = NewEventMenu.png; sourceTree = "<group>"; };
+		9171AC4C14F3652A00AE1258 /* NewEventMenu@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "NewEventMenu@2x.png"; sourceTree = "<group>"; };
+		9171AC4F14F3760600AE1258 /* coolMenu3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = coolMenu3.png; sourceTree = "<group>"; };
+		9171AC5014F3760700AE1258 /* coolMenu3@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "coolMenu3@2x.png"; sourceTree = "<group>"; };
+		917424A4155B6762007DED15 /* PrayerListDataSource.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PrayerListDataSource.h; sourceTree = "<group>"; };
+		917424A5155B6762007DED15 /* PrayerListDataSource.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PrayerListDataSource.m; sourceTree = "<group>"; };
+		91754E2C1576EF2200BFDCDE /* HelpAboutViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = HelpAboutViewController.h; sourceTree = "<group>"; };
+		91754E2D1576EF2200BFDCDE /* HelpAboutViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = HelpAboutViewController.m; sourceTree = "<group>"; };
+		91754E2E1576EF2200BFDCDE /* HelpAboutViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = HelpAboutViewController.xib; sourceTree = "<group>"; };
+		91754E321576F01D00BFDCDE /* gcalicon1itunes.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = gcalicon1itunes.png; sourceTree = "<group>"; };
+		91754E331576F01D00BFDCDE /* gcalicon1itunes@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "gcalicon1itunes@2x.png"; sourceTree = "<group>"; };
+		917939FD155A33DC00B85791 /* pickedDayAndToday.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pickedDayAndToday.png; sourceTree = "<group>"; };
+		917939FE155A33DC00B85791 /* pickedDayAndToday@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "pickedDayAndToday@2x.png"; sourceTree = "<group>"; };
+		9183735714C3E20100CD1B0A /* TextFieldCell.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = TextFieldCell.xib; sourceTree = "<group>"; };
+		9183735914C3E6F500CD1B0A /* TextFieldCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TextFieldCell.h; sourceTree = "<group>"; };
+		9183735A14C3E6F500CD1B0A /* TextFieldCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TextFieldCell.m; sourceTree = "<group>"; };
+		9188955B15981F9000EF4D32 /* AppIcon120.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = AppIcon120.png; sourceTree = "<group>"; };
+		9188955C15981F9000EF4D32 /* AppIcon120@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "AppIcon120@2x.png"; sourceTree = "<group>"; };
+		9188955F1598314D00EF4D32 /* prayerIcon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = prayerIcon.png; sourceTree = "<group>"; };
+		918895601598314D00EF4D32 /* prayerIcon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "prayerIcon@2x.png"; sourceTree = "<group>"; };
+		9188956315996EFB00EF4D32 /* addMenu.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = addMenu.png; sourceTree = "<group>"; };
+		9188956415996EFB00EF4D32 /* addMenu@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "addMenu@2x.png"; sourceTree = "<group>"; };
+		91889567159977BF00EF4D32 /* addNewPrayerTimeEventIcon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = addNewPrayerTimeEventIcon.png; sourceTree = "<group>"; };
+		91889568159977C000EF4D32 /* addNewPrayerTimeEventIcon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "addNewPrayerTimeEventIcon@2x.png"; sourceTree = "<group>"; };
+		91889569159977C000EF4D32 /* addNewTimeEventIcon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = addNewTimeEventIcon.png; sourceTree = "<group>"; };
+		9188956A159977C000EF4D32 /* addNewTimeEventIcon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "addNewTimeEventIcon@2x.png"; sourceTree = "<group>"; };
+		918E9E79157EFFFA00301B9A /* Guided Cal.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = "Guided Cal.entitlements"; sourceTree = "<group>"; };
+		9190161D14FDD02500C6A2C8 /* addEvents1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = addEvents1.png; sourceTree = "<group>"; };
+		9190161E14FDD02500C6A2C8 /* addEvents1@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "addEvents1@2x.png"; sourceTree = "<group>"; };
+		9190162214FDE07F00C6A2C8 /* addSalatEvents1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = addSalatEvents1.png; sourceTree = "<group>"; };
+		9190162314FDE07F00C6A2C8 /* addSalatEvents1@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "addSalatEvents1@2x.png"; sourceTree = "<group>"; };
+		919418BC1553906400D6FF77 /* CalculationOptionsViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CalculationOptionsViewController.h; sourceTree = "<group>"; };
+		919418BD1553906400D6FF77 /* CalculationOptionsViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CalculationOptionsViewController.m; sourceTree = "<group>"; };
+		919418BE1553906400D6FF77 /* CalculationOptionsViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = CalculationOptionsViewController.xib; sourceTree = "<group>"; };
+		91955E4F15C504F500F3640B /* ToggleButtonViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ToggleButtonViewController.h; sourceTree = "<group>"; };
+		91955E5015C504F500F3640B /* ToggleButtonViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ToggleButtonViewController.m; sourceTree = "<group>"; };
+		91955E5115C504F500F3640B /* ToggleButtonViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = ToggleButtonViewController.xib; sourceTree = "<group>"; };
+		9197FDA51457CDBC00808C63 /* PrayerPeriodBlock.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PrayerPeriodBlock.h; sourceTree = "<group>"; };
+		9197FDA61457CDBC00808C63 /* PrayerPeriodBlock.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PrayerPeriodBlock.m; sourceTree = "<group>"; };
+		9197FDA91459177800808C63 /* DateNavigationController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DateNavigationController.h; sourceTree = "<group>"; };
+		9197FDAA1459177800808C63 /* DateNavigationController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DateNavigationController.m; sourceTree = "<group>"; };
+		9197FDAB1459177800808C63 /* DateNavigationController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = DateNavigationController.xib; sourceTree = "<group>"; };
+		9197FDAE145919A800808C63 /* DateNavBG.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = DateNavBG.png; sourceTree = "<group>"; };
+		9197FDAF145919A800808C63 /* DateNavBG@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "DateNavBG@2x.png"; sourceTree = "<group>"; };
+		9197FDB2145A6ACE00808C63 /* DayViewHour1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = DayViewHour1.png; sourceTree = "<group>"; };
+		9197FDB3145A6ACE00808C63 /* DayViewHour1@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "DayViewHour1@2x.png"; sourceTree = "<group>"; };
+		9197FDB6145BA6BE00808C63 /* shadowLine.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = shadowLine.png; sourceTree = "<group>"; };
+		9197FDB7145BA6BE00808C63 /* shadowLine@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "shadowLine@2x.png"; sourceTree = "<group>"; };
+		919D0843144D2A53009E1647 /* PrayerPeriodsViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PrayerPeriodsViewController.h; sourceTree = "<group>"; };
+		919D0844144D2A53009E1647 /* PrayerPeriodsViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PrayerPeriodsViewController.m; sourceTree = "<group>"; };
+		919D0845144D2A53009E1647 /* PrayerPeriodsViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = PrayerPeriodsViewController.xib; sourceTree = "<group>"; };
+		919D0849144D462D009E1647 /* PrayerPeriodsView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PrayerPeriodsView.h; sourceTree = "<group>"; };
+		919D084A144D462D009E1647 /* PrayerPeriodsView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PrayerPeriodsView.m; sourceTree = "<group>"; };
+		919D084C144FE339009E1647 /* UIView+FixedAPI.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIView+FixedAPI.h"; sourceTree = "<group>"; };
+		919D084D144FE339009E1647 /* UIView+FixedAPI.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIView+FixedAPI.m"; sourceTree = "<group>"; };
+		919FF1E51442B6A600BCDA10 /* prayerTasks.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = prayerTasks.png; sourceTree = "<group>"; };
+		919FF1E61442B6A600BCDA10 /* prayerTasks@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "prayerTasks@2x.png"; sourceTree = "<group>"; };
+		91A1B970145E50BF003286B3 /* WaitingViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WaitingViewController.h; sourceTree = "<group>"; };
+		91A1B971145E50BF003286B3 /* WaitingViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WaitingViewController.m; sourceTree = "<group>"; };
+		91A4957714807EB4003EBC15 /* MonthStripSelector.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MonthStripSelector.h; sourceTree = "<group>"; };
+		91A4957814807EB4003EBC15 /* MonthStripSelector.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MonthStripSelector.m; sourceTree = "<group>"; };
+		91A4957914807EB4003EBC15 /* MonthStripSelector.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = MonthStripSelector.xib; sourceTree = "<group>"; };
+		91A495811480F1B5003EBC15 /* monthBtn.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = monthBtn.png; sourceTree = "<group>"; };
+		91A495821480F1B5003EBC15 /* monthBtn@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "monthBtn@2x.png"; sourceTree = "<group>"; };
+		91A495851481B74B003EBC15 /* DayViewPreviewViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DayViewPreviewViewController.h; sourceTree = "<group>"; };
+		91A495861481B74B003EBC15 /* DayViewPreviewViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DayViewPreviewViewController.m; sourceTree = "<group>"; };
+		91A495871481B74B003EBC15 /* DayViewPreviewViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = DayViewPreviewViewController.xib; sourceTree = "<group>"; };
+		91A4958E1481F46B003EBC15 /* btnPrev.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = btnPrev.png; sourceTree = "<group>"; };
+		91A4958F1481F46B003EBC15 /* btnPrev@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "btnPrev@2x.png"; sourceTree = "<group>"; };
+		91A495901481F46B003EBC15 /* btnNext.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = btnNext.png; sourceTree = "<group>"; };
+		91A495911481F46B003EBC15 /* btnNext@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "btnNext@2x.png"; sourceTree = "<group>"; };
+		91A49596148242EA003EBC15 /* lightline.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = lightline.png; sourceTree = "<group>"; };
+		91A49597148242EA003EBC15 /* lightline@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "lightline@2x.png"; sourceTree = "<group>"; };
+		91A4959A14832DD4003EBC15 /* PrayerTimesCalendarItems.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PrayerTimesCalendarItems.h; sourceTree = "<group>"; };
+		91A4959B14832DD4003EBC15 /* PrayerTimesCalendarItems.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PrayerTimesCalendarItems.m; sourceTree = "<group>"; };
+		91A4959D14832F41003EBC15 /* clothBG.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = clothBG.png; sourceTree = "<group>"; };
+		91A4959E14832F41003EBC15 /* clothBG@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "clothBG@2x.png"; sourceTree = "<group>"; };
+		91A495A1148346B9003EBC15 /* SavedSettings.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SavedSettings.h; sourceTree = "<group>"; };
+		91A495A2148346B9003EBC15 /* SavedSettings.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SavedSettings.m; sourceTree = "<group>"; };
+		91ACF1AF158944980094FD08 /* calviewIconDay.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = calviewIconDay.png; sourceTree = "<group>"; };
+		91ACF1B0158944980094FD08 /* calviewIconDay@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "calviewIconDay@2x.png"; sourceTree = "<group>"; };
+		91ACF1B4158949280094FD08 /* calviewIconMonth.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = calviewIconMonth.png; sourceTree = "<group>"; };
+		91ACF1B5158949280094FD08 /* calviewIconMonth@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "calviewIconMonth@2x.png"; sourceTree = "<group>"; };
+		91ACF1B8158971020094FD08 /* appearanceArabicEnglish.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = appearanceArabicEnglish.png; sourceTree = "<group>"; };
+		91ACF1B9158971020094FD08 /* appearanceArabicEnglish@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "appearanceArabicEnglish@2x.png"; sourceTree = "<group>"; };
+		91ACF1BC158AF43B0094FD08 /* coolIcon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = coolIcon.png; sourceTree = "<group>"; };
+		91ACF1BD158AF43B0094FD08 /* coolIcon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "coolIcon@2x.png"; sourceTree = "<group>"; };
+		91ACF1BE158AF43B0094FD08 /* coolIcon@itunes.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "coolIcon@itunes.png"; sourceTree = "<group>"; };
+		91ACF1C2158C57600094FD08 /* AppIcon101.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = AppIcon101.png; path = "Prayer Tasks/AppIcon101.png"; sourceTree = "<group>"; };
+		91ACF1C3158C57600094FD08 /* AppIcon101@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "AppIcon101@2x.png"; path = "Prayer Tasks/AppIcon101@2x.png"; sourceTree = "<group>"; };
+		91ACF1C4158C57600094FD08 /* AppIcon101@itunes.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "AppIcon101@itunes.png"; path = "Prayer Tasks/AppIcon101@itunes.png"; sourceTree = "<group>"; };
+		91AD8A811557A59700969A33 /* pickedDayBtn.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pickedDayBtn.png; sourceTree = "<group>"; };
+		91AD8A821557A59700969A33 /* pickedDayBtn@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "pickedDayBtn@2x.png"; sourceTree = "<group>"; };
+		91ADA14F158ECA1A00D072E3 /* AppIcon110.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = AppIcon110.png; sourceTree = "<group>"; };
+		91ADA150158ECA1A00D072E3 /* AppIcon110@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "AppIcon110@2x.png"; sourceTree = "<group>"; };
+		91ADA151158ECA1A00D072E3 /* AppIcon110@itunes.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "AppIcon110@itunes.png"; sourceTree = "<group>"; };
+		91ADA155158ECC9500D072E3 /* Default.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Default.png; sourceTree = "<group>"; };
+		91ADA156158ECC9500D072E3 /* Default@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default@2x.png"; sourceTree = "<group>"; };
+		91B8DBB414761BE600E60D76 /* BottomBarBG.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = BottomBarBG.png; sourceTree = "<group>"; };
+		91B8DBB514761BE600E60D76 /* BottomBarBG@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "BottomBarBG@2x.png"; sourceTree = "<group>"; };
+		91B8DBB614761BE600E60D76 /* TopBarBG.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = TopBarBG.png; sourceTree = "<group>"; };
+		91B8DBB714761BE600E60D76 /* TopBarBG@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "TopBarBG@2x.png"; sourceTree = "<group>"; };
+		91C228A214AD681B00B3095C /* PrayerPickerViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PrayerPickerViewController.h; sourceTree = "<group>"; };
+		91C228A314AD681C00B3095C /* PrayerPickerViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PrayerPickerViewController.m; sourceTree = "<group>"; };
+		91C228A414AD681C00B3095C /* PrayerPickerViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = PrayerPickerViewController.xib; sourceTree = "<group>"; };
+		91C50FC31558E1E3003E5BC6 /* pickedDayEvent.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pickedDayEvent.png; sourceTree = "<group>"; };
+		91C50FC41558E1E3003E5BC6 /* pickedDayEvent@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "pickedDayEvent@2x.png"; sourceTree = "<group>"; };
+		91C50FC51558E1E3003E5BC6 /* todayEvent.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = todayEvent.png; sourceTree = "<group>"; };
+		91C50FC61558E1E3003E5BC6 /* todayEvent@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "todayEvent@2x.png"; sourceTree = "<group>"; };
+		91C50FC71558E1E3003E5BC6 /* daysWithEvents.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = daysWithEvents.png; sourceTree = "<group>"; };
+		91C50FC81558E1E3003E5BC6 /* daysWithEvents@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "daysWithEvents@2x.png"; sourceTree = "<group>"; };
+		91C58D2B15E7582B00A6DF52 /* appIcon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = appIcon.png; sourceTree = "<group>"; };
+		91C58D2C15E7582B00A6DF52 /* appIcon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "appIcon@2x.png"; sourceTree = "<group>"; };
+		91C58D2D15E7582B00A6DF52 /* appIcon@itunes.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "appIcon@itunes.png"; sourceTree = "<group>"; };
+		91C8A2B4157888D50021A076 /* InviteContactViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = InviteContactViewController.h; sourceTree = "<group>"; };
+		91C8A2B5157888D50021A076 /* InviteContactViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = InviteContactViewController.m; sourceTree = "<group>"; };
+		91C8A2B6157888D50021A076 /* InviteContactViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = InviteContactViewController.xib; sourceTree = "<group>"; };
+		91CA023814B27BB100101A0C /* UINavigationBar+BG.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UINavigationBar+BG.h"; sourceTree = "<group>"; };
+		91CA023914B27BB200101A0C /* UINavigationBar+BG.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UINavigationBar+BG.m"; sourceTree = "<group>"; };
+		91CA023C14B288A000101A0C /* addPrayerTasks.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = addPrayerTasks.png; sourceTree = "<group>"; };
+		91CA023D14B288A000101A0C /* addPrayerTasks@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "addPrayerTasks@2x.png"; sourceTree = "<group>"; };
+		91CA024014B2E98800101A0C /* addPrayerTasks1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = addPrayerTasks1.png; sourceTree = "<group>"; };
+		91CA024114B2E98800101A0C /* addPrayerTasks1@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "addPrayerTasks1@2x.png"; sourceTree = "<group>"; };
+		91CA832B1589346F0065FF10 /* calviewIconList.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = calviewIconList.png; sourceTree = "<group>"; };
+		91CA832C1589346F0065FF10 /* calviewIconList@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "calviewIconList@2x.png"; sourceTree = "<group>"; };
+		91CAF1FB14D6552B00D45840 /* DatePickerViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DatePickerViewController.h; sourceTree = "<group>"; };
+		91CAF1FC14D6552B00D45840 /* DatePickerViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DatePickerViewController.m; sourceTree = "<group>"; };
+		91CAF1FD14D6552B00D45840 /* DatePickerViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = DatePickerViewController.xib; sourceTree = "<group>"; };
+		91CBF20014639A2E00E9F78A /* NSDate-Utilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSDate-Utilities.h"; sourceTree = "<group>"; };
+		91CBF20114639A2E00E9F78A /* NSDate-Utilities.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSDate-Utilities.m"; sourceTree = "<group>"; };
+		91CBF20214639A2E00E9F78A /* TimeFormatters.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TimeFormatters.h; sourceTree = "<group>"; };
+		91CBF20314639A2E00E9F78A /* TimeFormatters.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TimeFormatters.m; sourceTree = "<group>"; };
+		91CBF20B1463A48C00E9F78A /* CalendarPeriodsViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CalendarPeriodsViewController.h; sourceTree = "<group>"; };
+		91CBF20C1463A48C00E9F78A /* CalendarPeriodsViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CalendarPeriodsViewController.m; sourceTree = "<group>"; };
+		91CBF20D1463A48C00E9F78A /* CalendarPeriodsViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = CalendarPeriodsViewController.xib; sourceTree = "<group>"; };
+		91CBF210146614E800E9F78A /* prayerPointer.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = prayerPointer.png; sourceTree = "<group>"; };
+		91CBF211146614E800E9F78A /* prayerPointer@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "prayerPointer@2x.png"; sourceTree = "<group>"; };
+		91D24B201569E6EA00448042 /* todayWithEvents.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = todayWithEvents.png; sourceTree = "<group>"; };
+		91D24B211569E6EA00448042 /* todayWithEvents@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "todayWithEvents@2x.png"; sourceTree = "<group>"; };
+		91D24B221569E6EA00448042 /* pickedDayWithEvents.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pickedDayWithEvents.png; sourceTree = "<group>"; };
+		91D24B231569E6EA00448042 /* pickedDayWithEvents@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "pickedDayWithEvents@2x.png"; sourceTree = "<group>"; };
+		91D24B241569E6EA00448042 /* pickedTodayWithEvents.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pickedTodayWithEvents.png; sourceTree = "<group>"; };
+		91D24B251569E6EA00448042 /* pickedTodayWithEvents@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "pickedTodayWithEvents@2x.png"; sourceTree = "<group>"; };
+		91D24B2D1569ED8800448042 /* DateNavigatorBG.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = DateNavigatorBG.png; sourceTree = "<group>"; };
+		91D24B2E1569ED8800448042 /* DateNavigatorBG@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "DateNavigatorBG@2x.png"; sourceTree = "<group>"; };
+		91D24B31156B4E9400448042 /* CustomeAnglesViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CustomeAnglesViewController.h; sourceTree = "<group>"; };
+		91D24B32156B4E9400448042 /* CustomeAnglesViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CustomeAnglesViewController.m; sourceTree = "<group>"; };
+		91D24B33156B4E9500448042 /* CustomeAnglesViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = CustomeAnglesViewController.xib; sourceTree = "<group>"; };
+		91D24B36156C906400448042 /* stepperBG.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = stepperBG.png; sourceTree = "<group>"; };
+		91D24B37156C906400448042 /* stepperBG@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "stepperBG@2x.png"; sourceTree = "<group>"; };
+		91D29D97157195B700941AD8 /* discolosure.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = discolosure.png; sourceTree = "<group>"; };
+		91D29D98157195B700941AD8 /* discolosure@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "discolosure@2x.png"; sourceTree = "<group>"; };
+		91E029831640B134000A03D1 /* icon_12@itunes.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon_12@itunes.png"; sourceTree = "<group>"; };
+		91E029841640B134000A03D1 /* icon_12@itunes2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon_12@itunes2x.png"; sourceTree = "<group>"; };
+		91E0FFCC14DA1F32005107C7 /* prayerMenuTexture.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = prayerMenuTexture.png; sourceTree = "<group>"; };
+		91E0FFCD14DA1F32005107C7 /* prayerMenuTexture@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "prayerMenuTexture@2x.png"; sourceTree = "<group>"; };
+		91E0FFD114DA3AE8005107C7 /* CalendarListViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CalendarListViewController.h; sourceTree = "<group>"; };
+		91E0FFD214DA3AE8005107C7 /* CalendarListViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CalendarListViewController.m; sourceTree = "<group>"; };
+		91E0FFD314DA3AE8005107C7 /* CalendarListViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = CalendarListViewController.xib; sourceTree = "<group>"; };
+		91E249141575D1F100E21266 /* PrayerEventListViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PrayerEventListViewController.h; sourceTree = "<group>"; };
+		91E249151575D1F100E21266 /* PrayerEventListViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PrayerEventListViewController.m; sourceTree = "<group>"; };
+		91E249161575D1F100E21266 /* PrayerEventListViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = PrayerEventListViewController.xib; sourceTree = "<group>"; };
+		91E30C6C157354F0003107F1 /* pickedTodayWithEventsGreen.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pickedTodayWithEventsGreen.png; sourceTree = "<group>"; };
+		91E30C6D157354F0003107F1 /* pickedTodayWithEventsGreen@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "pickedTodayWithEventsGreen@2x.png"; sourceTree = "<group>"; };
+		91E30C6E157354F0003107F1 /* pickedDayAndTodayGreen.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pickedDayAndTodayGreen.png; sourceTree = "<group>"; };
+		91E30C6F157354F0003107F1 /* pickedDayAndTodayGreen@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "pickedDayAndTodayGreen@2x.png"; sourceTree = "<group>"; };
+		91E30C70157354F0003107F1 /* pickedDayWithEventsGreen.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pickedDayWithEventsGreen.png; sourceTree = "<group>"; };
+		91E30C71157354F0003107F1 /* pickedDayWithEventsGreen@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "pickedDayWithEventsGreen@2x.png"; sourceTree = "<group>"; };
+		91E30C72157354F0003107F1 /* pickedDayEventGreen.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pickedDayEventGreen.png; sourceTree = "<group>"; };
+		91E30C73157354F0003107F1 /* pickedDayEventGreen@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "pickedDayEventGreen@2x.png"; sourceTree = "<group>"; };
+		91E45569163D002700B78832 /* icon_12.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_12.png; sourceTree = "<group>"; };
+		91E7E97E15A40B440010FB6A /* btnSettings.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = btnSettings.png; sourceTree = "<group>"; };
+		91E7E97F15A40B440010FB6A /* btnSettings@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "btnSettings@2x.png"; sourceTree = "<group>"; };
+		91E7E98715AA7AE50010FB6A /* todayGotoMenu_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = todayGotoMenu_2.png; sourceTree = "<group>"; };
+		91E7E98815AA7AE50010FB6A /* todayGotoMenu_2@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "todayGotoMenu_2@2x.png"; sourceTree = "<group>"; };
+		91E7E98915AA7AE50010FB6A /* todayGotoMenu_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = todayGotoMenu_1.png; sourceTree = "<group>"; };
+		91E7E98A15AA7AE50010FB6A /* todayGotoMenu_1@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "todayGotoMenu_1@2x.png"; sourceTree = "<group>"; };
+		91E7E99015AA7C430010FB6A /* TodayGotoViewMenuController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TodayGotoViewMenuController.h; sourceTree = "<group>"; };
+		91E7E99115AA7C430010FB6A /* TodayGotoViewMenuController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TodayGotoViewMenuController.m; sourceTree = "<group>"; };
+		91E7E99215AA7C430010FB6A /* TodayGotoViewMenuController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = TodayGotoViewMenuController.xib; sourceTree = "<group>"; };
+		91E89FD2163E63680040A5BF /* eventUnlockedEvent.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eventUnlockedEvent.png; sourceTree = "<group>"; };
+		91E89FD3163E63680040A5BF /* eventUnlockedEvent@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "eventUnlockedEvent@2x.png"; sourceTree = "<group>"; };
+		91ED9DE9146CC6C800025E94 /* addPrayerEvent.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = addPrayerEvent.png; sourceTree = "<group>"; };
+		91ED9DEA146CC6C800025E94 /* addPrayerEvent@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "addPrayerEvent@2x.png"; sourceTree = "<group>"; };
+		91ED9DEE1470CE8200025E94 /* ListOfCalendarsViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ListOfCalendarsViewController.h; sourceTree = "<group>"; };
+		91ED9DEF1470CE8200025E94 /* ListOfCalendarsViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ListOfCalendarsViewController.m; sourceTree = "<group>"; };
+		91ED9DF01470CE8200025E94 /* ListOfCalendarsViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = ListOfCalendarsViewController.xib; sourceTree = "<group>"; };
+		91ED9DFD1470EE4900025E94 /* CalColor.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = CalColor.png; sourceTree = "<group>"; };
+		91ED9DFE1470EE4900025E94 /* CalColor@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "CalColor@2x.png"; sourceTree = "<group>"; };
+		91EF039015198F0D00C0307E /* PrayerEvent.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PrayerEvent.h; sourceTree = "<group>"; };
+		91EF039115198F0D00C0307E /* PrayerEvent.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PrayerEvent.m; sourceTree = "<group>"; };
+		91F5F2011533F10A00D72605 /* icon_02.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_02.png; sourceTree = "<group>"; };
+		91F5F2021533F10A00D72605 /* icon_02@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon_02@2x.png"; sourceTree = "<group>"; };
+		91F5F2031533F10A00D72605 /* icon_00.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_00.png; sourceTree = "<group>"; };
+		91F5F2041533F10A00D72605 /* icon_00@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon_00@2x.png"; sourceTree = "<group>"; };
+		91F5F2051533F10A00D72605 /* icon_01.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_01.png; sourceTree = "<group>"; };
+		91F5F2061533F10A00D72605 /* icon_01@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon_01@2x.png"; sourceTree = "<group>"; };
+		91F5F2071533F10A00D72605 /* icon_03.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_03.png; sourceTree = "<group>"; };
+		91F5F2081533F10A00D72605 /* icon_03@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon_03@2x.png"; sourceTree = "<group>"; };
+		91F5F2091533F10A00D72605 /* icon_04.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_04.png; sourceTree = "<group>"; };
+		91F5F20A1533F10A00D72605 /* icon_04@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon_04@2x.png"; sourceTree = "<group>"; };
+		91F5F20B1533F10A00D72605 /* icon_05.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_05.png; sourceTree = "<group>"; };
+		91F5F20C1533F10A00D72605 /* icon_05@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon_05@2x.png"; sourceTree = "<group>"; };
+		91F63BEE14EB78DD00EC3730 /* UIButton+EventButton.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIButton+EventButton.h"; sourceTree = "<group>"; };
+		91F63BEF14EB78DD00EC3730 /* UIButton+EventButton.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIButton+EventButton.m"; sourceTree = "<group>"; };
+		91F8A85915AABF8800216461 /* btnGoto.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = btnGoto.png; sourceTree = "<group>"; };
+		91F8A85A15AABF8800216461 /* btnGoto@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "btnGoto@2x.png"; sourceTree = "<group>"; };
+		91F8A85B15AABF8800216461 /* btnToday.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = btnToday.png; sourceTree = "<group>"; };
+		91F8A85C15AABF8800216461 /* btnToday@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "btnToday@2x.png"; sourceTree = "<group>"; };
+		E2287E6C1436894900202944 /* Prayer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Prayer.h; sourceTree = "<group>"; };
+		E2287E6D1436894900202944 /* Prayer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Prayer.m; sourceTree = "<group>"; };
+		E23268A114294A7700577B1A /* CoreLocation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocation.framework; path = System/Library/Frameworks/CoreLocation.framework; sourceTree = SDKROOT; };
+		E23268A61429755E00577B1A /* MapKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MapKit.framework; path = System/Library/Frameworks/MapKit.framework; sourceTree = SDKROOT; };
+		E23268A8142977F600577B1A /* AddressBook.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AddressBook.framework; path = System/Library/Frameworks/AddressBook.framework; sourceTree = SDKROOT; };
+		E23268A9142977F600577B1A /* AddressBookUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AddressBookUI.framework; path = System/Library/Frameworks/AddressBookUI.framework; sourceTree = SDKROOT; };
+		E23EB00C143D6B920095461E /* SettingUpViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SettingUpViewController.h; sourceTree = "<group>"; };
+		E23EB00D143D6B920095461E /* SettingUpViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SettingUpViewController.m; sourceTree = "<group>"; };
+		E23EB00E143D6B920095461E /* SettingUpViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = SettingUpViewController.xib; sourceTree = "<group>"; };
+		E247C6161426FFEB008C2F74 /* Guided Cal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Guided Cal.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E247C61A1426FFEB008C2F74 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		E247C61C1426FFEB008C2F74 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		E247C61E1426FFEB008C2F74 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		E247C6201426FFEB008C2F74 /* CoreData.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreData.framework; path = System/Library/Frameworks/CoreData.framework; sourceTree = SDKROOT; };
+		E247C6241426FFEB008C2F74 /* Guided Cal-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Guided Cal-Info.plist"; sourceTree = "<group>"; };
+		E247C6261426FFEB008C2F74 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		E247C6281426FFEB008C2F74 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		E247C62A1426FFEB008C2F74 /* Guided Cal-Prefix.pch */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Guided Cal-Prefix.pch"; sourceTree = "<group>"; };
+		E247C62B1426FFEB008C2F74 /* Prayer_TasksAppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Prayer_TasksAppDelegate.h; sourceTree = "<group>"; };
+		E247C62C1426FFEB008C2F74 /* Prayer_TasksAppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Prayer_TasksAppDelegate.m; sourceTree = "<group>"; };
+		E247C62F1426FFEB008C2F74 /* Prayer_Tasks.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Prayer_Tasks.xcdatamodel; sourceTree = "<group>"; };
+		E247C6321426FFEB008C2F74 /* en */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = en; path = en.lproj/MainWindow.xib; sourceTree = "<group>"; };
+		E247C6341426FFEB008C2F74 /* RootViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RootViewController.h; sourceTree = "<group>"; };
+		E247C6351426FFEB008C2F74 /* RootViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RootViewController.m; sourceTree = "<group>"; };
+		E247C6381426FFEB008C2F74 /* en */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = en; path = en.lproj/RootViewController.xib; sourceTree = "<group>"; };
+		E247C63F1426FFEB008C2F74 /* Guided CalTests.octest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Guided CalTests.octest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E247C6401426FFEB008C2F74 /* SenTestingKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SenTestingKit.framework; path = Library/Frameworks/SenTestingKit.framework; sourceTree = DEVELOPER_DIR; };
+		E247C64A1426FFEB008C2F74 /* Guided CalTests-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Guided CalTests-Info.plist"; sourceTree = "<group>"; };
+		E247C64C1426FFEB008C2F74 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		E247C64E1426FFEB008C2F74 /* Prayer_TasksTests.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Prayer_TasksTests.h; sourceTree = "<group>"; };
+		E247C6501426FFEB008C2F74 /* Prayer_TasksTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Prayer_TasksTests.m; sourceTree = "<group>"; };
+		E247C673142720E0008C2F74 /* Location.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Location.h; sourceTree = "<group>"; };
+		E247C674142720E0008C2F74 /* Location.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Location.m; sourceTree = "<group>"; };
+		E24836D514397EA700A69735 /* CountryCodes.csv */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = CountryCodes.csv; sourceTree = SOURCE_ROOT; };
+		E24836D71439939100A69735 /* CountryCodes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CountryCodes.h; sourceTree = "<group>"; };
+		E24836D81439939100A69735 /* CountryCodes.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CountryCodes.m; sourceTree = "<group>"; };
+		E25504F814282C5400F246BB /* CommonCalculation.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CommonCalculation.h; sourceTree = "<group>"; };
+		E25504F914282C5400F246BB /* CommonCalculation.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CommonCalculation.m; sourceTree = "<group>"; };
+		E25504FB14282D2F00F246BB /* Calculation.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Calculation.h; sourceTree = "<group>"; };
+		E25504FC14282D2F00F246BB /* Calculation.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Calculation.m; sourceTree = "<group>"; };
+		E25CC04414358132004745FF /* DayViewHourCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DayViewHourCell.h; sourceTree = "<group>"; };
+		E25CC04514358132004745FF /* DayViewHourCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DayViewHourCell.m; sourceTree = "<group>"; };
+		E25CC04614358132004745FF /* DayViewHourCell.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = DayViewHourCell.xib; sourceTree = "<group>"; };
+		E25CC04914358610004745FF /* DayViewHour.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = DayViewHour.png; sourceTree = SOURCE_ROOT; };
+		E25CC04A14358610004745FF /* DayViewHour@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "DayViewHour@2x.png"; sourceTree = SOURCE_ROOT; };
+		E28C1B331429ACFF00786853 /* PrayerTimeViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PrayerTimeViewController.h; sourceTree = "<group>"; };
+		E28C1B341429ACFF00786853 /* PrayerTimeViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PrayerTimeViewController.m; sourceTree = "<group>"; };
+		E28C1B351429ACFF00786853 /* PrayerTimeViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = PrayerTimeViewController.xib; sourceTree = "<group>"; };
+		E28C1B3D142B255600786853 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		E28C1B3F142C395A00786853 /* mainbg.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = mainbg.png; sourceTree = SOURCE_ROOT; };
+		E28C1B40142C395A00786853 /* mainbg@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "mainbg@2x.png"; sourceTree = SOURCE_ROOT; };
+		E2DB67C3142743B90096B572 /* MyDate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MyDate.h; sourceTree = "<group>"; };
+		E2DB67C4142743B90096B572 /* MyDate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MyDate.m; sourceTree = "<group>"; };
+		E2DB67C614274C2B0096B572 /* MyTime.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MyTime.h; sourceTree = "<group>"; };
+		E2DB67C714274C2B0096B572 /* MyTime.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MyTime.m; sourceTree = "<group>"; };
+		E2DB67C914274DD30096B572 /* CalculationMethod.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CalculationMethod.h; sourceTree = "<group>"; };
+		E2DB67CA14274DD30096B572 /* CalculationMethod.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CalculationMethod.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E247C6131426FFEB008C2F74 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				913691E11460C2A300096975 /* EventKit.framework in Frameworks */,
+				913691E21460C2A300096975 /* EventKitUI.framework in Frameworks */,
+				E28C1B3E142B255600786853 /* QuartzCore.framework in Frameworks */,
+				E23268AA142977F700577B1A /* AddressBook.framework in Frameworks */,
+				E23268AB142977F700577B1A /* AddressBookUI.framework in Frameworks */,
+				E23268A71429755E00577B1A /* MapKit.framework in Frameworks */,
+				E23268A214294A7700577B1A /* CoreLocation.framework in Frameworks */,
+				E247C61B1426FFEB008C2F74 /* UIKit.framework in Frameworks */,
+				E247C61D1426FFEB008C2F74 /* Foundation.framework in Frameworks */,
+				E247C61F1426FFEB008C2F74 /* CoreGraphics.framework in Frameworks */,
+				E247C6211426FFEB008C2F74 /* CoreData.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E247C63B1426FFEB008C2F74 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E247C6411426FFEB008C2F74 /* SenTestingKit.framework in Frameworks */,
+				E247C6421426FFEB008C2F74 /* UIKit.framework in Frameworks */,
+				E247C6431426FFEB008C2F74 /* Foundation.framework in Frameworks */,
+				E247C6441426FFEB008C2F74 /* CoreGraphics.framework in Frameworks */,
+				E247C6451426FFEB008C2F74 /* CoreData.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		91378FAC147B6EF00003F229 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				91378FA2147B68350003F229 /* Calendars.plist */,
+				E24836D514397EA700A69735 /* CountryCodes.csv */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		91ADA159158ED77200D072E3 /* New Group */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "New Group";
+			sourceTree = "<group>";
+		};
+		E23EB00B143D65090095461E /* Images */ = {
+			isa = PBXGroup;
+			children = (
+				9169DA8716648DF300990E87 /* dlsIcon.png */,
+				9169DA8816648DF300990E87 /* dlsIcon@2x.png */,
+				91E89FD2163E63680040A5BF /* eventUnlockedEvent.png */,
+				91E89FD3163E63680040A5BF /* eventUnlockedEvent@2x.png */,
+				910420FD161151B0006DE3B6 /* icon12_helpAbout@2x.png */,
+				910420FB1611483C006DE3B6 /* icon12_helpAbout.png */,
+				910420F516114480006DE3B6 /* icon12.png */,
+				910420F616114480006DE3B6 /* icon12@2x.png */,
+				910420F716114480006DE3B6 /* icon12@itunes.png */,
+				910420F3161039E3006DE3B6 /* Default-568h.png */,
+				910420F116100D9E006DE3B6 /* Default-568h@2x.png */,
+				91C58D2B15E7582B00A6DF52 /* appIcon.png */,
+				91C58D2C15E7582B00A6DF52 /* appIcon@2x.png */,
+				91C58D2D15E7582B00A6DF52 /* appIcon@itunes.png */,
+				91463E0815AFEEEB00D1C9C2 /* DayViewHourNew1.png */,
+				91463E0915AFEEEB00D1C9C2 /* DayViewHourNew1@2x.png */,
+				91F8A85915AABF8800216461 /* btnGoto.png */,
+				91F8A85A15AABF8800216461 /* btnGoto@2x.png */,
+				91F8A85B15AABF8800216461 /* btnToday.png */,
+				91F8A85C15AABF8800216461 /* btnToday@2x.png */,
+				91E7E98715AA7AE50010FB6A /* todayGotoMenu_2.png */,
+				91E7E98815AA7AE50010FB6A /* todayGotoMenu_2@2x.png */,
+				91E7E98915AA7AE50010FB6A /* todayGotoMenu_1.png */,
+				91E7E98A15AA7AE50010FB6A /* todayGotoMenu_1@2x.png */,
+				91E7E97E15A40B440010FB6A /* btnSettings.png */,
+				91E7E97F15A40B440010FB6A /* btnSettings@2x.png */,
+				9119142015A163BD0049C04A /* topbar.png */,
+				9119141D15A1638D0049C04A /* topbar@2x.png */,
+				91889567159977BF00EF4D32 /* addNewPrayerTimeEventIcon.png */,
+				91889568159977C000EF4D32 /* addNewPrayerTimeEventIcon@2x.png */,
+				91889569159977C000EF4D32 /* addNewTimeEventIcon.png */,
+				9188956A159977C000EF4D32 /* addNewTimeEventIcon@2x.png */,
+				9188956315996EFB00EF4D32 /* addMenu.png */,
+				9188956415996EFB00EF4D32 /* addMenu@2x.png */,
+				9188955F1598314D00EF4D32 /* prayerIcon.png */,
+				918895601598314D00EF4D32 /* prayerIcon@2x.png */,
+				9188955B15981F9000EF4D32 /* AppIcon120.png */,
+				9188955C15981F9000EF4D32 /* AppIcon120@2x.png */,
+				91ADA155158ECC9500D072E3 /* Default.png */,
+				91ADA156158ECC9500D072E3 /* Default@2x.png */,
+				91ADA14F158ECA1A00D072E3 /* AppIcon110.png */,
+				91ADA150158ECA1A00D072E3 /* AppIcon110@2x.png */,
+				91ADA151158ECA1A00D072E3 /* AppIcon110@itunes.png */,
+				91ACF1C2158C57600094FD08 /* AppIcon101.png */,
+				91ACF1C3158C57600094FD08 /* AppIcon101@2x.png */,
+				91ACF1C4158C57600094FD08 /* AppIcon101@itunes.png */,
+				91ACF1BC158AF43B0094FD08 /* coolIcon.png */,
+				91ACF1BD158AF43B0094FD08 /* coolIcon@2x.png */,
+				91ACF1BE158AF43B0094FD08 /* coolIcon@itunes.png */,
+				91ACF1B8158971020094FD08 /* appearanceArabicEnglish.png */,
+				91ACF1B9158971020094FD08 /* appearanceArabicEnglish@2x.png */,
+				91ACF1B4158949280094FD08 /* calviewIconMonth.png */,
+				91ACF1B5158949280094FD08 /* calviewIconMonth@2x.png */,
+				91ACF1AF158944980094FD08 /* calviewIconDay.png */,
+				91ACF1B0158944980094FD08 /* calviewIconDay@2x.png */,
+				91CA832B1589346F0065FF10 /* calviewIconList.png */,
+				91CA832C1589346F0065FF10 /* calviewIconList@2x.png */,
+				911D95DF157C6F5B006ECD71 /* annoucement.png */,
+				911D95E0157C6F5B006ECD71 /* annoucement@2x.png */,
+				911D95DB157C6CBB006ECD71 /* knownIssuesIcon.png */,
+				911D95DC157C6CBB006ECD71 /* knownIssuesIcon@2x.png */,
+				911D95D7157C68AC006ECD71 /* helpIcon.png */,
+				911D95D8157C68AC006ECD71 /* helpIcon@2x.png */,
+				911D95D3157C66EB006ECD71 /* helpAboutIcon.png */,
+				911D95D4157C66EB006ECD71 /* helpAboutIcon@2x.png */,
+				911D95CF157C61A8006ECD71 /* deleteIcon.png */,
+				911D95D0157C61A8006ECD71 /* deleteIcon@2x.png */,
+				911D95CB157C5C8F006ECD71 /* asrCalc.png */,
+				911D95CC157C5C8F006ECD71 /* asrCalc@2x.png */,
+				911D95C7157C56DE006ECD71 /* calMethod.png */,
+				911D95C8157C56DE006ECD71 /* calMethod@2x.png */,
+				911D95C3157C5276006ECD71 /* showLoc.png */,
+				911D95C4157C5276006ECD71 /* showLoc@2x.png */,
+				911D95BE157C4E6B006ECD71 /* CurrLoc.png */,
+				911D95BF157C4E6B006ECD71 /* CurrLoc@2x.png */,
+				910BFF0C1576FD5B00D2369B /* HelpAboutIconImg.png */,
+				910BFF0D1576FD5B00D2369B /* HelpAboutIconImg@2x.png */,
+				91754E321576F01D00BFDCDE /* gcalicon1itunes.png */,
+				91754E331576F01D00BFDCDE /* gcalicon1itunes@2x.png */,
+				91210C3815758BBB002E8F81 /* IconSalatEvents.png */,
+				91210C3915758BBB002E8F81 /* IconSalatEvents@2x.png */,
+				91E30C6C157354F0003107F1 /* pickedTodayWithEventsGreen.png */,
+				91E30C6D157354F0003107F1 /* pickedTodayWithEventsGreen@2x.png */,
+				91E30C6E157354F0003107F1 /* pickedDayAndTodayGreen.png */,
+				91E30C6F157354F0003107F1 /* pickedDayAndTodayGreen@2x.png */,
+				91E30C70157354F0003107F1 /* pickedDayWithEventsGreen.png */,
+				91E30C71157354F0003107F1 /* pickedDayWithEventsGreen@2x.png */,
+				91E30C72157354F0003107F1 /* pickedDayEventGreen.png */,
+				91E30C73157354F0003107F1 /* pickedDayEventGreen@2x.png */,
+				91D29D97157195B700941AD8 /* discolosure.png */,
+				91D29D98157195B700941AD8 /* discolosure@2x.png */,
+				91D24B36156C906400448042 /* stepperBG.png */,
+				91D24B37156C906400448042 /* stepperBG@2x.png */,
+				91D24B2D1569ED8800448042 /* DateNavigatorBG.png */,
+				91D24B2E1569ED8800448042 /* DateNavigatorBG@2x.png */,
+				91D24B201569E6EA00448042 /* todayWithEvents.png */,
+				91D24B211569E6EA00448042 /* todayWithEvents@2x.png */,
+				91D24B221569E6EA00448042 /* pickedDayWithEvents.png */,
+				91D24B231569E6EA00448042 /* pickedDayWithEvents@2x.png */,
+				91D24B241569E6EA00448042 /* pickedTodayWithEvents.png */,
+				91D24B251569E6EA00448042 /* pickedTodayWithEvents@2x.png */,
+				915401811562372C00109F19 /* oneDayBG.png */,
+				915401821562372C00109F19 /* OneDayWithEvents.png */,
+				915401831562372C00109F19 /* OneDayWithEvents@2x.png */,
+				915401841562372C00109F19 /* oneDayBG@2x.png */,
+				917939FD155A33DC00B85791 /* pickedDayAndToday.png */,
+				917939FE155A33DC00B85791 /* pickedDayAndToday@2x.png */,
+				91C50FC31558E1E3003E5BC6 /* pickedDayEvent.png */,
+				91C50FC41558E1E3003E5BC6 /* pickedDayEvent@2x.png */,
+				91C50FC51558E1E3003E5BC6 /* todayEvent.png */,
+				91C50FC61558E1E3003E5BC6 /* todayEvent@2x.png */,
+				91C50FC71558E1E3003E5BC6 /* daysWithEvents.png */,
+				91C50FC81558E1E3003E5BC6 /* daysWithEvents@2x.png */,
+				91AD8A811557A59700969A33 /* pickedDayBtn.png */,
+				91AD8A821557A59700969A33 /* pickedDayBtn@2x.png */,
+				91F5F2011533F10A00D72605 /* icon_02.png */,
+				91F5F2021533F10A00D72605 /* icon_02@2x.png */,
+				91F5F2031533F10A00D72605 /* icon_00.png */,
+				91F5F2041533F10A00D72605 /* icon_00@2x.png */,
+				91F5F2051533F10A00D72605 /* icon_01.png */,
+				91F5F2061533F10A00D72605 /* icon_01@2x.png */,
+				91F5F2071533F10A00D72605 /* icon_03.png */,
+				91F5F2081533F10A00D72605 /* icon_03@2x.png */,
+				91F5F2091533F10A00D72605 /* icon_04.png */,
+				91F5F20A1533F10A00D72605 /* icon_04@2x.png */,
+				91F5F20B1533F10A00D72605 /* icon_05.png */,
+				91F5F20C1533F10A00D72605 /* icon_05@2x.png */,
+				9190162214FDE07F00C6A2C8 /* addSalatEvents1.png */,
+				9190162314FDE07F00C6A2C8 /* addSalatEvents1@2x.png */,
+				9190161D14FDD02500C6A2C8 /* addEvents1.png */,
+				9190161E14FDD02500C6A2C8 /* addEvents1@2x.png */,
+				9171AC4F14F3760600AE1258 /* coolMenu3.png */,
+				9171AC5014F3760700AE1258 /* coolMenu3@2x.png */,
+				9171AC4B14F3652900AE1258 /* NewEventMenu.png */,
+				9171AC4C14F3652A00AE1258 /* NewEventMenu@2x.png */,
+				9171AC4214F20EC800AE1258 /* DayViewHourNew.png */,
+				9171AC4314F20EC800AE1258 /* DayViewHourNew@2x.png */,
+				9171AC3D14F1D2ED00AE1258 /* EventBG.png */,
+				9171AC3E14F1D2ED00AE1258 /* EventBG@2x.png */,
+				916155A514DE7C2E005F5015 /* eventBtn.png */,
+				916155A614DE7C2E005F5015 /* eventBtn@2x.png */,
+				916155A014DE53B9005F5015 /* secheaderbg.png */,
+				916155A114DE53B9005F5015 /* secheaderbg@2x.png */,
+				91E0FFCC14DA1F32005107C7 /* prayerMenuTexture.png */,
+				91E0FFCD14DA1F32005107C7 /* prayerMenuTexture@2x.png */,
+				911C4B3114CFD51B00ACC661 /* gcalicon1.png */,
+				911C4B3214CFD51B00ACC661 /* gcalicon1@2x.png */,
+				911C4B3314CFD51B00ACC661 /* gcalicon1@itunes.png */,
+				914BFFEF14CD0C8F0037D662 /* DateNavDGL.png */,
+				914BFFF014CD0C8F0037D662 /* DateNavDGL@2x.png */,
+				91CA024014B2E98800101A0C /* addPrayerTasks1.png */,
+				91CA024114B2E98800101A0C /* addPrayerTasks1@2x.png */,
+				91CA023C14B288A000101A0C /* addPrayerTasks.png */,
+				91CA023D14B288A000101A0C /* addPrayerTasks@2x.png */,
+				9163A601149B1F6000228755 /* red.png */,
+				9163A602149B1F6000228755 /* red@2x.png */,
+				9163A5F91499BC0600228755 /* greyEvents.png */,
+				9163A5FA1499BC0600228755 /* greyEvents@2x.png */,
+				9163A5F5149985BA00228755 /* prayerMenuL.png */,
+				9163A5F6149985BA00228755 /* prayerMenuL@2x.png */,
+				9163A5F1149866FA00228755 /* prayerMenuB1.png */,
+				9163A5F2149866FA00228755 /* prayerMenuB1@2x.png */,
+				9163A5ED149722EE00228755 /* prayerMenuB.png */,
+				9163A5EE149722EE00228755 /* prayerMenuB@2x.png */,
+				9163A5E814970D6A00228755 /* prayerMenu.png */,
+				9163A5E914970D6A00228755 /* prayerMenu@2x.png */,
+				9167A923149359D100A07954 /* coolMenu2.png */,
+				9167A924149359D100A07954 /* coolMenu2@2x.png */,
+				9167A90A148DCAB300A07954 /* coolMenu1@2x.png */,
+				9167A90B148DCAB300A07954 /* coolMenu1.png */,
+				9167A8F3148B59CE00A07954 /* about.png */,
+				9167A8F4148B59CE00A07954 /* about@2x.png */,
+				9167A8F5148B59CE00A07954 /* iconGoto.png */,
+				9167A8F6148B59CE00A07954 /* iconGoto@2x.png */,
+				9167A8F7148B59CE00A07954 /* iconToday.png */,
+				9167A8F8148B59CE00A07954 /* iconToday@2x.png */,
+				9167A8F9148B59CE00A07954 /* iconSetting.png */,
+				9167A8FA148B59CE00A07954 /* iconSetting@2x.png */,
+				9167A8DF1487511500A07954 /* coolMenu.png */,
+				9167A8E01487511500A07954 /* coolMenu@2x.png */,
+				91A4959D14832F41003EBC15 /* clothBG.png */,
+				91A4959E14832F41003EBC15 /* clothBG@2x.png */,
+				91A49596148242EA003EBC15 /* lightline.png */,
+				91A49597148242EA003EBC15 /* lightline@2x.png */,
+				91A4958E1481F46B003EBC15 /* btnPrev.png */,
+				91A4958F1481F46B003EBC15 /* btnPrev@2x.png */,
+				91A495901481F46B003EBC15 /* btnNext.png */,
+				91A495911481F46B003EBC15 /* btnNext@2x.png */,
+				91A495811480F1B5003EBC15 /* monthBtn.png */,
+				91A495821480F1B5003EBC15 /* monthBtn@2x.png */,
+				91117EC3147F3F20005361F0 /* btnPressed.png */,
+				91117EC4147F3F20005361F0 /* btnPressed@2x.png */,
+				91117EBB147E16B4005361F0 /* grey.png */,
+				91117EBC147E16B4005361F0 /* grey@2x.png */,
+				91117EBD147E16B4005361F0 /* blue.png */,
+				91117EBE147E16B4005361F0 /* blue@2x.png */,
+				91B8DBB414761BE600E60D76 /* BottomBarBG.png */,
+				91B8DBB514761BE600E60D76 /* BottomBarBG@2x.png */,
+				91B8DBB614761BE600E60D76 /* TopBarBG.png */,
+				91B8DBB714761BE600E60D76 /* TopBarBG@2x.png */,
+				914225E91474E90B00032ED1 /* AddEvents.png */,
+				914225EA1474E90B00032ED1 /* AddEvents@2x.png */,
+				914225EB1474E90B00032ED1 /* addPrayerEvents.png */,
+				914225EC1474E90B00032ED1 /* addPrayerEvents@2x.png */,
+				91ED9DFD1470EE4900025E94 /* CalColor.png */,
+				91ED9DFE1470EE4900025E94 /* CalColor@2x.png */,
+				91ED9DE9146CC6C800025E94 /* addPrayerEvent.png */,
+				91ED9DEA146CC6C800025E94 /* addPrayerEvent@2x.png */,
+				91CBF210146614E800E9F78A /* prayerPointer.png */,
+				91CBF211146614E800E9F78A /* prayerPointer@2x.png */,
+				913691CD145FBD6500096975 /* Seperator.png */,
+				913691CE145FBD6500096975 /* Seperator@2x.png */,
+				913691C8145F983300096975 /* DateNavBG1.png */,
+				913691C9145F983300096975 /* DateNavBG1@2x.png */,
+				9197FDB6145BA6BE00808C63 /* shadowLine.png */,
+				9197FDB7145BA6BE00808C63 /* shadowLine@2x.png */,
+				9197FDB2145A6ACE00808C63 /* DayViewHour1.png */,
+				9197FDB3145A6ACE00808C63 /* DayViewHour1@2x.png */,
+				9197FDAE145919A800808C63 /* DateNavBG.png */,
+				9197FDAF145919A800808C63 /* DateNavBG@2x.png */,
+				9170113B14554B9E00EA0836 /* pointer.png */,
+				9170113C14554B9E00EA0836 /* pointer@2x.png */,
+				919FF1E51442B6A600BCDA10 /* prayerTasks.png */,
+				919FF1E61442B6A600BCDA10 /* prayerTasks@2x.png */,
+				E25CC04914358610004745FF /* DayViewHour.png */,
+				E25CC04A14358610004745FF /* DayViewHour@2x.png */,
+			);
+			name = Images;
+			sourceTree = "<group>";
+		};
+		E247C60B1426FFEA008C2F74 = {
+			isa = PBXGroup;
+			children = (
+				91E029831640B134000A03D1 /* icon_12@itunes.png */,
+				91E029841640B134000A03D1 /* icon_12@itunes2x.png */,
+				91E45569163D002700B78832 /* icon_12.png */,
+				91302CB6163C989500D506BC /* icon_12@2x.png */,
+				918E9E79157EFFFA00301B9A /* Guided Cal.entitlements */,
+				91378FAC147B6EF00003F229 /* Resources */,
+				913691DF1460C2A300096975 /* EventKit.framework */,
+				913691E01460C2A300096975 /* EventKitUI.framework */,
+				E23EB00B143D65090095461E /* Images */,
+				E28C1B3D142B255600786853 /* QuartzCore.framework */,
+				E247C65A14270005008C2F74 /* Lib */,
+				E247C6221426FFEB008C2F74 /* Prayer Tasks */,
+				E247C6481426FFEB008C2F74 /* Prayer TasksTests */,
+				E247C6191426FFEB008C2F74 /* Frameworks */,
+				E247C6171426FFEB008C2F74 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E247C6171426FFEB008C2F74 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E247C6161426FFEB008C2F74 /* Guided Cal.app */,
+				E247C63F1426FFEB008C2F74 /* Guided CalTests.octest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E247C6191426FFEB008C2F74 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E23268A8142977F600577B1A /* AddressBook.framework */,
+				E23268A9142977F600577B1A /* AddressBookUI.framework */,
+				E23268A61429755E00577B1A /* MapKit.framework */,
+				E23268A114294A7700577B1A /* CoreLocation.framework */,
+				E247C61A1426FFEB008C2F74 /* UIKit.framework */,
+				E247C61C1426FFEB008C2F74 /* Foundation.framework */,
+				E247C61E1426FFEB008C2F74 /* CoreGraphics.framework */,
+				E247C6201426FFEB008C2F74 /* CoreData.framework */,
+				E247C6401426FFEB008C2F74 /* SenTestingKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E247C6221426FFEB008C2F74 /* Prayer Tasks */ = {
+			isa = PBXGroup;
+			children = (
+				9167A903148C641A00A07954 /* Overlay.h */,
+				9167A904148C641A00A07954 /* Overlay.m */,
+				913691DC1460C1DF00096975 /* CalViewController.h */,
+				913691DD1460C1DF00096975 /* CalViewController.m */,
+				913691E31460C47D00096975 /* CalViewController.xib */,
+				91A1B970145E50BF003286B3 /* WaitingViewController.h */,
+				91A1B971145E50BF003286B3 /* WaitingViewController.m */,
+				E247C62B1426FFEB008C2F74 /* Prayer_TasksAppDelegate.h */,
+				E247C62C1426FFEB008C2F74 /* Prayer_TasksAppDelegate.m */,
+				E247C6311426FFEB008C2F74 /* MainWindow.xib */,
+				E247C6341426FFEB008C2F74 /* RootViewController.h */,
+				E247C6351426FFEB008C2F74 /* RootViewController.m */,
+				E247C6371426FFEB008C2F74 /* RootViewController.xib */,
+				E247C62E1426FFEB008C2F74 /* Prayer_Tasks.xcdatamodeld */,
+				E247C6231426FFEB008C2F74 /* Supporting Files */,
+				E28C1B331429ACFF00786853 /* PrayerTimeViewController.h */,
+				E28C1B341429ACFF00786853 /* PrayerTimeViewController.m */,
+				E28C1B351429ACFF00786853 /* PrayerTimeViewController.xib */,
+				E25CC04414358132004745FF /* DayViewHourCell.h */,
+				E25CC04514358132004745FF /* DayViewHourCell.m */,
+				E25CC04614358132004745FF /* DayViewHourCell.xib */,
+				E23EB00C143D6B920095461E /* SettingUpViewController.h */,
+				E23EB00D143D6B920095461E /* SettingUpViewController.m */,
+				E23EB00E143D6B920095461E /* SettingUpViewController.xib */,
+				919D0843144D2A53009E1647 /* PrayerPeriodsViewController.h */,
+				919D0844144D2A53009E1647 /* PrayerPeriodsViewController.m */,
+				919D0845144D2A53009E1647 /* PrayerPeriodsViewController.xib */,
+				919D0849144D462D009E1647 /* PrayerPeriodsView.h */,
+				919D084A144D462D009E1647 /* PrayerPeriodsView.m */,
+				91701135145545F400EA0836 /* PrayerTimePointer.h */,
+				91701136145545F400EA0836 /* PrayerTimePointer.m */,
+				91701137145545F400EA0836 /* PrayerTimePointer.xib */,
+				9197FDA51457CDBC00808C63 /* PrayerPeriodBlock.h */,
+				9197FDA61457CDBC00808C63 /* PrayerPeriodBlock.m */,
+				9197FDA91459177800808C63 /* DateNavigationController.h */,
+				9197FDAA1459177800808C63 /* DateNavigationController.m */,
+				9197FDAB1459177800808C63 /* DateNavigationController.xib */,
+				91CBF20B1463A48C00E9F78A /* CalendarPeriodsViewController.h */,
+				91CBF20C1463A48C00E9F78A /* CalendarPeriodsViewController.m */,
+				91CBF20D1463A48C00E9F78A /* CalendarPeriodsViewController.xib */,
+				91ED9DEE1470CE8200025E94 /* ListOfCalendarsViewController.h */,
+				91ED9DEF1470CE8200025E94 /* ListOfCalendarsViewController.m */,
+				91ED9DF01470CE8200025E94 /* ListOfCalendarsViewController.xib */,
+				9126376814776CF10034C296 /* AddPrayerEventViewController.h */,
+				9126376914776CF10034C296 /* AddPrayerEventViewController.m */,
+				9126376A14776CF10034C296 /* AddPrayerEventViewController.xib */,
+				91117EB5147E1362005361F0 /* MonthViewController.h */,
+				91117EB6147E1362005361F0 /* MonthViewController.m */,
+				91117EB7147E1362005361F0 /* MonthViewController.xib */,
+				91A4957714807EB4003EBC15 /* MonthStripSelector.h */,
+				91A4957814807EB4003EBC15 /* MonthStripSelector.m */,
+				91A4957914807EB4003EBC15 /* MonthStripSelector.xib */,
+				91A495851481B74B003EBC15 /* DayViewPreviewViewController.h */,
+				91A495861481B74B003EBC15 /* DayViewPreviewViewController.m */,
+				91A495871481B74B003EBC15 /* DayViewPreviewViewController.xib */,
+				91A4959A14832DD4003EBC15 /* PrayerTimesCalendarItems.h */,
+				91A4959B14832DD4003EBC15 /* PrayerTimesCalendarItems.m */,
+				91ADA159158ED77200D072E3 /* New Group */,
+				9167A8D21487358F00A07954 /* ItemSelectViewController.h */,
+				9167A8D31487358F00A07954 /* ItemSelectViewController.m */,
+				9167A8D41487358F00A07954 /* ItemSelectViewController.xib */,
+				9167A8D81487373300A07954 /* tbleViewTemplate.h */,
+				9167A8D91487373400A07954 /* tbleViewTemplate.m */,
+				9167A8EE148B24DC00A07954 /* mnuViewController.h */,
+				9167A8EF148B24DC00A07954 /* mnuViewController.m */,
+				9167A8F0148B24DC00A07954 /* mnuViewController.xib */,
+				9163A60D149C305000228755 /* WaitUntilDone.h */,
+				9163A60E149C305000228755 /* WaitUntilDone.m */,
+				91C228A214AD681B00B3095C /* PrayerPickerViewController.h */,
+				91C228A314AD681C00B3095C /* PrayerPickerViewController.m */,
+				91C228A414AD681C00B3095C /* PrayerPickerViewController.xib */,
+				9183735914C3E6F500CD1B0A /* TextFieldCell.h */,
+				9183735A14C3E6F500CD1B0A /* TextFieldCell.m */,
+				9183735714C3E20100CD1B0A /* TextFieldCell.xib */,
+				91CAF1FB14D6552B00D45840 /* DatePickerViewController.h */,
+				91CAF1FC14D6552B00D45840 /* DatePickerViewController.m */,
+				91CAF1FD14D6552B00D45840 /* DatePickerViewController.xib */,
+				91E0FFD114DA3AE8005107C7 /* CalendarListViewController.h */,
+				91E0FFD214DA3AE8005107C7 /* CalendarListViewController.m */,
+				91E0FFD314DA3AE8005107C7 /* CalendarListViewController.xib */,
+				9171AC4614F3409A00AE1258 /* NewEventViewController.h */,
+				9171AC4714F3409A00AE1258 /* NewEventViewController.m */,
+				9171AC4814F3409A00AE1258 /* NewEventViewController.xib */,
+				919418BC1553906400D6FF77 /* CalculationOptionsViewController.h */,
+				919418BD1553906400D6FF77 /* CalculationOptionsViewController.m */,
+				919418BE1553906400D6FF77 /* CalculationOptionsViewController.xib */,
+				91D24B31156B4E9400448042 /* CustomeAnglesViewController.h */,
+				91D24B32156B4E9400448042 /* CustomeAnglesViewController.m */,
+				91D24B33156B4E9500448042 /* CustomeAnglesViewController.xib */,
+				91E249141575D1F100E21266 /* PrayerEventListViewController.h */,
+				91E249151575D1F100E21266 /* PrayerEventListViewController.m */,
+				91E249161575D1F100E21266 /* PrayerEventListViewController.xib */,
+				91754E2C1576EF2200BFDCDE /* HelpAboutViewController.h */,
+				91754E2D1576EF2200BFDCDE /* HelpAboutViewController.m */,
+				91754E2E1576EF2200BFDCDE /* HelpAboutViewController.xib */,
+				91C8A2B4157888D50021A076 /* InviteContactViewController.h */,
+				91C8A2B5157888D50021A076 /* InviteContactViewController.m */,
+				91C8A2B6157888D50021A076 /* InviteContactViewController.xib */,
+				91103E59157C2995008B7894 /* WebViewController.h */,
+				91103E5A157C2995008B7894 /* WebViewController.m */,
+				91103E5B157C2995008B7894 /* WebViewController.xib */,
+				91E7E99015AA7C430010FB6A /* TodayGotoViewMenuController.h */,
+				91E7E99115AA7C430010FB6A /* TodayGotoViewMenuController.m */,
+				91E7E99215AA7C430010FB6A /* TodayGotoViewMenuController.xib */,
+				91955E4F15C504F500F3640B /* ToggleButtonViewController.h */,
+				91955E5015C504F500F3640B /* ToggleButtonViewController.m */,
+				91955E5115C504F500F3640B /* ToggleButtonViewController.xib */,
+			);
+			path = "Prayer Tasks";
+			sourceTree = "<group>";
+		};
+		E247C6231426FFEB008C2F74 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				E247C6241426FFEB008C2F74 /* Guided Cal-Info.plist */,
+				E247C6251426FFEB008C2F74 /* InfoPlist.strings */,
+				E247C6281426FFEB008C2F74 /* main.m */,
+				E247C62A1426FFEB008C2F74 /* Guided Cal-Prefix.pch */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		E247C6481426FFEB008C2F74 /* Prayer TasksTests */ = {
+			isa = PBXGroup;
+			children = (
+				E247C64E1426FFEB008C2F74 /* Prayer_TasksTests.h */,
+				E247C6501426FFEB008C2F74 /* Prayer_TasksTests.m */,
+				E247C6491426FFEB008C2F74 /* Supporting Files */,
+			);
+			path = "Prayer TasksTests";
+			sourceTree = "<group>";
+		};
+		E247C6491426FFEB008C2F74 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				E28C1B3F142C395A00786853 /* mainbg.png */,
+				E28C1B40142C395A00786853 /* mainbg@2x.png */,
+				E247C64A1426FFEB008C2F74 /* Guided CalTests-Info.plist */,
+				E247C64B1426FFEB008C2F74 /* InfoPlist.strings */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		E247C65A14270005008C2F74 /* Lib */ = {
+			isa = PBXGroup;
+			children = (
+				91CBF20014639A2E00E9F78A /* NSDate-Utilities.h */,
+				91CBF20114639A2E00E9F78A /* NSDate-Utilities.m */,
+				91CBF20214639A2E00E9F78A /* TimeFormatters.h */,
+				91CBF20314639A2E00E9F78A /* TimeFormatters.m */,
+				E25504FB14282D2F00F246BB /* Calculation.h */,
+				E25504FC14282D2F00F246BB /* Calculation.m */,
+				E2DB67C914274DD30096B572 /* CalculationMethod.h */,
+				E2DB67CA14274DD30096B572 /* CalculationMethod.m */,
+				E25504F814282C5400F246BB /* CommonCalculation.h */,
+				E25504F914282C5400F246BB /* CommonCalculation.m */,
+				E24836D71439939100A69735 /* CountryCodes.h */,
+				E24836D81439939100A69735 /* CountryCodes.m */,
+				E247C673142720E0008C2F74 /* Location.h */,
+				E247C674142720E0008C2F74 /* Location.m */,
+				E2DB67C3142743B90096B572 /* MyDate.h */,
+				E2DB67C4142743B90096B572 /* MyDate.m */,
+				E2DB67C614274C2B0096B572 /* MyTime.h */,
+				E2DB67C714274C2B0096B572 /* MyTime.m */,
+				E2287E6C1436894900202944 /* Prayer.h */,
+				E2287E6D1436894900202944 /* Prayer.m */,
+				916A25D7144BF8320015AF70 /* PrayerFactory.h */,
+				916A25D8144BF8320015AF70 /* PrayerFactory.m */,
+				919D084C144FE339009E1647 /* UIView+FixedAPI.h */,
+				919D084D144FE339009E1647 /* UIView+FixedAPI.m */,
+				91CA023814B27BB100101A0C /* UINavigationBar+BG.h */,
+				91378FA5147B68D80003F229 /* DFetch.h */,
+				91378FA6147B68D80003F229 /* DFetch.m */,
+				91A495A1148346B9003EBC15 /* SavedSettings.h */,
+				91A495A2148346B9003EBC15 /* SavedSettings.m */,
+				91CA023914B27BB200101A0C /* UINavigationBar+BG.m */,
+				911C4B3D14D115CE00ACC661 /* Shared.h */,
+				911C4B3E14D115CF00ACC661 /* Shared.m */,
+				91F63BEE14EB78DD00EC3730 /* UIButton+EventButton.h */,
+				91F63BEF14EB78DD00EC3730 /* UIButton+EventButton.m */,
+				91EF039015198F0D00C0307E /* PrayerEvent.h */,
+				91EF039115198F0D00C0307E /* PrayerEvent.m */,
+				917424A4155B6762007DED15 /* PrayerListDataSource.h */,
+				917424A5155B6762007DED15 /* PrayerListDataSource.m */,
+			);
+			name = Lib;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E247C6151426FFEB008C2F74 /* Guided Cal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E247C6541426FFEB008C2F74 /* Build configuration list for PBXNativeTarget "Guided Cal" */;
+			buildPhases = (
+				E247C6121426FFEB008C2F74 /* Sources */,
+				E247C6131426FFEB008C2F74 /* Frameworks */,
+				E247C6141426FFEB008C2F74 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Guided Cal";
+			productName = "Prayer Tasks";
+			productReference = E247C6161426FFEB008C2F74 /* Guided Cal.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E247C63E1426FFEB008C2F74 /* Guided CalTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E247C6571426FFEB008C2F74 /* Build configuration list for PBXNativeTarget "Guided CalTests" */;
+			buildPhases = (
+				E247C63A1426FFEB008C2F74 /* Sources */,
+				E247C63B1426FFEB008C2F74 /* Frameworks */,
+				E247C63C1426FFEB008C2F74 /* Resources */,
+				E247C63D1426FFEB008C2F74 /* ShellScript */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E247C6471426FFEB008C2F74 /* PBXTargetDependency */,
+			);
+			name = "Guided CalTests";
+			productName = "Prayer TasksTests";
+			productReference = E247C63F1426FFEB008C2F74 /* Guided CalTests.octest */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E247C60D1426FFEA008C2F74 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0430;
+			};
+			buildConfigurationList = E247C6101426FFEA008C2F74 /* Build configuration list for PBXProject "Guided Cal" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+			);
+			mainGroup = E247C60B1426FFEA008C2F74;
+			productRefGroup = E247C6171426FFEB008C2F74 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E247C6151426FFEB008C2F74 /* Guided Cal */,
+				E247C63E1426FFEB008C2F74 /* Guided CalTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E247C6141426FFEB008C2F74 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E247C6271426FFEB008C2F74 /* InfoPlist.strings in Resources */,
+				E247C6331426FFEB008C2F74 /* MainWindow.xib in Resources */,
+				E247C6391426FFEB008C2F74 /* RootViewController.xib in Resources */,
+				E28C1B371429ACFF00786853 /* PrayerTimeViewController.xib in Resources */,
+				E28C1B41142C395A00786853 /* mainbg.png in Resources */,
+				E28C1B42142C395A00786853 /* mainbg@2x.png in Resources */,
+				E25CC04814358132004745FF /* DayViewHourCell.xib in Resources */,
+				E25CC04B14358610004745FF /* DayViewHour.png in Resources */,
+				E25CC04C14358610004745FF /* DayViewHour@2x.png in Resources */,
+				E24836D614397EA700A69735 /* CountryCodes.csv in Resources */,
+				E23EB010143D6B920095461E /* SettingUpViewController.xib in Resources */,
+				919FF1E71442B6A600BCDA10 /* prayerTasks.png in Resources */,
+				919FF1E81442B6A600BCDA10 /* prayerTasks@2x.png in Resources */,
+				919D0847144D2A53009E1647 /* PrayerPeriodsViewController.xib in Resources */,
+				91701139145545F400EA0836 /* PrayerTimePointer.xib in Resources */,
+				9170113D14554B9E00EA0836 /* pointer.png in Resources */,
+				9170113E14554B9E00EA0836 /* pointer@2x.png in Resources */,
+				9197FDAD1459177900808C63 /* DateNavigationController.xib in Resources */,
+				9197FDB0145919A800808C63 /* DateNavBG.png in Resources */,
+				9197FDB1145919A800808C63 /* DateNavBG@2x.png in Resources */,
+				9197FDB4145A6ACE00808C63 /* DayViewHour1.png in Resources */,
+				9197FDB5145A6ACE00808C63 /* DayViewHour1@2x.png in Resources */,
+				9197FDB8145BA6BE00808C63 /* shadowLine.png in Resources */,
+				9197FDB9145BA6BE00808C63 /* shadowLine@2x.png in Resources */,
+				913691CA145F983300096975 /* DateNavBG1.png in Resources */,
+				913691CB145F983300096975 /* DateNavBG1@2x.png in Resources */,
+				913691CF145FBD6500096975 /* Seperator.png in Resources */,
+				913691D0145FBD6500096975 /* Seperator@2x.png in Resources */,
+				913691E41460C47D00096975 /* CalViewController.xib in Resources */,
+				91CBF20F1463A48D00E9F78A /* CalendarPeriodsViewController.xib in Resources */,
+				91CBF212146614E800E9F78A /* prayerPointer.png in Resources */,
+				91CBF213146614E800E9F78A /* prayerPointer@2x.png in Resources */,
+				91ED9DEB146CC6C800025E94 /* addPrayerEvent.png in Resources */,
+				91ED9DEC146CC6C800025E94 /* addPrayerEvent@2x.png in Resources */,
+				91ED9DF21470CE8200025E94 /* ListOfCalendarsViewController.xib in Resources */,
+				91ED9DFF1470EE4900025E94 /* CalColor.png in Resources */,
+				91ED9E001470EE4900025E94 /* CalColor@2x.png in Resources */,
+				914225ED1474E90B00032ED1 /* AddEvents.png in Resources */,
+				914225EE1474E90B00032ED1 /* AddEvents@2x.png in Resources */,
+				914225EF1474E90B00032ED1 /* addPrayerEvents.png in Resources */,
+				914225F01474E90B00032ED1 /* addPrayerEvents@2x.png in Resources */,
+				91B8DBB814761BE600E60D76 /* BottomBarBG.png in Resources */,
+				91B8DBB914761BE600E60D76 /* BottomBarBG@2x.png in Resources */,
+				91B8DBBA14761BE600E60D76 /* TopBarBG.png in Resources */,
+				91B8DBBB14761BE600E60D76 /* TopBarBG@2x.png in Resources */,
+				9126376C14776CF10034C296 /* AddPrayerEventViewController.xib in Resources */,
+				91378FA3147B68350003F229 /* Calendars.plist in Resources */,
+				91117EB9147E1362005361F0 /* MonthViewController.xib in Resources */,
+				91117EBF147E16B4005361F0 /* grey.png in Resources */,
+				91117EC0147E16B4005361F0 /* grey@2x.png in Resources */,
+				91117EC1147E16B4005361F0 /* blue.png in Resources */,
+				91117EC2147E16B4005361F0 /* blue@2x.png in Resources */,
+				91117EC5147F3F20005361F0 /* btnPressed.png in Resources */,
+				91117EC6147F3F20005361F0 /* btnPressed@2x.png in Resources */,
+				91A4957B14807EB4003EBC15 /* MonthStripSelector.xib in Resources */,
+				91A495831480F1B5003EBC15 /* monthBtn.png in Resources */,
+				91A495841480F1B5003EBC15 /* monthBtn@2x.png in Resources */,
+				91A495891481B74B003EBC15 /* DayViewPreviewViewController.xib in Resources */,
+				91A495921481F46B003EBC15 /* btnPrev.png in Resources */,
+				91A495931481F46B003EBC15 /* btnPrev@2x.png in Resources */,
+				91A495941481F46B003EBC15 /* btnNext.png in Resources */,
+				91A495951481F46B003EBC15 /* btnNext@2x.png in Resources */,
+				91A49598148242EA003EBC15 /* lightline.png in Resources */,
+				91A49599148242EA003EBC15 /* lightline@2x.png in Resources */,
+				91A4959F14832F41003EBC15 /* clothBG.png in Resources */,
+				91A495A014832F41003EBC15 /* clothBG@2x.png in Resources */,
+				9167A8D61487358F00A07954 /* ItemSelectViewController.xib in Resources */,
+				9167A8E11487511500A07954 /* coolMenu.png in Resources */,
+				9167A8E21487511500A07954 /* coolMenu@2x.png in Resources */,
+				9167A8F2148B24DD00A07954 /* mnuViewController.xib in Resources */,
+				9167A8FB148B59CE00A07954 /* about.png in Resources */,
+				9167A8FC148B59CE00A07954 /* about@2x.png in Resources */,
+				9167A8FD148B59CE00A07954 /* iconGoto.png in Resources */,
+				9167A8FE148B59CE00A07954 /* iconGoto@2x.png in Resources */,
+				9167A8FF148B59CE00A07954 /* iconToday.png in Resources */,
+				9167A900148B59CE00A07954 /* iconToday@2x.png in Resources */,
+				9167A901148B59CE00A07954 /* iconSetting.png in Resources */,
+				9167A902148B59CE00A07954 /* iconSetting@2x.png in Resources */,
+				9167A90C148DCAB300A07954 /* coolMenu1@2x.png in Resources */,
+				9167A90D148DCAB300A07954 /* coolMenu1.png in Resources */,
+				9167A925149359D200A07954 /* coolMenu2.png in Resources */,
+				9167A926149359D200A07954 /* coolMenu2@2x.png in Resources */,
+				9163A5EA14970D6A00228755 /* prayerMenu.png in Resources */,
+				9163A5EB14970D6A00228755 /* prayerMenu@2x.png in Resources */,
+				9163A5EF149722EE00228755 /* prayerMenuB.png in Resources */,
+				9163A5F0149722EE00228755 /* prayerMenuB@2x.png in Resources */,
+				9163A5F3149866FA00228755 /* prayerMenuB1.png in Resources */,
+				9163A5F4149866FA00228755 /* prayerMenuB1@2x.png in Resources */,
+				9163A5F7149985BA00228755 /* prayerMenuL.png in Resources */,
+				9163A5F8149985BA00228755 /* prayerMenuL@2x.png in Resources */,
+				9163A5FB1499BC0700228755 /* greyEvents.png in Resources */,
+				9163A5FC1499BC0700228755 /* greyEvents@2x.png in Resources */,
+				9163A603149B1F6000228755 /* red.png in Resources */,
+				9163A604149B1F6000228755 /* red@2x.png in Resources */,
+				91C228A614AD681C00B3095C /* PrayerPickerViewController.xib in Resources */,
+				91CA023E14B288A000101A0C /* addPrayerTasks.png in Resources */,
+				91CA023F14B288A000101A0C /* addPrayerTasks@2x.png in Resources */,
+				91CA024214B2E98800101A0C /* addPrayerTasks1.png in Resources */,
+				91CA024314B2E98800101A0C /* addPrayerTasks1@2x.png in Resources */,
+				9183735814C3E20100CD1B0A /* TextFieldCell.xib in Resources */,
+				914BFFF114CD0C8F0037D662 /* DateNavDGL.png in Resources */,
+				914BFFF214CD0C8F0037D662 /* DateNavDGL@2x.png in Resources */,
+				911C4B3414CFD51B00ACC661 /* gcalicon1.png in Resources */,
+				911C4B3514CFD51B00ACC661 /* gcalicon1@2x.png in Resources */,
+				911C4B3614CFD51B00ACC661 /* gcalicon1@itunes.png in Resources */,
+				91CAF1FF14D6552B00D45840 /* DatePickerViewController.xib in Resources */,
+				91E0FFCE14DA1F32005107C7 /* prayerMenuTexture.png in Resources */,
+				91E0FFCF14DA1F32005107C7 /* prayerMenuTexture@2x.png in Resources */,
+				91E0FFD514DA3AE8005107C7 /* CalendarListViewController.xib in Resources */,
+				916155A214DE53B9005F5015 /* secheaderbg.png in Resources */,
+				916155A314DE53B9005F5015 /* secheaderbg@2x.png in Resources */,
+				916155A714DE7C2E005F5015 /* eventBtn.png in Resources */,
+				916155A814DE7C2E005F5015 /* eventBtn@2x.png in Resources */,
+				9171AC3F14F1D2ED00AE1258 /* EventBG.png in Resources */,
+				9171AC4014F1D2ED00AE1258 /* EventBG@2x.png in Resources */,
+				9171AC4414F20EC800AE1258 /* DayViewHourNew.png in Resources */,
+				9171AC4514F20EC800AE1258 /* DayViewHourNew@2x.png in Resources */,
+				9171AC4A14F3409B00AE1258 /* NewEventViewController.xib in Resources */,
+				9171AC4D14F3652B00AE1258 /* NewEventMenu.png in Resources */,
+				9171AC4E14F3652B00AE1258 /* NewEventMenu@2x.png in Resources */,
+				9171AC5114F3760800AE1258 /* coolMenu3.png in Resources */,
+				9171AC5214F3760800AE1258 /* coolMenu3@2x.png in Resources */,
+				9190161F14FDD02500C6A2C8 /* addEvents1.png in Resources */,
+				9190162014FDD02500C6A2C8 /* addEvents1@2x.png in Resources */,
+				9190162414FDE07F00C6A2C8 /* addSalatEvents1.png in Resources */,
+				9190162514FDE07F00C6A2C8 /* addSalatEvents1@2x.png in Resources */,
+				91F5F20D1533F10A00D72605 /* icon_02.png in Resources */,
+				91F5F20E1533F10A00D72605 /* icon_02@2x.png in Resources */,
+				91F5F20F1533F10A00D72605 /* icon_00.png in Resources */,
+				91F5F2101533F10A00D72605 /* icon_00@2x.png in Resources */,
+				91F5F2111533F10A00D72605 /* icon_01.png in Resources */,
+				91F5F2121533F10A00D72605 /* icon_01@2x.png in Resources */,
+				91F5F2131533F10A00D72605 /* icon_03.png in Resources */,
+				91F5F2141533F10A00D72605 /* icon_03@2x.png in Resources */,
+				91F5F2151533F10A00D72605 /* icon_04.png in Resources */,
+				91F5F2161533F10A00D72605 /* icon_04@2x.png in Resources */,
+				91F5F2171533F10A00D72605 /* icon_05.png in Resources */,
+				91F5F2181533F10A00D72605 /* icon_05@2x.png in Resources */,
+				919418C01553906400D6FF77 /* CalculationOptionsViewController.xib in Resources */,
+				91AD8A831557A59700969A33 /* pickedDayBtn.png in Resources */,
+				91AD8A841557A59700969A33 /* pickedDayBtn@2x.png in Resources */,
+				91C50FC91558E1E3003E5BC6 /* pickedDayEvent.png in Resources */,
+				91C50FCA1558E1E3003E5BC6 /* pickedDayEvent@2x.png in Resources */,
+				91C50FCB1558E1E3003E5BC6 /* todayEvent.png in Resources */,
+				91C50FCC1558E1E3003E5BC6 /* todayEvent@2x.png in Resources */,
+				91C50FCD1558E1E3003E5BC6 /* daysWithEvents.png in Resources */,
+				91C50FCE1558E1E3003E5BC6 /* daysWithEvents@2x.png in Resources */,
+				917939FF155A33DC00B85791 /* pickedDayAndToday.png in Resources */,
+				91793A00155A33DC00B85791 /* pickedDayAndToday@2x.png in Resources */,
+				915401851562372C00109F19 /* oneDayBG.png in Resources */,
+				915401861562372C00109F19 /* OneDayWithEvents.png in Resources */,
+				915401871562372C00109F19 /* OneDayWithEvents@2x.png in Resources */,
+				915401881562372C00109F19 /* oneDayBG@2x.png in Resources */,
+				91D24B261569E6EA00448042 /* todayWithEvents.png in Resources */,
+				91D24B271569E6EA00448042 /* todayWithEvents@2x.png in Resources */,
+				91D24B281569E6EA00448042 /* pickedDayWithEvents.png in Resources */,
+				91D24B291569E6EA00448042 /* pickedDayWithEvents@2x.png in Resources */,
+				91D24B2A1569E6EA00448042 /* pickedTodayWithEvents.png in Resources */,
+				91D24B2B1569E6EA00448042 /* pickedTodayWithEvents@2x.png in Resources */,
+				91D24B2F1569ED8800448042 /* DateNavigatorBG.png in Resources */,
+				91D24B301569ED8800448042 /* DateNavigatorBG@2x.png in Resources */,
+				91D24B35156B4E9500448042 /* CustomeAnglesViewController.xib in Resources */,
+				91D24B38156C906400448042 /* stepperBG.png in Resources */,
+				91D24B39156C906400448042 /* stepperBG@2x.png in Resources */,
+				91D29D99157195B700941AD8 /* discolosure.png in Resources */,
+				91D29D9A157195B700941AD8 /* discolosure@2x.png in Resources */,
+				91E30C74157354F0003107F1 /* pickedTodayWithEventsGreen.png in Resources */,
+				91E30C75157354F0003107F1 /* pickedTodayWithEventsGreen@2x.png in Resources */,
+				91E30C76157354F0003107F1 /* pickedDayAndTodayGreen.png in Resources */,
+				91E30C77157354F0003107F1 /* pickedDayAndTodayGreen@2x.png in Resources */,
+				91E30C78157354F0003107F1 /* pickedDayWithEventsGreen.png in Resources */,
+				91E30C79157354F0003107F1 /* pickedDayWithEventsGreen@2x.png in Resources */,
+				91E30C7A157354F0003107F1 /* pickedDayEventGreen.png in Resources */,
+				91E30C7B157354F0003107F1 /* pickedDayEventGreen@2x.png in Resources */,
+				91210C3A15758BBB002E8F81 /* IconSalatEvents.png in Resources */,
+				91210C3B15758BBB002E8F81 /* IconSalatEvents@2x.png in Resources */,
+				91E249181575D1F100E21266 /* PrayerEventListViewController.xib in Resources */,
+				91754E301576EF2300BFDCDE /* HelpAboutViewController.xib in Resources */,
+				91754E341576F01D00BFDCDE /* gcalicon1itunes.png in Resources */,
+				91754E351576F01D00BFDCDE /* gcalicon1itunes@2x.png in Resources */,
+				910BFF0E1576FD5B00D2369B /* HelpAboutIconImg.png in Resources */,
+				910BFF0F1576FD5B00D2369B /* HelpAboutIconImg@2x.png in Resources */,
+				91C8A2B8157888D50021A076 /* InviteContactViewController.xib in Resources */,
+				91103E5D157C2995008B7894 /* WebViewController.xib in Resources */,
+				911D95C0157C4E6B006ECD71 /* CurrLoc.png in Resources */,
+				911D95C1157C4E6B006ECD71 /* CurrLoc@2x.png in Resources */,
+				911D95C5157C5276006ECD71 /* showLoc.png in Resources */,
+				911D95C6157C5276006ECD71 /* showLoc@2x.png in Resources */,
+				911D95C9157C56DE006ECD71 /* calMethod.png in Resources */,
+				911D95CA157C56DE006ECD71 /* calMethod@2x.png in Resources */,
+				911D95CD157C5C8F006ECD71 /* asrCalc.png in Resources */,
+				911D95CE157C5C8F006ECD71 /* asrCalc@2x.png in Resources */,
+				911D95D1157C61A8006ECD71 /* deleteIcon.png in Resources */,
+				911D95D2157C61A8006ECD71 /* deleteIcon@2x.png in Resources */,
+				911D95D5157C66EB006ECD71 /* helpAboutIcon.png in Resources */,
+				911D95D6157C66EB006ECD71 /* helpAboutIcon@2x.png in Resources */,
+				911D95D9157C68AC006ECD71 /* helpIcon.png in Resources */,
+				911D95DA157C68AC006ECD71 /* helpIcon@2x.png in Resources */,
+				911D95DD157C6CBB006ECD71 /* knownIssuesIcon.png in Resources */,
+				911D95DE157C6CBB006ECD71 /* knownIssuesIcon@2x.png in Resources */,
+				911D95E1157C6F5B006ECD71 /* annoucement.png in Resources */,
+				911D95E2157C6F5B006ECD71 /* annoucement@2x.png in Resources */,
+				91CA832D1589346F0065FF10 /* calviewIconList.png in Resources */,
+				91CA832E1589346F0065FF10 /* calviewIconList@2x.png in Resources */,
+				91ACF1B1158944980094FD08 /* calviewIconDay.png in Resources */,
+				91ACF1B2158944980094FD08 /* calviewIconDay@2x.png in Resources */,
+				91ACF1B6158949280094FD08 /* calviewIconMonth.png in Resources */,
+				91ACF1B7158949280094FD08 /* calviewIconMonth@2x.png in Resources */,
+				91ACF1BA158971020094FD08 /* appearanceArabicEnglish.png in Resources */,
+				91ACF1BB158971020094FD08 /* appearanceArabicEnglish@2x.png in Resources */,
+				91ACF1BF158AF43B0094FD08 /* coolIcon.png in Resources */,
+				91ACF1C0158AF43B0094FD08 /* coolIcon@2x.png in Resources */,
+				91ACF1C1158AF43B0094FD08 /* coolIcon@itunes.png in Resources */,
+				91ACF1C5158C57600094FD08 /* AppIcon101.png in Resources */,
+				91ACF1C6158C57600094FD08 /* AppIcon101@2x.png in Resources */,
+				91ACF1C7158C57600094FD08 /* AppIcon101@itunes.png in Resources */,
+				91ADA152158ECA1A00D072E3 /* AppIcon110.png in Resources */,
+				91ADA153158ECA1A00D072E3 /* AppIcon110@2x.png in Resources */,
+				91ADA154158ECA1A00D072E3 /* AppIcon110@itunes.png in Resources */,
+				91ADA157158ECC9600D072E3 /* Default.png in Resources */,
+				91ADA158158ECC9600D072E3 /* Default@2x.png in Resources */,
+				9188955D15981F9000EF4D32 /* AppIcon120.png in Resources */,
+				9188955E15981F9000EF4D32 /* AppIcon120@2x.png in Resources */,
+				918895611598314D00EF4D32 /* prayerIcon.png in Resources */,
+				918895621598314D00EF4D32 /* prayerIcon@2x.png in Resources */,
+				9188956515996EFB00EF4D32 /* addMenu.png in Resources */,
+				9188956615996EFB00EF4D32 /* addMenu@2x.png in Resources */,
+				9188956B159977C000EF4D32 /* addNewPrayerTimeEventIcon.png in Resources */,
+				9188956C159977C000EF4D32 /* addNewPrayerTimeEventIcon@2x.png in Resources */,
+				9188956D159977C000EF4D32 /* addNewTimeEventIcon.png in Resources */,
+				9188956E159977C000EF4D32 /* addNewTimeEventIcon@2x.png in Resources */,
+				9119141E15A1638D0049C04A /* topbar@2x.png in Resources */,
+				9119142115A163BD0049C04A /* topbar.png in Resources */,
+				91E7E98015A40B440010FB6A /* btnSettings.png in Resources */,
+				91E7E98115A40B440010FB6A /* btnSettings@2x.png in Resources */,
+				91E7E98B15AA7AE50010FB6A /* todayGotoMenu_2.png in Resources */,
+				91E7E98C15AA7AE50010FB6A /* todayGotoMenu_2@2x.png in Resources */,
+				91E7E98D15AA7AE50010FB6A /* todayGotoMenu_1.png in Resources */,
+				91E7E98E15AA7AE50010FB6A /* todayGotoMenu_1@2x.png in Resources */,
+				91E7E99415AA7C430010FB6A /* TodayGotoViewMenuController.xib in Resources */,
+				91F8A85D15AABF8800216461 /* btnGoto.png in Resources */,
+				91F8A85E15AABF8800216461 /* btnGoto@2x.png in Resources */,
+				91F8A85F15AABF8800216461 /* btnToday.png in Resources */,
+				91F8A86015AABF8800216461 /* btnToday@2x.png in Resources */,
+				91463E0A15AFEEEB00D1C9C2 /* DayViewHourNew1.png in Resources */,
+				91463E0B15AFEEEB00D1C9C2 /* DayViewHourNew1@2x.png in Resources */,
+				91955E5315C504F500F3640B /* ToggleButtonViewController.xib in Resources */,
+				91C58D2E15E7582B00A6DF52 /* appIcon.png in Resources */,
+				91C58D2F15E7582B00A6DF52 /* appIcon@2x.png in Resources */,
+				91C58D3015E7582B00A6DF52 /* appIcon@itunes.png in Resources */,
+				910420F216100D9E006DE3B6 /* Default-568h@2x.png in Resources */,
+				910420F4161039E3006DE3B6 /* Default-568h.png in Resources */,
+				910420F816114481006DE3B6 /* icon12.png in Resources */,
+				910420F916114481006DE3B6 /* icon12@2x.png in Resources */,
+				910420FA16114481006DE3B6 /* icon12@itunes.png in Resources */,
+				910420FC1611483C006DE3B6 /* icon12_helpAbout.png in Resources */,
+				910420FE161151B0006DE3B6 /* icon12_helpAbout@2x.png in Resources */,
+				91302CB8163C989500D506BC /* icon_12@2x.png in Resources */,
+				91E4556A163D002700B78832 /* icon_12.png in Resources */,
+				91E89FD4163E63680040A5BF /* eventUnlockedEvent.png in Resources */,
+				91E89FD5163E63680040A5BF /* eventUnlockedEvent@2x.png in Resources */,
+				91E029851640B134000A03D1 /* icon_12@itunes.png in Resources */,
+				91E029861640B134000A03D1 /* icon_12@itunes2x.png in Resources */,
+				9169DA8916648DF300990E87 /* dlsIcon.png in Resources */,
+				9169DA8A16648DF300990E87 /* dlsIcon@2x.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E247C63C1426FFEB008C2F74 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E247C64D1426FFEB008C2F74 /* InfoPlist.strings in Resources */,
+				E247C64F1426FFEB008C2F74 /* Prayer_TasksTests.h in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		E247C63D1426FFEB008C2F74 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Run the unit tests in this test bundle.\n\"${SYSTEM_DEVELOPER_DIR}/Tools/RunUnitTests\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E247C6121426FFEB008C2F74 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E247C6291426FFEB008C2F74 /* main.m in Sources */,
+				E247C62D1426FFEB008C2F74 /* Prayer_TasksAppDelegate.m in Sources */,
+				E247C6301426FFEB008C2F74 /* Prayer_Tasks.xcdatamodeld in Sources */,
+				E247C6361426FFEB008C2F74 /* RootViewController.m in Sources */,
+				E247C675142720E0008C2F74 /* Location.m in Sources */,
+				E2DB67C5142743B90096B572 /* MyDate.m in Sources */,
+				E2DB67C814274C2B0096B572 /* MyTime.m in Sources */,
+				E2DB67CB14274DD30096B572 /* CalculationMethod.m in Sources */,
+				E25504FA14282C5500F246BB /* CommonCalculation.m in Sources */,
+				E25504FD14282D2F00F246BB /* Calculation.m in Sources */,
+				E28C1B361429ACFF00786853 /* PrayerTimeViewController.m in Sources */,
+				E25CC04714358132004745FF /* DayViewHourCell.m in Sources */,
+				E2287E6E1436894900202944 /* Prayer.m in Sources */,
+				E24836D91439939100A69735 /* CountryCodes.m in Sources */,
+				E23EB00F143D6B920095461E /* SettingUpViewController.m in Sources */,
+				916A25D9144BF8320015AF70 /* PrayerFactory.m in Sources */,
+				919D0846144D2A53009E1647 /* PrayerPeriodsViewController.m in Sources */,
+				919D084B144D462D009E1647 /* PrayerPeriodsView.m in Sources */,
+				919D084E144FE339009E1647 /* UIView+FixedAPI.m in Sources */,
+				91701138145545F400EA0836 /* PrayerTimePointer.m in Sources */,
+				9197FDA71457CDBC00808C63 /* PrayerPeriodBlock.m in Sources */,
+				9197FDAC1459177900808C63 /* DateNavigationController.m in Sources */,
+				91A1B972145E50BF003286B3 /* WaitingViewController.m in Sources */,
+				913691DE1460C1DF00096975 /* CalViewController.m in Sources */,
+				91CBF20414639A2E00E9F78A /* NSDate-Utilities.m in Sources */,
+				91CBF20514639A2E00E9F78A /* TimeFormatters.m in Sources */,
+				91CBF20E1463A48D00E9F78A /* CalendarPeriodsViewController.m in Sources */,
+				91ED9DF11470CE8200025E94 /* ListOfCalendarsViewController.m in Sources */,
+				9126376B14776CF10034C296 /* AddPrayerEventViewController.m in Sources */,
+				91378FA7147B68D80003F229 /* DFetch.m in Sources */,
+				91117EB8147E1362005361F0 /* MonthViewController.m in Sources */,
+				91A4957A14807EB4003EBC15 /* MonthStripSelector.m in Sources */,
+				91A495881481B74B003EBC15 /* DayViewPreviewViewController.m in Sources */,
+				91A4959C14832DD5003EBC15 /* PrayerTimesCalendarItems.m in Sources */,
+				91A495A3148346BA003EBC15 /* SavedSettings.m in Sources */,
+				9167A8D51487358F00A07954 /* ItemSelectViewController.m in Sources */,
+				9167A8DA1487373400A07954 /* tbleViewTemplate.m in Sources */,
+				9167A8F1148B24DD00A07954 /* mnuViewController.m in Sources */,
+				9167A905148C641B00A07954 /* Overlay.m in Sources */,
+				9163A60F149C305000228755 /* WaitUntilDone.m in Sources */,
+				91C228A514AD681C00B3095C /* PrayerPickerViewController.m in Sources */,
+				91CA023A14B27BB300101A0C /* UINavigationBar+BG.m in Sources */,
+				9183735B14C3E6F500CD1B0A /* TextFieldCell.m in Sources */,
+				911C4B3F14D115CF00ACC661 /* Shared.m in Sources */,
+				91CAF1FE14D6552B00D45840 /* DatePickerViewController.m in Sources */,
+				91E0FFD414DA3AE8005107C7 /* CalendarListViewController.m in Sources */,
+				91F63BF014EB78DD00EC3730 /* UIButton+EventButton.m in Sources */,
+				9171AC4914F3409B00AE1258 /* NewEventViewController.m in Sources */,
+				91EF039215198F0D00C0307E /* PrayerEvent.m in Sources */,
+				919418BF1553906400D6FF77 /* CalculationOptionsViewController.m in Sources */,
+				917424A6155B6762007DED15 /* PrayerListDataSource.m in Sources */,
+				91D24B34156B4E9500448042 /* CustomeAnglesViewController.m in Sources */,
+				91E249171575D1F100E21266 /* PrayerEventListViewController.m in Sources */,
+				91754E2F1576EF2300BFDCDE /* HelpAboutViewController.m in Sources */,
+				91C8A2B7157888D50021A076 /* InviteContactViewController.m in Sources */,
+				91103E5C157C2995008B7894 /* WebViewController.m in Sources */,
+				91E7E99315AA7C430010FB6A /* TodayGotoViewMenuController.m in Sources */,
+				91955E5215C504F500F3640B /* ToggleButtonViewController.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E247C63A1426FFEB008C2F74 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E247C6511426FFEB008C2F74 /* Prayer_TasksTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E247C6471426FFEB008C2F74 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E247C6151426FFEB008C2F74 /* Guided Cal */;
+			targetProxy = E247C6461426FFEB008C2F74 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		E247C6251426FFEB008C2F74 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				E247C6261426FFEB008C2F74 /* en */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		E247C6311426FFEB008C2F74 /* MainWindow.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				E247C6321426FFEB008C2F74 /* en */,
+			);
+			name = MainWindow.xib;
+			sourceTree = "<group>";
+		};
+		E247C6371426FFEB008C2F74 /* RootViewController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				E247C6381426FFEB008C2F74 /* en */,
+			);
+			name = RootViewController.xib;
+			sourceTree = "<group>";
+		};
+		E247C64B1426FFEB008C2F74 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				E247C64C1426FFEB008C2F74 /* en */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		E247C6521426FFEB008C2F74 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD_32_BIT)";
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer: Issam Qadan (853T9WKG3F)";
+				COPY_PHASE_STRIP = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_VERSION = com.apple.compilers.llvmgcc42;
+				GCC_WARN_ABOUT_MISSING_PROTOTYPES = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		E247C6531426FFEB008C2F74 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD_32_BIT)";
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution: Issam Qadan";
+				COPY_PHASE_STRIP = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_VERSION = com.apple.compilers.llvmgcc42;
+				GCC_WARN_ABOUT_MISSING_PROTOTYPES = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				OTHER_CFLAGS = "-DNS_BLOCK_ASSERTIONS=1";
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E247C6551426FFEB008C2F74 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "Guided Cal.entitlements";
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer: Issam Qadan (853T9WKG3F)";
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "Prayer Tasks/Guided Cal-Prefix.pch";
+				GCC_VERSION = com.apple.compilers.llvmgcc42;
+				INFOPLIST_FILE = "Prayer Tasks/Guided Cal-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				PRODUCT_NAME = "Guided Cal";
+				"PROVISIONING_PROFILE[sdk=iphoneos*]" = "607752C0-0524-443A-9122-AC3B07D1B0DD";
+				TARGETED_DEVICE_FAMILY = 1;
+				VALID_ARCHS = "armv7 armv6";
+				"VALID_ARCHS[sdk=*]" = "armv7 armv6";
+				WRAPPER_EXTENSION = app;
+			};
+			name = Debug;
+		};
+		E247C6561426FFEB008C2F74 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "Guided Cal.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Distribution: Issam Qadan";
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "Prayer Tasks/Guided Cal-Prefix.pch";
+				GCC_VERSION = com.apple.compilers.llvmgcc42;
+				INFOPLIST_FILE = "Prayer Tasks/Guided Cal-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				PRODUCT_NAME = "Guided Cal";
+				PROVISIONING_PROFILE = "6C940DF8-6F1A-4820-837C-1170132B77B5";
+				TARGETED_DEVICE_FAMILY = 1;
+				VALID_ARCHS = "armv7 armv6";
+				"VALID_ARCHS[sdk=*]" = "armv7 armv6";
+				WRAPPER_EXTENSION = app;
+			};
+			name = Release;
+		};
+		E247C6581426FFEB008C2F74 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(BUILT_PRODUCTS_DIR)/Prayer Tasks.app/Prayer Tasks";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(SDKROOT)/Developer/Library/Frameworks",
+					"$(DEVELOPER_LIBRARY_DIR)/Frameworks",
+				);
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "Prayer Tasks/Prayer Tasks-Prefix.pch";
+				INFOPLIST_FILE = "Prayer TasksTests/Guided CalTests-Info.plist";
+				PRODUCT_NAME = "Guided CalTests";
+				TEST_HOST = "$(BUNDLE_LOADER)";
+				WRAPPER_EXTENSION = octest;
+			};
+			name = Debug;
+		};
+		E247C6591426FFEB008C2F74 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(BUILT_PRODUCTS_DIR)/Prayer Tasks.app/Prayer Tasks";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(SDKROOT)/Developer/Library/Frameworks",
+					"$(DEVELOPER_LIBRARY_DIR)/Frameworks",
+				);
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "Prayer Tasks/Prayer Tasks-Prefix.pch";
+				INFOPLIST_FILE = "Prayer TasksTests/Guided CalTests-Info.plist";
+				PRODUCT_NAME = "Guided CalTests";
+				TEST_HOST = "$(BUNDLE_LOADER)";
+				WRAPPER_EXTENSION = octest;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E247C6101426FFEA008C2F74 /* Build configuration list for PBXProject "Guided Cal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E247C6521426FFEB008C2F74 /* Debug */,
+				E247C6531426FFEB008C2F74 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E247C6541426FFEB008C2F74 /* Build configuration list for PBXNativeTarget "Guided Cal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E247C6551426FFEB008C2F74 /* Debug */,
+				E247C6561426FFEB008C2F74 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E247C6571426FFEB008C2F74 /* Build configuration list for PBXNativeTarget "Guided CalTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E247C6581426FFEB008C2F74 /* Debug */,
+				E247C6591426FFEB008C2F74 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		E247C62E1426FFEB008C2F74 /* Prayer_Tasks.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				E247C62F1426FFEB008C2F74 /* Prayer_Tasks.xcdatamodel */,
+			);
+			currentVersion = E247C62F1426FFEB008C2F74 /* Prayer_Tasks.xcdatamodel */;
+			path = Prayer_Tasks.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = E247C60D1426FFEA008C2F74 /* Project object */;
+}

@@ -1,0 +1,117 @@
+// !$*UTF8*$!
+{
+	E22D789B14273F3F006C073E /* Prayer Tasks */ = {
+		isa = PBXExecutable;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		breakpointsEnabled = 0;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		dataTipCustomDataFormattersEnabled = 1;
+		dataTipShowTypeColumn = 1;
+		dataTipSortType = 0;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		dylibVariantSuffix = "";
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = "Prayer Tasks";
+		showTypeColumn = 0;
+		sourceDirectories = (
+		);
+	};
+	E22D78AC14273F61006C073E /* Source Control */ = {
+		isa = PBXSourceControlManager;
+		fallbackIsa = XCSourceControlManager;
+		isSCMEnabled = 0;
+		scmConfiguration = {
+			repositoryNamesForRoots = {
+				"" = "";
+			};
+		};
+	};
+	E22D78AD14273F61006C073E /* Code sense */ = {
+		isa = PBXCodeSenseManager;
+		indexTemplatePath = "";
+	};
+	E22D78BB14273FA5006C073E /* PBXBookmark */ = {
+		isa = PBXBookmark;
+		fRef = E247C674142720E0008C2F74 /* Location.m */;
+	};
+	E22D78BC14273FA5006C073E /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = E247C674142720E0008C2F74 /* Location.m */;
+		name = "Location.m: 57";
+		rLen = 0;
+		rLoc = 1444;
+		rType = 0;
+		vrLen = 1390;
+		vrLoc = 79;
+	};
+	E247C60D1426FFEA008C2F74 /* Project object */ = {
+		activeBuildConfigurationName = Debug;
+		activeExecutable = E22D789B14273F3F006C073E /* Prayer Tasks */;
+		activeTarget = E247C6151426FFEB008C2F74 /* Prayer Tasks */;
+		codeSenseManager = E22D78AD14273F61006C073E /* Code sense */;
+		executables = (
+			E22D789B14273F3F006C073E /* Prayer Tasks */,
+		);
+		perUserDictionary = {
+			PBXConfiguration.PBXFileTableDataSource3.PBXFileTableDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					1008,
+					20,
+					48.16259765625,
+					43,
+					43,
+					20,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+					PBXFileDataSource_Target_ColumnID,
+				);
+			};
+			PBXPerProjectTemplateStateSaveDate = 338116415;
+			PBXWorkspaceStateSaveDate = 338116415;
+		};
+		perUserProjectItems = {
+			E22D78BB14273FA5006C073E /* PBXBookmark */ = E22D78BB14273FA5006C073E /* PBXBookmark */;
+			E22D78BC14273FA5006C073E /* PBXTextBookmark */ = E22D78BC14273FA5006C073E /* PBXTextBookmark */;
+		};
+		sourceControlManager = E22D78AC14273F61006C073E /* Source Control */;
+		userBuildSettings = {
+		};
+	};
+	E247C6151426FFEB008C2F74 /* Prayer Tasks */ = {
+		activeExec = 0;
+		executables = (
+			E22D789B14273F3F006C073E /* Prayer Tasks */,
+		);
+	};
+	E247C63E1426FFEB008C2F74 /* Prayer TasksTests */ = {
+		activeExec = 0;
+	};
+	E247C674142720E0008C2F74 /* Location.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1216, 806}}";
+			sepNavSelRange = "{1444, 0}";
+			sepNavVisRange = "{79, 1390}";
+		};
+	};
+}

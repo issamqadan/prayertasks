@@ -1,0 +1,35 @@
+//
+// Prefix header for all source files of the 'Prayer Tasks' target in the 'Prayer Tasks' project
+//
+
+#import <Availability.h>
+
+#ifndef __IPHONE_3_0
+#warning "This project uses features only available in iPhone SDK 3.0 and later."
+#endif
+
+#ifdef __OBJC__
+    #import <UIKit/UIKit.h>
+    #import <Foundation/Foundation.h>
+    #import <CoreData/CoreData.h>
+    #import <QuartzCore/QuartzCore.h>
+    #import <CoreGraphics/CoreGraphics.h>
+
+    #import <AddressBook/AddressBook.h>
+    #import <MapKit/MapKit.h>
+
+    #import <EventKit/EventKit.h>
+    #import <EventKitUI/EventKitUI.h>
+
+    #import <CoreLocation/CoreLocation.h>
+    #import "NSDate-Utilities.h"
+    #import "SavedSettings.h"
+
+    #import "UINavigationBar+BG.h"
+    #import "Shared.h"
+    #import "PrayerEvent.h"
+    //#import "Prayer_TasksAppDelegate.h"
+
+ //   #import "MyDate.h"
+ //   #import "MyTime.h"
+#endif
